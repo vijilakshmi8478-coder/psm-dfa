@@ -1,0 +1,1401 @@
+Group,Config,Benchmark,Seed,NoisePct,Final States,Acc
+noise2,RPNI-tol oracle,Tomita1,1000,0,1,100.0
+noise2,PSM-BF-tol oracle,Tomita1,1000,0,1,100.0
+noise2,RPNI-tol fixed10,Tomita1,1000,0,1,100.0
+noise2,PSM-BF-tol fixed10,Tomita1,1000,0,1,100.0
+noise2,RPNI-tol oracle,Tomita1,1000,5,5,68.946
+noise2,PSM-BF-tol oracle,Tomita1,1000,5,5,68.946
+noise2,RPNI-tol fixed10,Tomita1,1000,5,5,68.946
+noise2,PSM-BF-tol fixed10,Tomita1,1000,5,5,68.946
+noise2,RPNI-tol oracle,Tomita1,1000,10,5,82.443
+noise2,PSM-BF-tol oracle,Tomita1,1000,10,5,82.443
+noise2,RPNI-tol oracle,Tomita1,1000,20,1,100.0
+noise2,PSM-BF-tol oracle,Tomita1,1000,20,1,100.0
+noise2,RPNI-tol fixed10,Tomita1,1000,20,4,92.857
+noise2,PSM-BF-tol fixed10,Tomita1,1000,20,4,92.857
+noise2,RPNI-tol oracle,Tomita1,1001,0,2,100.0
+noise2,PSM-BF-tol oracle,Tomita1,1001,0,2,100.0
+noise2,RPNI-tol fixed10,Tomita1,1001,0,2,100.0
+noise2,PSM-BF-tol fixed10,Tomita1,1001,0,2,100.0
+noise2,RPNI-tol oracle,Tomita1,1001,5,3,87.436
+noise2,PSM-BF-tol oracle,Tomita1,1001,5,3,87.436
+noise2,RPNI-tol fixed10,Tomita1,1001,5,3,87.436
+noise2,PSM-BF-tol fixed10,Tomita1,1001,5,3,87.436
+noise2,RPNI-tol oracle,Tomita1,1001,10,8,75.0
+noise2,PSM-BF-tol oracle,Tomita1,1001,10,8,75.0
+noise2,RPNI-tol oracle,Tomita1,1001,20,4,75.0
+noise2,PSM-BF-tol oracle,Tomita1,1001,20,4,75.0
+noise2,RPNI-tol fixed10,Tomita1,1001,20,7,58.333
+noise2,PSM-BF-tol fixed10,Tomita1,1001,20,7,58.333
+noise2,RPNI-tol oracle,Tomita1,1002,0,1,100.0
+noise2,PSM-BF-tol oracle,Tomita1,1002,0,1,100.0
+noise2,RPNI-tol fixed10,Tomita1,1002,0,1,100.0
+noise2,PSM-BF-tol fixed10,Tomita1,1002,0,1,100.0
+noise2,RPNI-tol oracle,Tomita1,1002,5,1,100.0
+noise2,PSM-BF-tol oracle,Tomita1,1002,5,1,100.0
+noise2,RPNI-tol fixed10,Tomita1,1002,5,1,100.0
+noise2,PSM-BF-tol fixed10,Tomita1,1002,5,1,100.0
+noise2,RPNI-tol oracle,Tomita1,1002,10,2,99.523
+noise2,PSM-BF-tol oracle,Tomita1,1002,10,2,99.523
+noise2,RPNI-tol oracle,Tomita1,1002,20,1,100.0
+noise2,PSM-BF-tol oracle,Tomita1,1002,20,1,100.0
+noise2,RPNI-tol fixed10,Tomita1,1002,20,8,75.0
+noise2,PSM-BF-tol fixed10,Tomita1,1002,20,8,75.0
+noise2,RPNI-tol oracle,Tomita1,1003,0,1,100.0
+noise2,PSM-BF-tol oracle,Tomita1,1003,0,1,100.0
+noise2,RPNI-tol fixed10,Tomita1,1003,0,1,100.0
+noise2,PSM-BF-tol fixed10,Tomita1,1003,0,1,100.0
+noise2,RPNI-tol oracle,Tomita1,1003,5,1,100.0
+noise2,PSM-BF-tol oracle,Tomita1,1003,5,1,100.0
+noise2,RPNI-tol fixed10,Tomita1,1003,5,1,100.0
+noise2,PSM-BF-tol fixed10,Tomita1,1003,5,1,100.0
+noise2,RPNI-tol oracle,Tomita1,1003,10,6,75.63
+noise2,PSM-BF-tol oracle,Tomita1,1003,10,7,61.919
+noise2,RPNI-tol oracle,Tomita1,1003,20,11,45.395
+noise2,PSM-BF-tol oracle,Tomita1,1003,20,8,68.995
+noise2,RPNI-tol fixed10,Tomita1,1003,20,11,45.267
+noise2,PSM-BF-tol fixed10,Tomita1,1003,20,11,54.929
+noise2,RPNI-tol oracle,Tomita1,1004,0,1,100.0
+noise2,PSM-BF-tol oracle,Tomita1,1004,0,1,100.0
+noise2,RPNI-tol fixed10,Tomita1,1004,0,1,100.0
+noise2,PSM-BF-tol fixed10,Tomita1,1004,0,1,100.0
+noise2,RPNI-tol oracle,Tomita1,1004,5,7,72.185
+noise2,PSM-BF-tol oracle,Tomita1,1004,5,7,74.112
+noise2,RPNI-tol fixed10,Tomita1,1004,5,7,72.185
+noise2,PSM-BF-tol fixed10,Tomita1,1004,5,7,74.112
+noise2,RPNI-tol oracle,Tomita1,1004,10,3,83.35
+noise2,PSM-BF-tol oracle,Tomita1,1004,10,6,97.988
+noise2,RPNI-tol oracle,Tomita1,1004,20,8,46.63
+noise2,PSM-BF-tol oracle,Tomita1,1004,20,5,80.32
+noise2,RPNI-tol fixed10,Tomita1,1004,20,8,68.556
+noise2,PSM-BF-tol fixed10,Tomita1,1004,20,8,62.222
+noise2,RPNI-tol oracle,Tomita1,1005,0,1,100.0
+noise2,PSM-BF-tol oracle,Tomita1,1005,0,1,100.0
+noise2,RPNI-tol fixed10,Tomita1,1005,0,1,100.0
+noise2,PSM-BF-tol fixed10,Tomita1,1005,0,1,100.0
+noise2,RPNI-tol oracle,Tomita1,1005,5,1,100.0
+noise2,PSM-BF-tol oracle,Tomita1,1005,5,1,100.0
+noise2,RPNI-tol fixed10,Tomita1,1005,5,1,100.0
+noise2,PSM-BF-tol fixed10,Tomita1,1005,5,1,100.0
+noise2,RPNI-tol oracle,Tomita1,1005,10,3,75.031
+noise2,PSM-BF-tol oracle,Tomita1,1005,10,4,87.549
+noise2,RPNI-tol oracle,Tomita1,1005,20,7,58.386
+noise2,PSM-BF-tol oracle,Tomita1,1005,20,7,58.386
+noise2,RPNI-tol fixed10,Tomita1,1005,20,6,56.393
+noise2,PSM-BF-tol fixed10,Tomita1,1005,20,8,52.285
+noise2,RPNI-tol oracle,Tomita1,1006,0,2,100.0
+noise2,PSM-BF-tol oracle,Tomita1,1006,0,2,100.0
+noise2,RPNI-tol fixed10,Tomita1,1006,0,2,100.0
+noise2,PSM-BF-tol fixed10,Tomita1,1006,0,2,100.0
+noise2,RPNI-tol oracle,Tomita1,1006,5,2,100.0
+noise2,PSM-BF-tol oracle,Tomita1,1006,5,2,100.0
+noise2,RPNI-tol fixed10,Tomita1,1006,5,2,100.0
+noise2,PSM-BF-tol fixed10,Tomita1,1006,5,2,100.0
+noise2,RPNI-tol oracle,Tomita1,1006,10,7,78.571
+noise2,PSM-BF-tol oracle,Tomita1,1006,10,7,78.571
+noise2,RPNI-tol oracle,Tomita1,1006,20,4,97.376
+noise2,PSM-BF-tol oracle,Tomita1,1006,20,4,97.15
+noise2,RPNI-tol fixed10,Tomita1,1006,20,9,80.168
+noise2,PSM-BF-tol fixed10,Tomita1,1006,20,7,89.139
+noise2,RPNI-tol oracle,Tomita1,1007,0,2,100.0
+noise2,PSM-BF-tol oracle,Tomita1,1007,0,2,100.0
+noise2,RPNI-tol fixed10,Tomita1,1007,0,2,100.0
+noise2,PSM-BF-tol fixed10,Tomita1,1007,0,2,100.0
+noise2,RPNI-tol oracle,Tomita1,1007,5,5,94.813
+noise2,PSM-BF-tol oracle,Tomita1,1007,5,5,94.813
+noise2,RPNI-tol fixed10,Tomita1,1007,5,5,94.813
+noise2,PSM-BF-tol fixed10,Tomita1,1007,5,5,94.813
+noise2,RPNI-tol oracle,Tomita1,1007,10,6,91.667
+noise2,PSM-BF-tol oracle,Tomita1,1007,10,6,91.667
+noise2,RPNI-tol oracle,Tomita1,1007,20,4,94.465
+noise2,PSM-BF-tol oracle,Tomita1,1007,20,4,91.694
+noise2,RPNI-tol fixed10,Tomita1,1007,20,4,66.098
+noise2,PSM-BF-tol fixed10,Tomita1,1007,20,5,72.691
+noise2,RPNI-tol oracle,Tomita1,1008,0,2,100.0
+noise2,PSM-BF-tol oracle,Tomita1,1008,0,2,100.0
+noise2,RPNI-tol fixed10,Tomita1,1008,0,2,100.0
+noise2,PSM-BF-tol fixed10,Tomita1,1008,0,2,100.0
+noise2,RPNI-tol oracle,Tomita1,1008,5,2,100.0
+noise2,PSM-BF-tol oracle,Tomita1,1008,5,2,100.0
+noise2,RPNI-tol fixed10,Tomita1,1008,5,2,100.0
+noise2,PSM-BF-tol fixed10,Tomita1,1008,5,2,100.0
+noise2,RPNI-tol oracle,Tomita1,1008,10,2,100.0
+noise2,PSM-BF-tol oracle,Tomita1,1008,10,2,100.0
+noise2,RPNI-tol oracle,Tomita1,1008,20,2,97.774
+noise2,PSM-BF-tol oracle,Tomita1,1008,20,2,97.774
+noise2,RPNI-tol fixed10,Tomita1,1008,20,2,97.774
+noise2,PSM-BF-tol fixed10,Tomita1,1008,20,2,97.774
+noise2,RPNI-tol oracle,Tomita1,1009,0,2,100.0
+noise2,PSM-BF-tol oracle,Tomita1,1009,0,2,100.0
+noise2,RPNI-tol fixed10,Tomita1,1009,0,2,100.0
+noise2,PSM-BF-tol fixed10,Tomita1,1009,0,2,100.0
+noise2,RPNI-tol oracle,Tomita1,1009,5,5,100.0
+noise2,PSM-BF-tol oracle,Tomita1,1009,5,5,100.0
+noise2,RPNI-tol fixed10,Tomita1,1009,5,5,100.0
+noise2,PSM-BF-tol fixed10,Tomita1,1009,5,5,100.0
+noise2,RPNI-tol oracle,Tomita1,1009,10,7,66.667
+noise2,PSM-BF-tol oracle,Tomita1,1009,10,7,66.667
+noise2,RPNI-tol oracle,Tomita1,1009,20,5,70.108
+noise2,PSM-BF-tol oracle,Tomita1,1009,20,5,85.066
+noise2,RPNI-tol fixed10,Tomita1,1009,20,6,93.952
+noise2,PSM-BF-tol fixed10,Tomita1,1009,20,5,92.882
+noise2,RPNI-tol oracle,Tomita2,1000,0,2,97.739
+noise2,PSM-BF-tol oracle,Tomita2,1000,0,2,97.739
+noise2,RPNI-tol fixed10,Tomita2,1000,0,2,97.739
+noise2,PSM-BF-tol fixed10,Tomita2,1000,0,2,97.739
+noise2,RPNI-tol oracle,Tomita2,1000,5,3,96.389
+noise2,PSM-BF-tol oracle,Tomita2,1000,5,3,96.389
+noise2,RPNI-tol fixed10,Tomita2,1000,5,3,96.389
+noise2,PSM-BF-tol fixed10,Tomita2,1000,5,3,96.389
+noise2,RPNI-tol oracle,Tomita2,1000,10,3,74.236
+noise2,PSM-BF-tol oracle,Tomita2,1000,10,3,74.236
+noise2,RPNI-tol oracle,Tomita2,1000,20,2,97.739
+noise2,PSM-BF-tol oracle,Tomita2,1000,20,2,97.739
+noise2,RPNI-tol fixed10,Tomita2,1000,20,2,97.739
+noise2,PSM-BF-tol fixed10,Tomita2,1000,20,2,97.739
+noise2,RPNI-tol oracle,Tomita2,1001,0,2,97.739
+noise2,PSM-BF-tol oracle,Tomita2,1001,0,2,97.739
+noise2,RPNI-tol fixed10,Tomita2,1001,0,2,97.739
+noise2,PSM-BF-tol fixed10,Tomita2,1001,0,2,97.739
+noise2,RPNI-tol oracle,Tomita2,1001,5,2,97.739
+noise2,PSM-BF-tol oracle,Tomita2,1001,5,2,97.739
+noise2,RPNI-tol fixed10,Tomita2,1001,5,2,97.739
+noise2,PSM-BF-tol fixed10,Tomita2,1001,5,2,97.739
+noise2,RPNI-tol oracle,Tomita2,1001,10,2,94.03
+noise2,PSM-BF-tol oracle,Tomita2,1001,10,2,94.03
+noise2,RPNI-tol oracle,Tomita2,1001,20,2,97.739
+noise2,PSM-BF-tol oracle,Tomita2,1001,20,2,97.739
+noise2,RPNI-tol fixed10,Tomita2,1001,20,2,97.739
+noise2,PSM-BF-tol fixed10,Tomita2,1001,20,2,97.739
+noise2,RPNI-tol oracle,Tomita2,1002,0,2,97.739
+noise2,PSM-BF-tol oracle,Tomita2,1002,0,2,97.739
+noise2,RPNI-tol fixed10,Tomita2,1002,0,2,97.739
+noise2,PSM-BF-tol fixed10,Tomita2,1002,0,2,97.739
+noise2,RPNI-tol oracle,Tomita2,1002,5,2,97.739
+noise2,PSM-BF-tol oracle,Tomita2,1002,5,2,97.739
+noise2,RPNI-tol fixed10,Tomita2,1002,5,2,97.739
+noise2,PSM-BF-tol fixed10,Tomita2,1002,5,2,97.739
+noise2,RPNI-tol oracle,Tomita2,1002,10,7,45.704
+noise2,PSM-BF-tol oracle,Tomita2,1002,10,7,45.704
+noise2,RPNI-tol oracle,Tomita2,1002,20,4,87.521
+noise2,PSM-BF-tol oracle,Tomita2,1002,20,4,89.886
+noise2,RPNI-tol fixed10,Tomita2,1002,20,4,87.521
+noise2,PSM-BF-tol fixed10,Tomita2,1002,20,4,89.886
+noise2,RPNI-tol oracle,Tomita2,1003,0,2,97.739
+noise2,PSM-BF-tol oracle,Tomita2,1003,0,2,97.739
+noise2,RPNI-tol fixed10,Tomita2,1003,0,2,97.739
+noise2,PSM-BF-tol fixed10,Tomita2,1003,0,2,97.739
+noise2,RPNI-tol oracle,Tomita2,1003,5,2,97.739
+noise2,PSM-BF-tol oracle,Tomita2,1003,5,2,97.739
+noise2,RPNI-tol fixed10,Tomita2,1003,5,2,97.739
+noise2,PSM-BF-tol fixed10,Tomita2,1003,5,2,97.739
+noise2,RPNI-tol oracle,Tomita2,1003,10,2,97.739
+noise2,PSM-BF-tol oracle,Tomita2,1003,10,2,97.739
+noise2,RPNI-tol oracle,Tomita2,1003,20,2,97.739
+noise2,PSM-BF-tol oracle,Tomita2,1003,20,2,97.739
+noise2,RPNI-tol fixed10,Tomita2,1003,20,2,97.739
+noise2,PSM-BF-tol fixed10,Tomita2,1003,20,2,97.739
+noise2,RPNI-tol oracle,Tomita2,1004,0,3,98.112
+noise2,PSM-BF-tol oracle,Tomita2,1004,0,3,98.112
+noise2,RPNI-tol fixed10,Tomita2,1004,0,3,98.112
+noise2,PSM-BF-tol fixed10,Tomita2,1004,0,3,98.112
+noise2,RPNI-tol oracle,Tomita2,1004,5,3,98.112
+noise2,PSM-BF-tol oracle,Tomita2,1004,5,3,98.112
+noise2,RPNI-tol fixed10,Tomita2,1004,5,3,98.112
+noise2,PSM-BF-tol fixed10,Tomita2,1004,5,3,98.112
+noise2,RPNI-tol oracle,Tomita2,1004,10,3,98.112
+noise2,PSM-BF-tol oracle,Tomita2,1004,10,3,98.112
+noise2,RPNI-tol oracle,Tomita2,1004,20,5,53.91
+noise2,PSM-BF-tol oracle,Tomita2,1004,20,5,53.91
+noise2,RPNI-tol fixed10,Tomita2,1004,20,5,53.91
+noise2,PSM-BF-tol fixed10,Tomita2,1004,20,5,53.91
+noise2,RPNI-tol oracle,Tomita2,1005,0,2,97.739
+noise2,PSM-BF-tol oracle,Tomita2,1005,0,2,97.739
+noise2,RPNI-tol fixed10,Tomita2,1005,0,2,97.739
+noise2,PSM-BF-tol fixed10,Tomita2,1005,0,2,97.739
+noise2,RPNI-tol oracle,Tomita2,1005,5,2,97.739
+noise2,PSM-BF-tol oracle,Tomita2,1005,5,2,97.739
+noise2,RPNI-tol fixed10,Tomita2,1005,5,2,97.739
+noise2,PSM-BF-tol fixed10,Tomita2,1005,5,2,97.739
+noise2,RPNI-tol oracle,Tomita2,1005,10,2,97.739
+noise2,PSM-BF-tol oracle,Tomita2,1005,10,2,97.739
+noise2,RPNI-tol oracle,Tomita2,1005,20,5,48.326
+noise2,PSM-BF-tol oracle,Tomita2,1005,20,7,52.707
+noise2,RPNI-tol fixed10,Tomita2,1005,20,5,48.326
+noise2,PSM-BF-tol fixed10,Tomita2,1005,20,7,52.707
+noise2,RPNI-tol oracle,Tomita2,1006,0,2,97.739
+noise2,PSM-BF-tol oracle,Tomita2,1006,0,2,97.739
+noise2,RPNI-tol fixed10,Tomita2,1006,0,2,97.739
+noise2,PSM-BF-tol fixed10,Tomita2,1006,0,2,97.739
+noise2,RPNI-tol oracle,Tomita2,1006,5,2,97.739
+noise2,PSM-BF-tol oracle,Tomita2,1006,5,2,97.739
+noise2,RPNI-tol fixed10,Tomita2,1006,5,2,97.739
+noise2,PSM-BF-tol fixed10,Tomita2,1006,5,2,97.739
+noise2,RPNI-tol oracle,Tomita2,1006,10,2,97.739
+noise2,PSM-BF-tol oracle,Tomita2,1006,10,2,97.739
+noise2,RPNI-tol oracle,Tomita2,1006,20,4,49.878
+noise2,PSM-BF-tol oracle,Tomita2,1006,20,4,49.878
+noise2,RPNI-tol fixed10,Tomita2,1006,20,4,49.878
+noise2,PSM-BF-tol fixed10,Tomita2,1006,20,4,49.878
+noise2,RPNI-tol oracle,Tomita2,1007,0,2,97.739
+noise2,PSM-BF-tol oracle,Tomita2,1007,0,2,97.739
+noise2,RPNI-tol fixed10,Tomita2,1007,0,2,97.739
+noise2,PSM-BF-tol fixed10,Tomita2,1007,0,2,97.739
+noise2,RPNI-tol oracle,Tomita2,1007,5,3,55.773
+noise2,PSM-BF-tol oracle,Tomita2,1007,5,4,53.854
+noise2,RPNI-tol fixed10,Tomita2,1007,5,3,55.773
+noise2,PSM-BF-tol fixed10,Tomita2,1007,5,4,53.854
+noise2,RPNI-tol oracle,Tomita2,1007,10,2,97.739
+noise2,PSM-BF-tol oracle,Tomita2,1007,10,2,97.739
+noise2,RPNI-tol oracle,Tomita2,1007,20,3,85.739
+noise2,PSM-BF-tol oracle,Tomita2,1007,20,3,85.739
+noise2,RPNI-tol fixed10,Tomita2,1007,20,3,85.739
+noise2,PSM-BF-tol fixed10,Tomita2,1007,20,3,85.739
+noise2,RPNI-tol oracle,Tomita2,1008,0,2,97.739
+noise2,PSM-BF-tol oracle,Tomita2,1008,0,2,97.739
+noise2,RPNI-tol fixed10,Tomita2,1008,0,2,97.739
+noise2,PSM-BF-tol fixed10,Tomita2,1008,0,2,97.739
+noise2,RPNI-tol oracle,Tomita2,1008,5,2,97.739
+noise2,PSM-BF-tol oracle,Tomita2,1008,5,2,97.739
+noise2,RPNI-tol fixed10,Tomita2,1008,5,2,97.739
+noise2,PSM-BF-tol fixed10,Tomita2,1008,5,2,97.739
+noise2,RPNI-tol oracle,Tomita2,1008,10,2,97.739
+noise2,PSM-BF-tol oracle,Tomita2,1008,10,2,97.739
+noise2,RPNI-tol oracle,Tomita2,1008,20,5,50.077
+noise2,PSM-BF-tol oracle,Tomita2,1008,20,6,54.122
+noise2,RPNI-tol fixed10,Tomita2,1008,20,5,50.077
+noise2,PSM-BF-tol fixed10,Tomita2,1008,20,6,54.122
+noise2,RPNI-tol oracle,Tomita2,1009,0,2,97.739
+noise2,PSM-BF-tol oracle,Tomita2,1009,0,2,97.739
+noise2,RPNI-tol fixed10,Tomita2,1009,0,2,97.739
+noise2,PSM-BF-tol fixed10,Tomita2,1009,0,2,97.739
+noise2,RPNI-tol oracle,Tomita2,1009,5,3,93.291
+noise2,PSM-BF-tol oracle,Tomita2,1009,5,3,94.098
+noise2,RPNI-tol fixed10,Tomita2,1009,5,3,93.291
+noise2,PSM-BF-tol fixed10,Tomita2,1009,5,3,94.098
+noise2,RPNI-tol oracle,Tomita2,1009,10,3,62.927
+noise2,PSM-BF-tol oracle,Tomita2,1009,10,3,62.927
+noise2,RPNI-tol oracle,Tomita2,1009,20,4,93.291
+noise2,PSM-BF-tol oracle,Tomita2,1009,20,4,93.291
+noise2,RPNI-tol fixed10,Tomita2,1009,20,4,93.291
+noise2,PSM-BF-tol fixed10,Tomita2,1009,20,4,93.291
+noise2,RPNI-tol oracle,Tomita3,1000,0,17,51.619
+noise2,PSM-BF-tol oracle,Tomita3,1000,0,4,100.0
+noise2,RPNI-tol fixed10,Tomita3,1000,0,21,51.647
+noise2,PSM-BF-tol fixed10,Tomita3,1000,0,7,89.132
+noise2,RPNI-tol oracle,Tomita3,1000,5,17,51.619
+noise2,PSM-BF-tol oracle,Tomita3,1000,5,4,100.0
+noise2,RPNI-tol fixed10,Tomita3,1000,5,19,53.268
+noise2,PSM-BF-tol fixed10,Tomita3,1000,5,7,89.132
+noise2,RPNI-tol oracle,Tomita3,1000,10,17,54.128
+noise2,PSM-BF-tol oracle,Tomita3,1000,10,10,83.684
+noise2,RPNI-tol oracle,Tomita3,1000,20,15,53.241
+noise2,PSM-BF-tol oracle,Tomita3,1000,20,13,79.645
+noise2,RPNI-tol fixed10,Tomita3,1000,20,20,51.651
+noise2,PSM-BF-tol fixed10,Tomita3,1000,20,14,78.367
+noise2,RPNI-tol oracle,Tomita3,1001,0,4,100.0
+noise2,PSM-BF-tol oracle,Tomita3,1001,0,10,86.058
+noise2,RPNI-tol fixed10,Tomita3,1001,0,17,61.239
+noise2,PSM-BF-tol fixed10,Tomita3,1001,0,10,70.348
+noise2,RPNI-tol oracle,Tomita3,1001,5,19,53.678
+noise2,PSM-BF-tol oracle,Tomita3,1001,5,19,55.685
+noise2,RPNI-tol fixed10,Tomita3,1001,5,15,60.185
+noise2,PSM-BF-tol fixed10,Tomita3,1001,5,16,61.721
+noise2,RPNI-tol oracle,Tomita3,1001,10,19,52.231
+noise2,PSM-BF-tol oracle,Tomita3,1001,10,14,78.779
+noise2,RPNI-tol oracle,Tomita3,1001,20,18,50.481
+noise2,PSM-BF-tol oracle,Tomita3,1001,20,16,59.054
+noise2,RPNI-tol fixed10,Tomita3,1001,20,21,52.861
+noise2,PSM-BF-tol fixed10,Tomita3,1001,20,19,54.29
+noise2,RPNI-tol oracle,Tomita3,1002,0,4,100.0
+noise2,PSM-BF-tol oracle,Tomita3,1002,0,4,100.0
+noise2,RPNI-tol fixed10,Tomita3,1002,0,16,51.518
+noise2,PSM-BF-tol fixed10,Tomita3,1002,0,6,79.432
+noise2,RPNI-tol oracle,Tomita3,1002,5,11,80.559
+noise2,PSM-BF-tol oracle,Tomita3,1002,5,12,98.234
+noise2,RPNI-tol fixed10,Tomita3,1002,5,14,71.805
+noise2,PSM-BF-tol fixed10,Tomita3,1002,5,12,77.453
+noise2,RPNI-tol oracle,Tomita3,1002,10,14,57.625
+noise2,PSM-BF-tol oracle,Tomita3,1002,10,12,74.914
+noise2,RPNI-tol oracle,Tomita3,1002,20,17,69.137
+noise2,PSM-BF-tol oracle,Tomita3,1002,20,17,69.479
+noise2,RPNI-tol fixed10,Tomita3,1002,20,18,63.811
+noise2,PSM-BF-tol fixed10,Tomita3,1002,20,17,69.705
+noise2,RPNI-tol oracle,Tomita3,1003,0,19,54.507
+noise2,PSM-BF-tol oracle,Tomita3,1003,0,6,94.116
+noise2,RPNI-tol fixed10,Tomita3,1003,0,10,69.991
+noise2,PSM-BF-tol fixed10,Tomita3,1003,0,3,92.501
+noise2,RPNI-tol oracle,Tomita3,1003,5,17,51.179
+noise2,PSM-BF-tol oracle,Tomita3,1003,5,10,92.795
+noise2,RPNI-tol fixed10,Tomita3,1003,5,13,61.774
+noise2,PSM-BF-tol fixed10,Tomita3,1003,5,10,86.835
+noise2,RPNI-tol oracle,Tomita3,1003,10,16,51.37
+noise2,PSM-BF-tol oracle,Tomita3,1003,10,12,82.752
+noise2,RPNI-tol oracle,Tomita3,1003,20,13,55.694
+noise2,PSM-BF-tol oracle,Tomita3,1003,20,17,60.605
+noise2,RPNI-tol fixed10,Tomita3,1003,20,16,50.543
+noise2,PSM-BF-tol fixed10,Tomita3,1003,20,16,56.118
+noise2,RPNI-tol oracle,Tomita3,1004,0,18,58.503
+noise2,PSM-BF-tol oracle,Tomita3,1004,0,4,100.0
+noise2,RPNI-tol fixed10,Tomita3,1004,0,19,51.79
+noise2,PSM-BF-tol fixed10,Tomita3,1004,0,4,100.0
+noise2,RPNI-tol oracle,Tomita3,1004,5,17,52.359
+noise2,PSM-BF-tol oracle,Tomita3,1004,5,7,97.843
+noise2,RPNI-tol fixed10,Tomita3,1004,5,17,51.647
+noise2,PSM-BF-tol fixed10,Tomita3,1004,5,7,97.843
+noise2,RPNI-tol oracle,Tomita3,1004,10,18,52.764
+noise2,PSM-BF-tol oracle,Tomita3,1004,10,8,82.971
+noise2,RPNI-tol oracle,Tomita3,1004,20,17,47.735
+noise2,PSM-BF-tol oracle,Tomita3,1004,20,9,88.937
+noise2,RPNI-tol fixed10,Tomita3,1004,20,16,49.225
+noise2,PSM-BF-tol fixed10,Tomita3,1004,20,13,83.652
+noise2,RPNI-tol oracle,Tomita3,1005,0,20,55.982
+noise2,PSM-BF-tol oracle,Tomita3,1005,0,4,100.0
+noise2,RPNI-tol fixed10,Tomita3,1005,0,16,56.803
+noise2,PSM-BF-tol fixed10,Tomita3,1005,0,4,100.0
+noise2,RPNI-tol oracle,Tomita3,1005,5,16,54.805
+noise2,PSM-BF-tol oracle,Tomita3,1005,5,4,100.0
+noise2,RPNI-tol fixed10,Tomita3,1005,5,17,55.208
+noise2,PSM-BF-tol fixed10,Tomita3,1005,5,4,100.0
+noise2,RPNI-tol oracle,Tomita3,1005,10,18,53.323
+noise2,PSM-BF-tol oracle,Tomita3,1005,10,6,96.079
+noise2,RPNI-tol oracle,Tomita3,1005,20,16,57.741
+noise2,PSM-BF-tol oracle,Tomita3,1005,20,11,94.178
+noise2,RPNI-tol fixed10,Tomita3,1005,20,16,60.014
+noise2,PSM-BF-tol fixed10,Tomita3,1005,20,15,90.053
+noise2,RPNI-tol oracle,Tomita3,1006,0,18,54.669
+noise2,PSM-BF-tol oracle,Tomita3,1006,0,4,100.0
+noise2,RPNI-tol fixed10,Tomita3,1006,0,18,53.231
+noise2,PSM-BF-tol fixed10,Tomita3,1006,0,11,72.166
+noise2,RPNI-tol oracle,Tomita3,1006,5,17,53.794
+noise2,PSM-BF-tol oracle,Tomita3,1006,5,13,73.469
+noise2,RPNI-tol fixed10,Tomita3,1006,5,19,53.23
+noise2,PSM-BF-tol fixed10,Tomita3,1006,5,11,70.829
+noise2,RPNI-tol oracle,Tomita3,1006,10,17,47.718
+noise2,PSM-BF-tol oracle,Tomita3,1006,10,13,86.598
+noise2,RPNI-tol oracle,Tomita3,1006,20,15,58.817
+noise2,PSM-BF-tol oracle,Tomita3,1006,20,16,54.277
+noise2,RPNI-tol fixed10,Tomita3,1006,20,17,63.339
+noise2,PSM-BF-tol fixed10,Tomita3,1006,20,20,55.914
+noise2,RPNI-tol oracle,Tomita3,1007,0,17,52.055
+noise2,PSM-BF-tol oracle,Tomita3,1007,0,4,100.0
+noise2,RPNI-tol fixed10,Tomita3,1007,0,16,54.311
+noise2,PSM-BF-tol fixed10,Tomita3,1007,0,9,88.487
+noise2,RPNI-tol oracle,Tomita3,1007,5,18,51.732
+noise2,PSM-BF-tol oracle,Tomita3,1007,5,12,81.008
+noise2,RPNI-tol fixed10,Tomita3,1007,5,14,49.049
+noise2,PSM-BF-tol fixed10,Tomita3,1007,5,11,84.488
+noise2,RPNI-tol oracle,Tomita3,1007,10,19,48.1
+noise2,PSM-BF-tol oracle,Tomita3,1007,10,12,86.418
+noise2,RPNI-tol oracle,Tomita3,1007,20,17,50.875
+noise2,PSM-BF-tol oracle,Tomita3,1007,20,12,63.598
+noise2,RPNI-tol fixed10,Tomita3,1007,20,18,51.789
+noise2,PSM-BF-tol fixed10,Tomita3,1007,20,14,70.703
+noise2,RPNI-tol oracle,Tomita3,1008,0,15,65.306
+noise2,PSM-BF-tol oracle,Tomita3,1008,0,5,95.271
+noise2,RPNI-tol fixed10,Tomita3,1008,0,11,70.279
+noise2,PSM-BF-tol fixed10,Tomita3,1008,0,3,92.519
+noise2,RPNI-tol oracle,Tomita3,1008,5,20,52.553
+noise2,PSM-BF-tol oracle,Tomita3,1008,5,17,58.706
+noise2,RPNI-tol fixed10,Tomita3,1008,5,15,63.772
+noise2,PSM-BF-tol fixed10,Tomita3,1008,5,17,76.057
+noise2,RPNI-tol oracle,Tomita3,1008,10,19,51.527
+noise2,PSM-BF-tol oracle,Tomita3,1008,10,16,58.756
+noise2,RPNI-tol oracle,Tomita3,1008,20,15,62.297
+noise2,PSM-BF-tol oracle,Tomita3,1008,20,12,69.317
+noise2,RPNI-tol fixed10,Tomita3,1008,20,15,52.906
+noise2,PSM-BF-tol fixed10,Tomita3,1008,20,14,65.537
+noise2,RPNI-tol oracle,Tomita3,1009,0,4,100.0
+noise2,PSM-BF-tol oracle,Tomita3,1009,0,4,100.0
+noise2,RPNI-tol fixed10,Tomita3,1009,0,3,92.5
+noise2,PSM-BF-tol fixed10,Tomita3,1009,0,3,92.5
+noise2,RPNI-tol oracle,Tomita3,1009,5,16,54.518
+noise2,PSM-BF-tol oracle,Tomita3,1009,5,18,66.471
+noise2,RPNI-tol fixed10,Tomita3,1009,5,16,72.353
+noise2,PSM-BF-tol fixed10,Tomita3,1009,5,12,89.783
+noise2,RPNI-tol oracle,Tomita3,1009,10,20,54.534
+noise2,PSM-BF-tol oracle,Tomita3,1009,10,16,68.844
+noise2,RPNI-tol oracle,Tomita3,1009,20,11,74.71
+noise2,PSM-BF-tol oracle,Tomita3,1009,20,14,51.121
+noise2,RPNI-tol fixed10,Tomita3,1009,20,19,58.207
+noise2,PSM-BF-tol fixed10,Tomita3,1009,20,18,51.267
+noise2,RPNI-tol oracle,Tomita4,1000,0,19,65.868
+noise2,PSM-BF-tol oracle,Tomita4,1000,0,3,100.0
+noise2,RPNI-tol fixed10,Tomita4,1000,0,17,55.697
+noise2,PSM-BF-tol fixed10,Tomita4,1000,0,3,100.0
+noise2,RPNI-tol oracle,Tomita4,1000,5,18,65.378
+noise2,PSM-BF-tol oracle,Tomita4,1000,5,9,98.899
+noise2,RPNI-tol fixed10,Tomita4,1000,5,16,58.377
+noise2,PSM-BF-tol fixed10,Tomita4,1000,5,8,99.011
+noise2,RPNI-tol oracle,Tomita4,1000,10,16,54.813
+noise2,PSM-BF-tol oracle,Tomita4,1000,10,12,87.258
+noise2,RPNI-tol oracle,Tomita4,1000,20,15,52.313
+noise2,PSM-BF-tol oracle,Tomita4,1000,20,13,63.688
+noise2,RPNI-tol fixed10,Tomita4,1000,20,17,50.897
+noise2,PSM-BF-tol fixed10,Tomita4,1000,20,15,68.71
+noise2,RPNI-tol oracle,Tomita4,1001,0,19,53.948
+noise2,PSM-BF-tol oracle,Tomita4,1001,0,4,90.184
+noise2,RPNI-tol fixed10,Tomita4,1001,0,16,53.953
+noise2,PSM-BF-tol fixed10,Tomita4,1001,0,4,90.184
+noise2,RPNI-tol oracle,Tomita4,1001,5,16,55.042
+noise2,PSM-BF-tol oracle,Tomita4,1001,5,9,89.026
+noise2,RPNI-tol fixed10,Tomita4,1001,5,15,55.655
+noise2,PSM-BF-tol fixed10,Tomita4,1001,5,15,64.773
+noise2,RPNI-tol oracle,Tomita4,1001,10,19,53.721
+noise2,PSM-BF-tol oracle,Tomita4,1001,10,12,69.451
+noise2,RPNI-tol oracle,Tomita4,1001,20,19,46.282
+noise2,PSM-BF-tol oracle,Tomita4,1001,20,12,57.408
+noise2,RPNI-tol fixed10,Tomita4,1001,20,20,50.877
+noise2,PSM-BF-tol fixed10,Tomita4,1001,20,16,61.227
+noise2,RPNI-tol oracle,Tomita4,1002,0,18,56.296
+noise2,PSM-BF-tol oracle,Tomita4,1002,0,11,83.426
+noise2,RPNI-tol fixed10,Tomita4,1002,0,17,52.2
+noise2,PSM-BF-tol fixed10,Tomita4,1002,0,4,95.861
+noise2,RPNI-tol oracle,Tomita4,1002,5,17,55.261
+noise2,PSM-BF-tol oracle,Tomita4,1002,5,16,70.571
+noise2,RPNI-tol fixed10,Tomita4,1002,5,18,51.749
+noise2,PSM-BF-tol fixed10,Tomita4,1002,5,22,50.91
+noise2,RPNI-tol oracle,Tomita4,1002,10,16,62.651
+noise2,PSM-BF-tol oracle,Tomita4,1002,10,15,71.355
+noise2,RPNI-tol oracle,Tomita4,1002,20,17,47.791
+noise2,PSM-BF-tol oracle,Tomita4,1002,20,15,50.553
+noise2,RPNI-tol fixed10,Tomita4,1002,20,18,51.632
+noise2,PSM-BF-tol fixed10,Tomita4,1002,20,17,54.941
+noise2,RPNI-tol oracle,Tomita4,1003,0,19,53.771
+noise2,PSM-BF-tol oracle,Tomita4,1003,0,3,100.0
+noise2,RPNI-tol fixed10,Tomita4,1003,0,14,63.455
+noise2,PSM-BF-tol fixed10,Tomita4,1003,0,3,100.0
+noise2,RPNI-tol oracle,Tomita4,1003,5,15,54.954
+noise2,PSM-BF-tol oracle,Tomita4,1003,5,14,92.91
+noise2,RPNI-tol fixed10,Tomita4,1003,5,13,52.216
+noise2,PSM-BF-tol fixed10,Tomita4,1003,5,8,96.899
+noise2,RPNI-tol oracle,Tomita4,1003,10,16,58.994
+noise2,PSM-BF-tol oracle,Tomita4,1003,10,13,80.264
+noise2,RPNI-tol oracle,Tomita4,1003,20,18,50.95
+noise2,PSM-BF-tol oracle,Tomita4,1003,20,11,92.517
+noise2,RPNI-tol fixed10,Tomita4,1003,20,18,51.525
+noise2,PSM-BF-tol fixed10,Tomita4,1003,20,14,81.392
+noise2,RPNI-tol oracle,Tomita4,1004,0,18,57.444
+noise2,PSM-BF-tol oracle,Tomita4,1004,0,3,100.0
+noise2,RPNI-tol fixed10,Tomita4,1004,0,19,50.827
+noise2,PSM-BF-tol fixed10,Tomita4,1004,0,3,100.0
+noise2,RPNI-tol oracle,Tomita4,1004,5,20,54.592
+noise2,PSM-BF-tol oracle,Tomita4,1004,5,15,65.211
+noise2,RPNI-tol fixed10,Tomita4,1004,5,14,61.995
+noise2,PSM-BF-tol fixed10,Tomita4,1004,5,15,82.419
+noise2,RPNI-tol oracle,Tomita4,1004,10,18,52.587
+noise2,PSM-BF-tol oracle,Tomita4,1004,10,15,74.607
+noise2,RPNI-tol oracle,Tomita4,1004,20,14,52.655
+noise2,PSM-BF-tol oracle,Tomita4,1004,20,12,78.825
+noise2,RPNI-tol fixed10,Tomita4,1004,20,16,57.887
+noise2,PSM-BF-tol fixed10,Tomita4,1004,20,14,64.584
+noise2,RPNI-tol oracle,Tomita4,1005,0,17,57.551
+noise2,PSM-BF-tol oracle,Tomita4,1005,0,3,100.0
+noise2,RPNI-tol fixed10,Tomita4,1005,0,17,54.621
+noise2,PSM-BF-tol fixed10,Tomita4,1005,0,3,100.0
+noise2,RPNI-tol oracle,Tomita4,1005,5,19,58.709
+noise2,PSM-BF-tol oracle,Tomita4,1005,5,7,93.048
+noise2,RPNI-tol fixed10,Tomita4,1005,5,19,56.487
+noise2,PSM-BF-tol fixed10,Tomita4,1005,5,8,93.845
+noise2,RPNI-tol oracle,Tomita4,1005,10,16,58.31
+noise2,PSM-BF-tol oracle,Tomita4,1005,10,12,73.055
+noise2,RPNI-tol oracle,Tomita4,1005,20,19,55.982
+noise2,PSM-BF-tol oracle,Tomita4,1005,20,11,75.691
+noise2,RPNI-tol fixed10,Tomita4,1005,20,15,58.623
+noise2,PSM-BF-tol fixed10,Tomita4,1005,20,18,69.02
+noise2,RPNI-tol oracle,Tomita4,1006,0,20,47.571
+noise2,PSM-BF-tol oracle,Tomita4,1006,0,3,100.0
+noise2,RPNI-tol fixed10,Tomita4,1006,0,16,54.54
+noise2,PSM-BF-tol fixed10,Tomita4,1006,0,3,100.0
+noise2,RPNI-tol oracle,Tomita4,1006,5,19,53.679
+noise2,PSM-BF-tol oracle,Tomita4,1006,5,5,95.717
+noise2,RPNI-tol fixed10,Tomita4,1006,5,16,56.92
+noise2,PSM-BF-tol fixed10,Tomita4,1006,5,5,95.717
+noise2,RPNI-tol oracle,Tomita4,1006,10,17,53.802
+noise2,PSM-BF-tol oracle,Tomita4,1006,10,14,82.428
+noise2,RPNI-tol oracle,Tomita4,1006,20,16,58.768
+noise2,PSM-BF-tol oracle,Tomita4,1006,20,8,82.764
+noise2,RPNI-tol fixed10,Tomita4,1006,20,18,53.223
+noise2,PSM-BF-tol fixed10,Tomita4,1006,20,9,85.487
+noise2,RPNI-tol oracle,Tomita4,1007,0,13,67.436
+noise2,PSM-BF-tol oracle,Tomita4,1007,0,4,100.0
+noise2,RPNI-tol fixed10,Tomita4,1007,0,13,62.158
+noise2,PSM-BF-tol fixed10,Tomita4,1007,0,4,95.864
+noise2,RPNI-tol oracle,Tomita4,1007,5,19,56.412
+noise2,PSM-BF-tol oracle,Tomita4,1007,5,16,70.595
+noise2,RPNI-tol fixed10,Tomita4,1007,5,13,63.577
+noise2,PSM-BF-tol fixed10,Tomita4,1007,5,14,73.009
+noise2,RPNI-tol oracle,Tomita4,1007,10,16,57.55
+noise2,PSM-BF-tol oracle,Tomita4,1007,10,14,65.345
+noise2,RPNI-tol oracle,Tomita4,1007,20,16,55.229
+noise2,PSM-BF-tol oracle,Tomita4,1007,20,18,50.635
+noise2,RPNI-tol fixed10,Tomita4,1007,20,17,55.882
+noise2,PSM-BF-tol fixed10,Tomita4,1007,20,19,54.145
+noise2,RPNI-tol oracle,Tomita4,1008,0,17,58.739
+noise2,PSM-BF-tol oracle,Tomita4,1008,0,3,100.0
+noise2,RPNI-tol fixed10,Tomita4,1008,0,18,59.331
+noise2,PSM-BF-tol fixed10,Tomita4,1008,0,3,100.0
+noise2,RPNI-tol oracle,Tomita4,1008,5,15,54.173
+noise2,PSM-BF-tol oracle,Tomita4,1008,5,15,67.631
+noise2,RPNI-tol fixed10,Tomita4,1008,5,18,51.579
+noise2,PSM-BF-tol fixed10,Tomita4,1008,5,11,81.441
+noise2,RPNI-tol oracle,Tomita4,1008,10,16,54.826
+noise2,PSM-BF-tol oracle,Tomita4,1008,10,16,58.61
+noise2,RPNI-tol oracle,Tomita4,1008,20,14,54.672
+noise2,PSM-BF-tol oracle,Tomita4,1008,20,17,56.761
+noise2,RPNI-tol fixed10,Tomita4,1008,20,15,58.631
+noise2,PSM-BF-tol fixed10,Tomita4,1008,20,15,70.003
+noise2,RPNI-tol oracle,Tomita4,1009,0,19,51.12
+noise2,PSM-BF-tol oracle,Tomita4,1009,0,3,100.0
+noise2,RPNI-tol fixed10,Tomita4,1009,0,18,56.403
+noise2,PSM-BF-tol fixed10,Tomita4,1009,0,3,100.0
+noise2,RPNI-tol oracle,Tomita4,1009,5,21,57.16
+noise2,PSM-BF-tol oracle,Tomita4,1009,5,8,93.407
+noise2,RPNI-tol fixed10,Tomita4,1009,5,16,54.05
+noise2,PSM-BF-tol fixed10,Tomita4,1009,5,8,93.329
+noise2,RPNI-tol oracle,Tomita4,1009,10,18,53.849
+noise2,PSM-BF-tol oracle,Tomita4,1009,10,8,93.924
+noise2,RPNI-tol oracle,Tomita4,1009,20,20,50.706
+noise2,PSM-BF-tol oracle,Tomita4,1009,20,18,57.446
+noise2,RPNI-tol fixed10,Tomita4,1009,20,19,50.674
+noise2,PSM-BF-tol fixed10,Tomita4,1009,20,17,65.181
+noise2,RPNI-tol oracle,Tomita5,1000,0,16,67.21
+noise2,PSM-BF-tol oracle,Tomita5,1000,0,20,50.37
+noise2,RPNI-tol fixed10,Tomita5,1000,0,17,49.946
+noise2,PSM-BF-tol fixed10,Tomita5,1000,0,17,50.264
+noise2,RPNI-tol oracle,Tomita5,1000,5,19,49.451
+noise2,PSM-BF-tol oracle,Tomita5,1000,5,18,49.702
+noise2,RPNI-tol fixed10,Tomita5,1000,5,18,48.678
+noise2,PSM-BF-tol fixed10,Tomita5,1000,5,18,50.589
+noise2,RPNI-tol oracle,Tomita5,1000,10,18,49.265
+noise2,PSM-BF-tol oracle,Tomita5,1000,10,17,51.683
+noise2,RPNI-tol oracle,Tomita5,1000,20,17,49.456
+noise2,PSM-BF-tol oracle,Tomita5,1000,20,14,66.133
+noise2,RPNI-tol fixed10,Tomita5,1000,20,17,50.635
+noise2,PSM-BF-tol fixed10,Tomita5,1000,20,16,55.605
+noise2,RPNI-tol oracle,Tomita5,1001,0,16,74.178
+noise2,PSM-BF-tol oracle,Tomita5,1001,0,14,74.371
+noise2,RPNI-tol fixed10,Tomita5,1001,0,18,49.711
+noise2,PSM-BF-tol fixed10,Tomita5,1001,0,16,55.51
+noise2,RPNI-tol oracle,Tomita5,1001,5,20,54.315
+noise2,PSM-BF-tol oracle,Tomita5,1001,5,18,50.328
+noise2,RPNI-tol fixed10,Tomita5,1001,5,22,50.119
+noise2,PSM-BF-tol fixed10,Tomita5,1001,5,14,48.413
+noise2,RPNI-tol oracle,Tomita5,1001,10,21,50.518
+noise2,PSM-BF-tol oracle,Tomita5,1001,10,19,56.97
+noise2,RPNI-tol oracle,Tomita5,1001,20,17,49.407
+noise2,PSM-BF-tol oracle,Tomita5,1001,20,16,64.579
+noise2,RPNI-tol fixed10,Tomita5,1001,20,18,49.769
+noise2,PSM-BF-tol fixed10,Tomita5,1001,20,17,65.941
+noise2,RPNI-tol oracle,Tomita5,1002,0,18,50.254
+noise2,PSM-BF-tol oracle,Tomita5,1002,0,20,49.393
+noise2,RPNI-tol fixed10,Tomita5,1002,0,18,49.831
+noise2,PSM-BF-tol fixed10,Tomita5,1002,0,20,49.258
+noise2,RPNI-tol oracle,Tomita5,1002,5,17,71.054
+noise2,PSM-BF-tol oracle,Tomita5,1002,5,17,64.809
+noise2,RPNI-tol fixed10,Tomita5,1002,5,19,49.842
+noise2,PSM-BF-tol fixed10,Tomita5,1002,5,19,49.5
+noise2,RPNI-tol oracle,Tomita5,1002,10,18,50.756
+noise2,PSM-BF-tol oracle,Tomita5,1002,10,16,58.622
+noise2,RPNI-tol oracle,Tomita5,1002,20,15,49.664
+noise2,PSM-BF-tol oracle,Tomita5,1002,20,14,48.243
+noise2,RPNI-tol fixed10,Tomita5,1002,20,15,50.153
+noise2,PSM-BF-tol fixed10,Tomita5,1002,20,18,48.917
+noise2,RPNI-tol oracle,Tomita5,1003,0,23,50.208
+noise2,PSM-BF-tol oracle,Tomita5,1003,0,21,49.97
+noise2,RPNI-tol fixed10,Tomita5,1003,0,11,77.922
+noise2,PSM-BF-tol fixed10,Tomita5,1003,0,12,74.114
+noise2,RPNI-tol oracle,Tomita5,1003,5,16,54.696
+noise2,PSM-BF-tol oracle,Tomita5,1003,5,19,54.722
+noise2,RPNI-tol fixed10,Tomita5,1003,5,20,50.092
+noise2,PSM-BF-tol fixed10,Tomita5,1003,5,16,62.472
+noise2,RPNI-tol oracle,Tomita5,1003,10,15,62.759
+noise2,PSM-BF-tol oracle,Tomita5,1003,10,14,69.951
+noise2,RPNI-tol oracle,Tomita5,1003,20,15,49.67
+noise2,PSM-BF-tol oracle,Tomita5,1003,20,14,49.284
+noise2,RPNI-tol fixed10,Tomita5,1003,20,18,49.781
+noise2,PSM-BF-tol fixed10,Tomita5,1003,20,18,49.632
+noise2,RPNI-tol oracle,Tomita5,1004,0,18,49.667
+noise2,PSM-BF-tol oracle,Tomita5,1004,0,15,79.809
+noise2,RPNI-tol fixed10,Tomita5,1004,0,19,49.607
+noise2,PSM-BF-tol fixed10,Tomita5,1004,0,17,50.562
+noise2,RPNI-tol oracle,Tomita5,1004,5,15,68.815
+noise2,PSM-BF-tol oracle,Tomita5,1004,5,19,49.107
+noise2,RPNI-tol fixed10,Tomita5,1004,5,16,73.431
+noise2,PSM-BF-tol fixed10,Tomita5,1004,5,18,49.062
+noise2,RPNI-tol oracle,Tomita5,1004,10,16,74.119
+noise2,PSM-BF-tol oracle,Tomita5,1004,10,17,58.433
+noise2,RPNI-tol oracle,Tomita5,1004,20,17,49.265
+noise2,PSM-BF-tol oracle,Tomita5,1004,20,15,49.584
+noise2,RPNI-tol fixed10,Tomita5,1004,20,18,58.434
+noise2,PSM-BF-tol fixed10,Tomita5,1004,20,15,63.588
+noise2,RPNI-tol oracle,Tomita5,1005,0,18,49.003
+noise2,PSM-BF-tol oracle,Tomita5,1005,0,18,49.6
+noise2,RPNI-tol fixed10,Tomita5,1005,0,20,53.436
+noise2,PSM-BF-tol fixed10,Tomita5,1005,0,11,82.065
+noise2,RPNI-tol oracle,Tomita5,1005,5,18,66.558
+noise2,PSM-BF-tol oracle,Tomita5,1005,5,20,54.271
+noise2,RPNI-tol fixed10,Tomita5,1005,5,20,52.39
+noise2,PSM-BF-tol fixed10,Tomita5,1005,5,16,70.035
+noise2,RPNI-tol oracle,Tomita5,1005,10,17,52.71
+noise2,PSM-BF-tol oracle,Tomita5,1005,10,17,62.921
+noise2,RPNI-tol oracle,Tomita5,1005,20,17,49.044
+noise2,PSM-BF-tol oracle,Tomita5,1005,20,18,69.434
+noise2,RPNI-tol fixed10,Tomita5,1005,20,17,50.651
+noise2,PSM-BF-tol fixed10,Tomita5,1005,20,18,52.461
+noise2,RPNI-tol oracle,Tomita5,1006,0,20,53.641
+noise2,PSM-BF-tol oracle,Tomita5,1006,0,20,48.716
+noise2,RPNI-tol fixed10,Tomita5,1006,0,18,49.825
+noise2,PSM-BF-tol fixed10,Tomita5,1006,0,17,49.56
+noise2,RPNI-tol oracle,Tomita5,1006,5,15,74.289
+noise2,PSM-BF-tol oracle,Tomita5,1006,5,17,50.605
+noise2,RPNI-tol fixed10,Tomita5,1006,5,14,49.521
+noise2,PSM-BF-tol fixed10,Tomita5,1006,5,13,49.624
+noise2,RPNI-tol oracle,Tomita5,1006,10,17,49.677
+noise2,PSM-BF-tol oracle,Tomita5,1006,10,20,49.244
+noise2,RPNI-tol oracle,Tomita5,1006,20,17,49.854
+noise2,PSM-BF-tol oracle,Tomita5,1006,20,17,50.648
+noise2,RPNI-tol fixed10,Tomita5,1006,20,16,51.761
+noise2,PSM-BF-tol fixed10,Tomita5,1006,20,15,49.552
+noise2,RPNI-tol oracle,Tomita5,1007,0,20,49.581
+noise2,PSM-BF-tol oracle,Tomita5,1007,0,19,49.629
+noise2,RPNI-tol fixed10,Tomita5,1007,0,17,49.898
+noise2,PSM-BF-tol fixed10,Tomita5,1007,0,20,49.106
+noise2,RPNI-tol oracle,Tomita5,1007,5,16,49.975
+noise2,PSM-BF-tol oracle,Tomita5,1007,5,19,50.693
+noise2,RPNI-tol fixed10,Tomita5,1007,5,18,50.144
+noise2,PSM-BF-tol fixed10,Tomita5,1007,5,19,50.436
+noise2,RPNI-tol oracle,Tomita5,1007,10,18,49.591
+noise2,PSM-BF-tol oracle,Tomita5,1007,10,20,49.932
+noise2,RPNI-tol oracle,Tomita5,1007,20,16,49.954
+noise2,PSM-BF-tol oracle,Tomita5,1007,20,16,50.064
+noise2,RPNI-tol fixed10,Tomita5,1007,20,20,49.926
+noise2,PSM-BF-tol fixed10,Tomita5,1007,20,18,50.084
+noise2,RPNI-tol oracle,Tomita5,1008,0,19,50.073
+noise2,PSM-BF-tol oracle,Tomita5,1008,0,19,54.893
+noise2,RPNI-tol fixed10,Tomita5,1008,0,17,50.017
+noise2,PSM-BF-tol fixed10,Tomita5,1008,0,16,49.874
+noise2,RPNI-tol oracle,Tomita5,1008,5,18,50.183
+noise2,PSM-BF-tol oracle,Tomita5,1008,5,19,49.678
+noise2,RPNI-tol fixed10,Tomita5,1008,5,16,49.442
+noise2,PSM-BF-tol fixed10,Tomita5,1008,5,19,50.321
+noise2,RPNI-tol oracle,Tomita5,1008,10,18,49.347
+noise2,PSM-BF-tol oracle,Tomita5,1008,10,20,54.821
+noise2,RPNI-tol oracle,Tomita5,1008,20,14,49.981
+noise2,PSM-BF-tol oracle,Tomita5,1008,20,19,49.428
+noise2,RPNI-tol fixed10,Tomita5,1008,20,19,49.98
+noise2,PSM-BF-tol fixed10,Tomita5,1008,20,19,48.316
+noise2,RPNI-tol oracle,Tomita5,1009,0,15,50.243
+noise2,PSM-BF-tol oracle,Tomita5,1009,0,13,75.827
+noise2,RPNI-tol fixed10,Tomita5,1009,0,14,49.596
+noise2,PSM-BF-tol fixed10,Tomita5,1009,0,12,70.361
+noise2,RPNI-tol oracle,Tomita5,1009,5,19,49.93
+noise2,PSM-BF-tol oracle,Tomita5,1009,5,17,51.143
+noise2,RPNI-tol fixed10,Tomita5,1009,5,15,50.222
+noise2,PSM-BF-tol fixed10,Tomita5,1009,5,17,49.481
+noise2,RPNI-tol oracle,Tomita5,1009,10,20,49.567
+noise2,PSM-BF-tol oracle,Tomita5,1009,10,15,70.526
+noise2,RPNI-tol oracle,Tomita5,1009,20,19,49.645
+noise2,PSM-BF-tol oracle,Tomita5,1009,20,17,49.464
+noise2,RPNI-tol fixed10,Tomita5,1009,20,19,49.119
+noise2,PSM-BF-tol fixed10,Tomita5,1009,20,20,49.694
+noise2,RPNI-tol oracle,Tomita6,1000,0,21,49.878
+noise2,PSM-BF-tol oracle,Tomita6,1000,0,18,49.705
+noise2,RPNI-tol fixed10,Tomita6,1000,0,18,50.314
+noise2,PSM-BF-tol fixed10,Tomita6,1000,0,16,49.885
+noise2,RPNI-tol oracle,Tomita6,1000,5,19,50.151
+noise2,PSM-BF-tol oracle,Tomita6,1000,5,19,49.168
+noise2,RPNI-tol fixed10,Tomita6,1000,5,18,50.033
+noise2,PSM-BF-tol fixed10,Tomita6,1000,5,18,46.666
+noise2,RPNI-tol oracle,Tomita6,1000,10,18,49.816
+noise2,PSM-BF-tol oracle,Tomita6,1000,10,18,49.96
+noise2,RPNI-tol oracle,Tomita6,1000,20,17,49.986
+noise2,PSM-BF-tol oracle,Tomita6,1000,20,16,50.196
+noise2,RPNI-tol fixed10,Tomita6,1000,20,16,49.713
+noise2,PSM-BF-tol fixed10,Tomita6,1000,20,16,48.454
+noise2,RPNI-tol oracle,Tomita6,1001,0,19,49.576
+noise2,PSM-BF-tol oracle,Tomita6,1001,0,17,49.917
+noise2,RPNI-tol fixed10,Tomita6,1001,0,18,50.08
+noise2,PSM-BF-tol fixed10,Tomita6,1001,0,17,50.834
+noise2,RPNI-tol oracle,Tomita6,1001,5,20,50.102
+noise2,PSM-BF-tol oracle,Tomita6,1001,5,17,49.906
+noise2,RPNI-tol fixed10,Tomita6,1001,5,18,49.796
+noise2,PSM-BF-tol fixed10,Tomita6,1001,5,18,49.595
+noise2,RPNI-tol oracle,Tomita6,1001,10,19,50.072
+noise2,PSM-BF-tol oracle,Tomita6,1001,10,17,49.879
+noise2,RPNI-tol oracle,Tomita6,1001,20,14,49.852
+noise2,PSM-BF-tol oracle,Tomita6,1001,20,15,50.103
+noise2,RPNI-tol fixed10,Tomita6,1001,20,19,49.907
+noise2,PSM-BF-tol fixed10,Tomita6,1001,20,14,50.128
+noise2,RPNI-tol oracle,Tomita6,1002,0,20,49.841
+noise2,PSM-BF-tol oracle,Tomita6,1002,0,18,50.012
+noise2,RPNI-tol fixed10,Tomita6,1002,0,16,51.185
+noise2,PSM-BF-tol fixed10,Tomita6,1002,0,17,49.899
+noise2,RPNI-tol oracle,Tomita6,1002,5,16,52.242
+noise2,PSM-BF-tol oracle,Tomita6,1002,5,18,49.935
+noise2,RPNI-tol fixed10,Tomita6,1002,5,19,52.391
+noise2,PSM-BF-tol fixed10,Tomita6,1002,5,17,49.87
+noise2,RPNI-tol oracle,Tomita6,1002,10,19,49.885
+noise2,PSM-BF-tol oracle,Tomita6,1002,10,17,48.494
+noise2,RPNI-tol oracle,Tomita6,1002,20,19,50.435
+noise2,PSM-BF-tol oracle,Tomita6,1002,20,17,52.686
+noise2,RPNI-tol fixed10,Tomita6,1002,20,16,48.34
+noise2,PSM-BF-tol fixed10,Tomita6,1002,20,17,49.614
+noise2,RPNI-tol oracle,Tomita6,1003,0,21,49.86
+noise2,PSM-BF-tol oracle,Tomita6,1003,0,20,49.263
+noise2,RPNI-tol fixed10,Tomita6,1003,0,16,47.081
+noise2,PSM-BF-tol fixed10,Tomita6,1003,0,18,50.08
+noise2,RPNI-tol oracle,Tomita6,1003,5,20,49.328
+noise2,PSM-BF-tol oracle,Tomita6,1003,5,18,48.548
+noise2,RPNI-tol fixed10,Tomita6,1003,5,18,49.631
+noise2,PSM-BF-tol fixed10,Tomita6,1003,5,18,49.991
+noise2,RPNI-tol oracle,Tomita6,1003,10,16,48.156
+noise2,PSM-BF-tol oracle,Tomita6,1003,10,15,42.019
+noise2,RPNI-tol oracle,Tomita6,1003,20,16,49.413
+noise2,PSM-BF-tol oracle,Tomita6,1003,20,15,49.935
+noise2,RPNI-tol fixed10,Tomita6,1003,20,19,49.778
+noise2,PSM-BF-tol fixed10,Tomita6,1003,20,17,50.199
+noise2,RPNI-tol oracle,Tomita6,1004,0,21,49.846
+noise2,PSM-BF-tol oracle,Tomita6,1004,0,18,49.963
+noise2,RPNI-tol fixed10,Tomita6,1004,0,18,49.186
+noise2,PSM-BF-tol fixed10,Tomita6,1004,0,17,49.623
+noise2,RPNI-tol oracle,Tomita6,1004,5,19,49.641
+noise2,PSM-BF-tol oracle,Tomita6,1004,5,17,49.854
+noise2,RPNI-tol fixed10,Tomita6,1004,5,17,48.914
+noise2,PSM-BF-tol fixed10,Tomita6,1004,5,20,49.649
+noise2,RPNI-tol oracle,Tomita6,1004,10,21,49.859
+noise2,PSM-BF-tol oracle,Tomita6,1004,10,18,49.784
+noise2,RPNI-tol oracle,Tomita6,1004,20,15,49.747
+noise2,PSM-BF-tol oracle,Tomita6,1004,20,16,49.789
+noise2,RPNI-tol fixed10,Tomita6,1004,20,20,50.174
+noise2,PSM-BF-tol fixed10,Tomita6,1004,20,19,49.998
+noise2,RPNI-tol oracle,Tomita6,1005,0,21,50.087
+noise2,PSM-BF-tol oracle,Tomita6,1005,0,19,49.944
+noise2,RPNI-tol fixed10,Tomita6,1005,0,18,50.115
+noise2,PSM-BF-tol fixed10,Tomita6,1005,0,18,50.246
+noise2,RPNI-tol oracle,Tomita6,1005,5,19,50.24
+noise2,PSM-BF-tol oracle,Tomita6,1005,5,22,49.955
+noise2,RPNI-tol fixed10,Tomita6,1005,5,18,50.309
+noise2,PSM-BF-tol fixed10,Tomita6,1005,5,18,49.818
+noise2,RPNI-tol oracle,Tomita6,1005,10,18,50.175
+noise2,PSM-BF-tol oracle,Tomita6,1005,10,17,49.755
+noise2,RPNI-tol oracle,Tomita6,1005,20,15,50.106
+noise2,PSM-BF-tol oracle,Tomita6,1005,20,16,49.97
+noise2,RPNI-tol fixed10,Tomita6,1005,20,18,50.001
+noise2,PSM-BF-tol fixed10,Tomita6,1005,20,17,50.026
+noise2,RPNI-tol oracle,Tomita6,1006,0,19,49.82
+noise2,PSM-BF-tol oracle,Tomita6,1006,0,20,48.547
+noise2,RPNI-tol fixed10,Tomita6,1006,0,15,49.984
+noise2,PSM-BF-tol fixed10,Tomita6,1006,0,16,49.547
+noise2,RPNI-tol oracle,Tomita6,1006,5,18,49.897
+noise2,PSM-BF-tol oracle,Tomita6,1006,5,19,49.531
+noise2,RPNI-tol fixed10,Tomita6,1006,5,16,49.847
+noise2,PSM-BF-tol fixed10,Tomita6,1006,5,18,49.692
+noise2,RPNI-tol oracle,Tomita6,1006,10,19,49.982
+noise2,PSM-BF-tol oracle,Tomita6,1006,10,15,49.374
+noise2,RPNI-tol oracle,Tomita6,1006,20,16,49.642
+noise2,PSM-BF-tol oracle,Tomita6,1006,20,15,49.89
+noise2,RPNI-tol fixed10,Tomita6,1006,20,17,49.29
+noise2,PSM-BF-tol fixed10,Tomita6,1006,20,19,49.687
+noise2,RPNI-tol oracle,Tomita6,1007,0,19,49.953
+noise2,PSM-BF-tol oracle,Tomita6,1007,0,20,48.83
+noise2,RPNI-tol fixed10,Tomita6,1007,0,16,50.133
+noise2,PSM-BF-tol fixed10,Tomita6,1007,0,20,49.477
+noise2,RPNI-tol oracle,Tomita6,1007,5,16,50.174
+noise2,PSM-BF-tol oracle,Tomita6,1007,5,18,49.701
+noise2,RPNI-tol fixed10,Tomita6,1007,5,17,50.162
+noise2,PSM-BF-tol fixed10,Tomita6,1007,5,18,49.881
+noise2,RPNI-tol oracle,Tomita6,1007,10,19,49.773
+noise2,PSM-BF-tol oracle,Tomita6,1007,10,18,49.666
+noise2,RPNI-tol oracle,Tomita6,1007,20,15,49.915
+noise2,PSM-BF-tol oracle,Tomita6,1007,20,16,49.518
+noise2,RPNI-tol fixed10,Tomita6,1007,20,17,49.85
+noise2,PSM-BF-tol fixed10,Tomita6,1007,20,18,50.018
+noise2,RPNI-tol oracle,Tomita6,1008,0,20,49.655
+noise2,PSM-BF-tol oracle,Tomita6,1008,0,20,50.244
+noise2,RPNI-tol fixed10,Tomita6,1008,0,18,49.923
+noise2,PSM-BF-tol fixed10,Tomita6,1008,0,19,50.335
+noise2,RPNI-tol oracle,Tomita6,1008,5,16,49.546
+noise2,PSM-BF-tol oracle,Tomita6,1008,5,20,49.623
+noise2,RPNI-tol fixed10,Tomita6,1008,5,20,50.102
+noise2,PSM-BF-tol fixed10,Tomita6,1008,5,17,50.521
+noise2,RPNI-tol oracle,Tomita6,1008,10,16,50.468
+noise2,PSM-BF-tol oracle,Tomita6,1008,10,16,50.454
+noise2,RPNI-tol oracle,Tomita6,1008,20,18,50.002
+noise2,PSM-BF-tol oracle,Tomita6,1008,20,15,49.83
+noise2,RPNI-tol fixed10,Tomita6,1008,20,18,50.923
+noise2,PSM-BF-tol fixed10,Tomita6,1008,20,17,50.06
+noise2,RPNI-tol oracle,Tomita6,1009,0,19,49.879
+noise2,PSM-BF-tol oracle,Tomita6,1009,0,18,49.749
+noise2,RPNI-tol fixed10,Tomita6,1009,0,16,49.496
+noise2,PSM-BF-tol fixed10,Tomita6,1009,0,14,50.405
+noise2,RPNI-tol oracle,Tomita6,1009,5,17,49.604
+noise2,PSM-BF-tol oracle,Tomita6,1009,5,16,49.687
+noise2,RPNI-tol fixed10,Tomita6,1009,5,18,49.028
+noise2,PSM-BF-tol fixed10,Tomita6,1009,5,16,49.954
+noise2,RPNI-tol oracle,Tomita6,1009,10,16,49.354
+noise2,PSM-BF-tol oracle,Tomita6,1009,10,18,50.029
+noise2,RPNI-tol oracle,Tomita6,1009,20,17,50.015
+noise2,PSM-BF-tol oracle,Tomita6,1009,20,16,50.038
+noise2,RPNI-tol fixed10,Tomita6,1009,20,17,48.853
+noise2,PSM-BF-tol fixed10,Tomita6,1009,20,18,50.008
+noise2,RPNI-tol oracle,Tomita7,1000,0,14,75.112
+noise2,PSM-BF-tol oracle,Tomita7,1000,0,5,96.362
+noise2,RPNI-tol fixed10,Tomita7,1000,0,12,63.865
+noise2,PSM-BF-tol fixed10,Tomita7,1000,0,5,95.59
+noise2,RPNI-tol oracle,Tomita7,1000,5,13,66.859
+noise2,PSM-BF-tol oracle,Tomita7,1000,5,12,68.527
+noise2,RPNI-tol fixed10,Tomita7,1000,5,15,72.684
+noise2,PSM-BF-tol fixed10,Tomita7,1000,5,12,74.664
+noise2,RPNI-tol oracle,Tomita7,1000,10,13,70.185
+noise2,PSM-BF-tol oracle,Tomita7,1000,10,11,85.292
+noise2,RPNI-tol oracle,Tomita7,1000,20,13,55.706
+noise2,PSM-BF-tol oracle,Tomita7,1000,20,11,71.728
+noise2,RPNI-tol fixed10,Tomita7,1000,20,15,61.851
+noise2,PSM-BF-tol fixed10,Tomita7,1000,20,13,78.414
+noise2,RPNI-tol oracle,Tomita7,1001,0,10,80.409
+noise2,PSM-BF-tol oracle,Tomita7,1001,0,5,95.955
+noise2,RPNI-tol fixed10,Tomita7,1001,0,14,63.259
+noise2,PSM-BF-tol fixed10,Tomita7,1001,0,5,90.372
+noise2,RPNI-tol oracle,Tomita7,1001,5,18,59.862
+noise2,PSM-BF-tol oracle,Tomita7,1001,5,15,65.848
+noise2,RPNI-tol fixed10,Tomita7,1001,5,14,58.865
+noise2,PSM-BF-tol fixed10,Tomita7,1001,5,6,95.962
+noise2,RPNI-tol oracle,Tomita7,1001,10,15,62.841
+noise2,PSM-BF-tol oracle,Tomita7,1001,10,8,95.638
+noise2,RPNI-tol oracle,Tomita7,1001,20,12,62.945
+noise2,PSM-BF-tol oracle,Tomita7,1001,20,13,66.22
+noise2,RPNI-tol fixed10,Tomita7,1001,20,16,61.527
+noise2,PSM-BF-tol fixed10,Tomita7,1001,20,15,62.815
+noise2,RPNI-tol oracle,Tomita7,1002,0,15,67.663
+noise2,PSM-BF-tol oracle,Tomita7,1002,0,11,76.049
+noise2,RPNI-tol fixed10,Tomita7,1002,0,11,72.96
+noise2,PSM-BF-tol fixed10,Tomita7,1002,0,8,76.256
+noise2,RPNI-tol oracle,Tomita7,1002,5,16,61.743
+noise2,PSM-BF-tol oracle,Tomita7,1002,5,15,66.195
+noise2,RPNI-tol fixed10,Tomita7,1002,5,13,75.738
+noise2,PSM-BF-tol fixed10,Tomita7,1002,5,13,60.846
+noise2,RPNI-tol oracle,Tomita7,1002,10,12,71.525
+noise2,PSM-BF-tol oracle,Tomita7,1002,10,13,69.479
+noise2,RPNI-tol oracle,Tomita7,1002,20,9,87.017
+noise2,PSM-BF-tol oracle,Tomita7,1002,20,12,83.754
+noise2,RPNI-tol fixed10,Tomita7,1002,20,16,72.498
+noise2,PSM-BF-tol fixed10,Tomita7,1002,20,14,73.833
+noise2,RPNI-tol oracle,Tomita7,1003,0,17,69.174
+noise2,PSM-BF-tol oracle,Tomita7,1003,0,4,96.365
+noise2,RPNI-tol fixed10,Tomita7,1003,0,5,90.94
+noise2,PSM-BF-tol fixed10,Tomita7,1003,0,4,96.365
+noise2,RPNI-tol oracle,Tomita7,1003,5,14,74.086
+noise2,PSM-BF-tol oracle,Tomita7,1003,5,11,87.665
+noise2,RPNI-tol fixed10,Tomita7,1003,5,14,73.885
+noise2,PSM-BF-tol fixed10,Tomita7,1003,5,7,90.782
+noise2,RPNI-tol oracle,Tomita7,1003,10,9,77.88
+noise2,PSM-BF-tol oracle,Tomita7,1003,10,7,80.925
+noise2,RPNI-tol oracle,Tomita7,1003,20,11,63.719
+noise2,PSM-BF-tol oracle,Tomita7,1003,20,9,78.92
+noise2,RPNI-tol fixed10,Tomita7,1003,20,17,65.768
+noise2,PSM-BF-tol fixed10,Tomita7,1003,20,12,81.376
+noise2,RPNI-tol oracle,Tomita7,1004,0,15,70.184
+noise2,PSM-BF-tol oracle,Tomita7,1004,0,10,71.671
+noise2,RPNI-tol fixed10,Tomita7,1004,0,12,76.101
+noise2,PSM-BF-tol fixed10,Tomita7,1004,0,9,77.074
+noise2,RPNI-tol oracle,Tomita7,1004,5,13,67.509
+noise2,PSM-BF-tol oracle,Tomita7,1004,5,14,79.928
+noise2,RPNI-tol fixed10,Tomita7,1004,5,12,68.129
+noise2,PSM-BF-tol fixed10,Tomita7,1004,5,12,70.981
+noise2,RPNI-tol oracle,Tomita7,1004,10,14,63.579
+noise2,PSM-BF-tol oracle,Tomita7,1004,10,13,69.978
+noise2,RPNI-tol oracle,Tomita7,1004,20,13,70.479
+noise2,PSM-BF-tol oracle,Tomita7,1004,20,10,72.009
+noise2,RPNI-tol fixed10,Tomita7,1004,20,16,59.925
+noise2,PSM-BF-tol fixed10,Tomita7,1004,20,12,86.215
+noise2,RPNI-tol oracle,Tomita7,1005,0,16,67.246
+noise2,PSM-BF-tol oracle,Tomita7,1005,0,4,99.443
+noise2,RPNI-tol fixed10,Tomita7,1005,0,16,57.299
+noise2,PSM-BF-tol fixed10,Tomita7,1005,0,4,99.443
+noise2,RPNI-tol oracle,Tomita7,1005,5,15,62.96
+noise2,PSM-BF-tol oracle,Tomita7,1005,5,13,76.578
+noise2,RPNI-tol fixed10,Tomita7,1005,5,16,61.583
+noise2,PSM-BF-tol fixed10,Tomita7,1005,5,9,73.278
+noise2,RPNI-tol oracle,Tomita7,1005,10,14,58.112
+noise2,PSM-BF-tol oracle,Tomita7,1005,10,6,90.139
+noise2,RPNI-tol oracle,Tomita7,1005,20,16,54.043
+noise2,PSM-BF-tol oracle,Tomita7,1005,20,9,88.066
+noise2,RPNI-tol fixed10,Tomita7,1005,20,18,62.435
+noise2,PSM-BF-tol fixed10,Tomita7,1005,20,15,78.247
+noise2,RPNI-tol oracle,Tomita7,1006,0,16,63.183
+noise2,PSM-BF-tol oracle,Tomita7,1006,0,5,96.359
+noise2,RPNI-tol fixed10,Tomita7,1006,0,5,90.382
+noise2,PSM-BF-tol fixed10,Tomita7,1006,0,5,90.382
+noise2,RPNI-tol oracle,Tomita7,1006,5,17,66.407
+noise2,PSM-BF-tol oracle,Tomita7,1006,5,11,68.152
+noise2,RPNI-tol fixed10,Tomita7,1006,5,16,65.322
+noise2,PSM-BF-tol fixed10,Tomita7,1006,5,12,82.506
+noise2,RPNI-tol oracle,Tomita7,1006,10,17,66.299
+noise2,PSM-BF-tol oracle,Tomita7,1006,10,17,68.909
+noise2,RPNI-tol oracle,Tomita7,1006,20,15,64.526
+noise2,PSM-BF-tol oracle,Tomita7,1006,20,11,67.497
+noise2,RPNI-tol fixed10,Tomita7,1006,20,18,65.447
+noise2,PSM-BF-tol fixed10,Tomita7,1006,20,17,70.063
+noise2,RPNI-tol oracle,Tomita7,1007,0,15,69.725
+noise2,PSM-BF-tol oracle,Tomita7,1007,0,14,77.129
+noise2,RPNI-tol fixed10,Tomita7,1007,0,15,67.803
+noise2,PSM-BF-tol fixed10,Tomita7,1007,0,7,73.549
+noise2,RPNI-tol oracle,Tomita7,1007,5,14,65.465
+noise2,PSM-BF-tol oracle,Tomita7,1007,5,15,71.867
+noise2,RPNI-tol fixed10,Tomita7,1007,5,14,68.402
+noise2,PSM-BF-tol fixed10,Tomita7,1007,5,7,89.124
+noise2,RPNI-tol oracle,Tomita7,1007,10,12,66.638
+noise2,PSM-BF-tol oracle,Tomita7,1007,10,9,86.442
+noise2,RPNI-tol oracle,Tomita7,1007,20,15,69.178
+noise2,PSM-BF-tol oracle,Tomita7,1007,20,15,71.597
+noise2,RPNI-tol fixed10,Tomita7,1007,20,16,68.511
+noise2,PSM-BF-tol fixed10,Tomita7,1007,20,17,62.456
+noise2,RPNI-tol oracle,Tomita7,1008,0,21,64.109
+noise2,PSM-BF-tol oracle,Tomita7,1008,0,4,99.442
+noise2,RPNI-tol fixed10,Tomita7,1008,0,16,65.198
+noise2,PSM-BF-tol fixed10,Tomita7,1008,0,4,90.271
+noise2,RPNI-tol oracle,Tomita7,1008,5,17,63.319
+noise2,PSM-BF-tol oracle,Tomita7,1008,5,8,97.356
+noise2,RPNI-tol fixed10,Tomita7,1008,5,17,66.121
+noise2,PSM-BF-tol fixed10,Tomita7,1008,5,9,80.593
+noise2,RPNI-tol oracle,Tomita7,1008,10,16,66.956
+noise2,PSM-BF-tol oracle,Tomita7,1008,10,11,80.356
+noise2,RPNI-tol oracle,Tomita7,1008,20,15,53.077
+noise2,PSM-BF-tol oracle,Tomita7,1008,20,10,74.303
+noise2,RPNI-tol fixed10,Tomita7,1008,20,16,55.297
+noise2,PSM-BF-tol fixed10,Tomita7,1008,20,11,82.81
+noise2,RPNI-tol oracle,Tomita7,1009,0,14,71.428
+noise2,PSM-BF-tol oracle,Tomita7,1009,0,5,97.481
+noise2,RPNI-tol fixed10,Tomita7,1009,0,9,77.714
+noise2,PSM-BF-tol fixed10,Tomita7,1009,0,5,96.157
+noise2,RPNI-tol oracle,Tomita7,1009,5,18,58.794
+noise2,PSM-BF-tol oracle,Tomita7,1009,5,13,80.962
+noise2,RPNI-tol fixed10,Tomita7,1009,5,13,73.971
+noise2,PSM-BF-tol fixed10,Tomita7,1009,5,10,87.872
+noise2,RPNI-tol oracle,Tomita7,1009,10,15,57.123
+noise2,PSM-BF-tol oracle,Tomita7,1009,10,13,74.596
+noise2,RPNI-tol oracle,Tomita7,1009,20,17,59.627
+noise2,PSM-BF-tol oracle,Tomita7,1009,20,11,75.039
+noise2,RPNI-tol fixed10,Tomita7,1009,20,13,63.704
+noise2,PSM-BF-tol fixed10,Tomita7,1009,20,13,76.973
+noise2,RPNI-tol oracle,RandomDFA n=4,36001,0,4,100.0
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36001,0,4,100.0
+noise2,RPNI-tol fixed10,RandomDFA n=4,36001,0,4,100.0
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36001,0,4,100.0
+noise2,RPNI-tol oracle,RandomDFA n=4,36001,5,15,56.096
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36001,5,14,76.145
+noise2,RPNI-tol fixed10,RandomDFA n=4,36001,5,12,68.955
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36001,5,12,72.098
+noise2,RPNI-tol oracle,RandomDFA n=4,36001,10,12,69.146
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36001,10,12,68.982
+noise2,RPNI-tol oracle,RandomDFA n=4,36001,20,14,54.151
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36001,20,11,52.948
+noise2,RPNI-tol fixed10,RandomDFA n=4,36001,20,16,56.721
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36001,20,12,54.535
+noise2,RPNI-tol oracle,RandomDFA n=4,36006,0,4,100.0
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36006,0,4,100.0
+noise2,RPNI-tol fixed10,RandomDFA n=4,36006,0,4,100.0
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36006,0,4,100.0
+noise2,RPNI-tol oracle,RandomDFA n=4,36006,5,10,87.805
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36006,5,10,83.967
+noise2,RPNI-tol fixed10,RandomDFA n=4,36006,5,7,91.542
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36006,5,7,90.183
+noise2,RPNI-tol oracle,RandomDFA n=4,36006,10,6,83.938
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36006,10,6,77.15
+noise2,RPNI-tol oracle,RandomDFA n=4,36006,20,13,66.924
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36006,20,14,61.673
+noise2,RPNI-tol fixed10,RandomDFA n=4,36006,20,14,59.697
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36006,20,14,64.224
+noise2,RPNI-tol oracle,RandomDFA n=4,36008,0,4,100.0
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36008,0,4,100.0
+noise2,RPNI-tol fixed10,RandomDFA n=4,36008,0,4,100.0
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36008,0,4,100.0
+noise2,RPNI-tol oracle,RandomDFA n=4,36008,5,4,100.0
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36008,5,4,100.0
+noise2,RPNI-tol fixed10,RandomDFA n=4,36008,5,4,100.0
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36008,5,4,100.0
+noise2,RPNI-tol oracle,RandomDFA n=4,36008,10,13,54.523
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36008,10,12,66.218
+noise2,RPNI-tol oracle,RandomDFA n=4,36008,20,11,73.107
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36008,20,11,75.497
+noise2,RPNI-tol fixed10,RandomDFA n=4,36008,20,16,51.171
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36008,20,16,62.363
+noise2,RPNI-tol oracle,RandomDFA n=4,36010,0,4,100.0
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36010,0,4,100.0
+noise2,RPNI-tol fixed10,RandomDFA n=4,36010,0,14,56.821
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36010,0,11,55.03
+noise2,RPNI-tol oracle,RandomDFA n=4,36010,5,14,66.053
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36010,5,10,70.088
+noise2,RPNI-tol fixed10,RandomDFA n=4,36010,5,14,62.067
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36010,5,10,60.73
+noise2,RPNI-tol oracle,RandomDFA n=4,36010,10,12,58.286
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36010,10,11,60.77
+noise2,RPNI-tol oracle,RandomDFA n=4,36010,20,11,58.863
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36010,20,6,71.403
+noise2,RPNI-tol fixed10,RandomDFA n=4,36010,20,9,87.437
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36010,20,9,61.662
+noise2,RPNI-tol oracle,RandomDFA n=4,36011,0,6,88.053
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36011,0,6,93.729
+noise2,RPNI-tol fixed10,RandomDFA n=4,36011,0,9,88.445
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36011,0,6,82.064
+noise2,RPNI-tol oracle,RandomDFA n=4,36011,5,12,80.897
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36011,5,14,80.789
+noise2,RPNI-tol fixed10,RandomDFA n=4,36011,5,16,65.966
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36011,5,15,59.848
+noise2,RPNI-tol oracle,RandomDFA n=4,36011,10,11,79.665
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36011,10,12,71.066
+noise2,RPNI-tol oracle,RandomDFA n=4,36011,20,13,50.957
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36011,20,16,46.468
+noise2,RPNI-tol fixed10,RandomDFA n=4,36011,20,16,56.713
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36011,20,18,49.657
+noise2,RPNI-tol oracle,RandomDFA n=4,36013,0,6,100.0
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36013,0,6,100.0
+noise2,RPNI-tol fixed10,RandomDFA n=4,36013,0,10,77.029
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36013,0,11,72.369
+noise2,RPNI-tol oracle,RandomDFA n=4,36013,5,15,64.907
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36013,5,13,60.907
+noise2,RPNI-tol fixed10,RandomDFA n=4,36013,5,12,72.738
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36013,5,10,72.799
+noise2,RPNI-tol oracle,RandomDFA n=4,36013,10,12,69.116
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36013,10,11,65.258
+noise2,RPNI-tol oracle,RandomDFA n=4,36013,20,11,57.452
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36013,20,13,60.137
+noise2,RPNI-tol fixed10,RandomDFA n=4,36013,20,16,54.35
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36013,20,14,54.33
+noise2,RPNI-tol oracle,RandomDFA n=4,36018,0,4,94.994
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36018,0,4,94.994
+noise2,RPNI-tol fixed10,RandomDFA n=4,36018,0,2,99.908
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36018,0,4,94.994
+noise2,RPNI-tol oracle,RandomDFA n=4,36018,5,8,82.946
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36018,5,8,82.541
+noise2,RPNI-tol fixed10,RandomDFA n=4,36018,5,5,97.4
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36018,5,4,94.994
+noise2,RPNI-tol oracle,RandomDFA n=4,36018,10,13,81.667
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36018,10,13,76.4
+noise2,RPNI-tol oracle,RandomDFA n=4,36018,20,12,55.055
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36018,20,13,57.373
+noise2,RPNI-tol fixed10,RandomDFA n=4,36018,20,14,60.362
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36018,20,15,62.888
+noise2,RPNI-tol oracle,RandomDFA n=4,36020,0,6,95.942
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36020,0,4,100.0
+noise2,RPNI-tol fixed10,RandomDFA n=4,36020,0,3,97.616
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36020,0,4,100.0
+noise2,RPNI-tol oracle,RandomDFA n=4,36020,5,9,76.112
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36020,5,9,84.7
+noise2,RPNI-tol fixed10,RandomDFA n=4,36020,5,8,81.201
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36020,5,8,86.0
+noise2,RPNI-tol oracle,RandomDFA n=4,36020,10,10,83.367
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36020,10,10,85.102
+noise2,RPNI-tol oracle,RandomDFA n=4,36020,20,13,72.927
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36020,20,12,57.498
+noise2,RPNI-tol fixed10,RandomDFA n=4,36020,20,14,72.65
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36020,20,14,61.992
+noise2,RPNI-tol oracle,RandomDFA n=4,36021,0,3,100.0
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36021,0,4,100.0
+noise2,RPNI-tol fixed10,RandomDFA n=4,36021,0,9,77.492
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36021,0,6,98.671
+noise2,RPNI-tol oracle,RandomDFA n=4,36021,5,10,76.962
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36021,5,9,81.134
+noise2,RPNI-tol fixed10,RandomDFA n=4,36021,5,9,89.114
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36021,5,9,78.201
+noise2,RPNI-tol oracle,RandomDFA n=4,36021,10,7,91.782
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36021,10,8,84.72
+noise2,RPNI-tol oracle,RandomDFA n=4,36021,20,13,58.245
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36021,20,14,56.663
+noise2,RPNI-tol fixed10,RandomDFA n=4,36021,20,16,50.457
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36021,20,16,58.788
+noise2,RPNI-tol oracle,RandomDFA n=4,36022,0,4,99.584
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36022,0,4,100.0
+noise2,RPNI-tol fixed10,RandomDFA n=4,36022,0,3,99.15
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36022,0,3,99.15
+noise2,RPNI-tol oracle,RandomDFA n=4,36022,5,11,71.023
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36022,5,11,72.026
+noise2,RPNI-tol fixed10,RandomDFA n=4,36022,5,9,81.903
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36022,5,10,76.995
+noise2,RPNI-tol oracle,RandomDFA n=4,36022,10,12,67.113
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36022,10,10,62.243
+noise2,RPNI-tol oracle,RandomDFA n=4,36022,20,14,68.944
+noise2,PSM-BF-tol oracle,RandomDFA n=4,36022,20,13,57.2
+noise2,RPNI-tol fixed10,RandomDFA n=4,36022,20,15,67.416
+noise2,PSM-BF-tol fixed10,RandomDFA n=4,36022,20,14,57.096
+noise2,RPNI-tol oracle,RandomDFA n=8,72001,0,18,55.084
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72001,0,14,56.237
+noise2,RPNI-tol fixed10,RandomDFA n=8,72001,0,13,56.135
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72001,0,16,52.646
+noise2,RPNI-tol oracle,RandomDFA n=8,72001,5,16,55.597
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72001,5,19,53.499
+noise2,RPNI-tol fixed10,RandomDFA n=8,72001,5,13,54.943
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72001,5,16,53.955
+noise2,RPNI-tol oracle,RandomDFA n=8,72001,10,15,55.204
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72001,10,17,53.352
+noise2,RPNI-tol oracle,RandomDFA n=8,72001,20,16,50.267
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72001,20,15,49.997
+noise2,RPNI-tol fixed10,RandomDFA n=8,72001,20,17,51.464
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72001,20,15,51.909
+noise2,RPNI-tol oracle,RandomDFA n=8,72002,0,14,58.014
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72002,0,15,57.345
+noise2,RPNI-tol fixed10,RandomDFA n=8,72002,0,15,56.401
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72002,0,11,64.214
+noise2,RPNI-tol oracle,RandomDFA n=8,72002,5,13,58.733
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72002,5,15,51.872
+noise2,RPNI-tol fixed10,RandomDFA n=8,72002,5,14,60.124
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72002,5,12,58.263
+noise2,RPNI-tol oracle,RandomDFA n=8,72002,10,16,57.008
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72002,10,14,54.942
+noise2,RPNI-tol oracle,RandomDFA n=8,72002,20,14,55.265
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72002,20,13,57.34
+noise2,RPNI-tol fixed10,RandomDFA n=8,72002,20,14,51.157
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72002,20,17,50.146
+noise2,RPNI-tol oracle,RandomDFA n=8,72003,0,12,73.685
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72003,0,13,63.935
+noise2,RPNI-tol fixed10,RandomDFA n=8,72003,0,9,78.422
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72003,0,9,76.517
+noise2,RPNI-tol oracle,RandomDFA n=8,72003,5,13,74.293
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72003,5,15,66.576
+noise2,RPNI-tol fixed10,RandomDFA n=8,72003,5,14,73.745
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72003,5,11,68.287
+noise2,RPNI-tol oracle,RandomDFA n=8,72003,10,15,60.038
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72003,10,13,65.137
+noise2,RPNI-tol oracle,RandomDFA n=8,72003,20,17,60.023
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72003,20,15,64.07
+noise2,RPNI-tol fixed10,RandomDFA n=8,72003,20,13,70.219
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72003,20,13,53.268
+noise2,RPNI-tol oracle,RandomDFA n=8,72005,0,10,93.344
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72005,0,11,87.459
+noise2,RPNI-tol fixed10,RandomDFA n=8,72005,0,7,83.048
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72005,0,9,82.765
+noise2,RPNI-tol oracle,RandomDFA n=8,72005,5,9,83.608
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72005,5,14,70.001
+noise2,RPNI-tol fixed10,RandomDFA n=8,72005,5,10,78.623
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72005,5,10,77.782
+noise2,RPNI-tol oracle,RandomDFA n=8,72005,10,15,63.871
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72005,10,14,67.855
+noise2,RPNI-tol oracle,RandomDFA n=8,72005,20,13,64.187
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72005,20,12,67.092
+noise2,RPNI-tol fixed10,RandomDFA n=8,72005,20,14,68.901
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72005,20,14,68.106
+noise2,RPNI-tol oracle,RandomDFA n=8,72008,0,11,85.247
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72008,0,15,63.712
+noise2,RPNI-tol fixed10,RandomDFA n=8,72008,0,9,70.857
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72008,0,12,66.016
+noise2,RPNI-tol oracle,RandomDFA n=8,72008,5,16,60.717
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72008,5,13,62.229
+noise2,RPNI-tol fixed10,RandomDFA n=8,72008,5,14,64.334
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72008,5,14,56.078
+noise2,RPNI-tol oracle,RandomDFA n=8,72008,10,13,65.031
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72008,10,13,58.174
+noise2,RPNI-tol oracle,RandomDFA n=8,72008,20,13,54.647
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72008,20,12,58.595
+noise2,RPNI-tol fixed10,RandomDFA n=8,72008,20,17,52.244
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72008,20,17,53.52
+noise2,RPNI-tol oracle,RandomDFA n=8,72009,0,19,63.27
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72009,0,17,56.362
+noise2,RPNI-tol fixed10,RandomDFA n=8,72009,0,13,68.12
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72009,0,14,61.223
+noise2,RPNI-tol oracle,RandomDFA n=8,72009,5,14,75.897
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72009,5,16,54.623
+noise2,RPNI-tol fixed10,RandomDFA n=8,72009,5,13,60.74
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72009,5,16,61.014
+noise2,RPNI-tol oracle,RandomDFA n=8,72009,10,18,53.342
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72009,10,19,56.309
+noise2,RPNI-tol oracle,RandomDFA n=8,72009,20,13,55.813
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72009,20,14,56.866
+noise2,RPNI-tol fixed10,RandomDFA n=8,72009,20,15,57.739
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72009,20,14,54.99
+noise2,RPNI-tol oracle,RandomDFA n=8,72013,0,5,90.674
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72013,0,5,90.674
+noise2,RPNI-tol fixed10,RandomDFA n=8,72013,0,5,90.692
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72013,0,5,90.692
+noise2,RPNI-tol oracle,RandomDFA n=8,72013,5,11,75.171
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72013,5,11,76.07
+noise2,RPNI-tol fixed10,RandomDFA n=8,72013,5,9,91.376
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72013,5,9,91.376
+noise2,RPNI-tol oracle,RandomDFA n=8,72013,10,12,75.86
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72013,10,14,50.277
+noise2,RPNI-tol oracle,RandomDFA n=8,72013,20,13,68.663
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72013,20,13,73.59
+noise2,RPNI-tol fixed10,RandomDFA n=8,72013,20,16,60.698
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72013,20,16,52.493
+noise2,RPNI-tol oracle,RandomDFA n=8,72014,0,16,59.667
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72014,0,10,87.793
+noise2,RPNI-tol fixed10,RandomDFA n=8,72014,0,16,46.8
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72014,0,14,55.883
+noise2,RPNI-tol oracle,RandomDFA n=8,72014,5,14,65.534
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72014,5,13,55.909
+noise2,RPNI-tol fixed10,RandomDFA n=8,72014,5,13,60.129
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72014,5,13,77.279
+noise2,RPNI-tol oracle,RandomDFA n=8,72014,10,14,53.465
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72014,10,16,50.742
+noise2,RPNI-tol oracle,RandomDFA n=8,72014,20,14,51.283
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72014,20,15,51.639
+noise2,RPNI-tol fixed10,RandomDFA n=8,72014,20,17,52.016
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72014,20,15,49.872
+noise2,RPNI-tol oracle,RandomDFA n=8,72015,0,15,57.772
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72015,0,15,53.058
+noise2,RPNI-tol fixed10,RandomDFA n=8,72015,0,18,54.41
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72015,0,16,54.794
+noise2,RPNI-tol oracle,RandomDFA n=8,72015,5,14,51.302
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72015,5,15,54.055
+noise2,RPNI-tol fixed10,RandomDFA n=8,72015,5,12,56.509
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72015,5,16,56.212
+noise2,RPNI-tol oracle,RandomDFA n=8,72015,10,15,51.967
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72015,10,13,54.808
+noise2,RPNI-tol oracle,RandomDFA n=8,72015,20,14,53.055
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72015,20,12,51.872
+noise2,RPNI-tol fixed10,RandomDFA n=8,72015,20,16,49.918
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72015,20,14,52.053
+noise2,RPNI-tol oracle,RandomDFA n=8,72016,0,15,54.844
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72016,0,16,54.682
+noise2,RPNI-tol fixed10,RandomDFA n=8,72016,0,14,51.721
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72016,0,15,52.639
+noise2,RPNI-tol oracle,RandomDFA n=8,72016,5,15,61.469
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72016,5,16,54.909
+noise2,RPNI-tol fixed10,RandomDFA n=8,72016,5,13,59.467
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72016,5,15,52.713
+noise2,RPNI-tol oracle,RandomDFA n=8,72016,10,15,56.015
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72016,10,16,53.016
+noise2,RPNI-tol oracle,RandomDFA n=8,72016,20,15,53.543
+noise2,PSM-BF-tol oracle,RandomDFA n=8,72016,20,15,51.478
+noise2,RPNI-tol fixed10,RandomDFA n=8,72016,20,16,54.788
+noise2,PSM-BF-tol fixed10,RandomDFA n=8,72016,20,15,55.371
+noise2,RPNI-tol oracle,RandomDFA n=12,108001,0,14,59.922
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108001,0,19,56.227
+noise2,RPNI-tol fixed10,RandomDFA n=12,108001,0,17,59.306
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108001,0,18,59.292
+noise2,RPNI-tol oracle,RandomDFA n=12,108001,5,13,57.73
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108001,5,17,59.849
+noise2,RPNI-tol fixed10,RandomDFA n=12,108001,5,12,61.366
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108001,5,16,59.903
+noise2,RPNI-tol oracle,RandomDFA n=12,108001,10,16,56.28
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108001,10,15,59.201
+noise2,RPNI-tol oracle,RandomDFA n=12,108001,20,14,61.575
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108001,20,15,52.705
+noise2,RPNI-tol fixed10,RandomDFA n=12,108001,20,17,60.624
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108001,20,18,53.489
+noise2,RPNI-tol oracle,RandomDFA n=12,108009,0,17,59.621
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108009,0,18,58.846
+noise2,RPNI-tol fixed10,RandomDFA n=12,108009,0,16,54.17
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108009,0,16,50.834
+noise2,RPNI-tol oracle,RandomDFA n=12,108009,5,18,56.709
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108009,5,18,55.554
+noise2,RPNI-tol fixed10,RandomDFA n=12,108009,5,16,56.614
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108009,5,19,50.03
+noise2,RPNI-tol oracle,RandomDFA n=12,108009,10,20,53.965
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108009,10,16,51.172
+noise2,RPNI-tol oracle,RandomDFA n=12,108009,20,16,55.175
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108009,20,15,51.86
+noise2,RPNI-tol fixed10,RandomDFA n=12,108009,20,17,55.048
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108009,20,17,53.674
+noise2,RPNI-tol oracle,RandomDFA n=12,108010,0,16,56.235
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108010,0,17,58.378
+noise2,RPNI-tol fixed10,RandomDFA n=12,108010,0,13,61.88
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108010,0,14,59.851
+noise2,RPNI-tol oracle,RandomDFA n=12,108010,5,13,58.861
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108010,5,17,58.247
+noise2,RPNI-tol fixed10,RandomDFA n=12,108010,5,16,53.993
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108010,5,17,57.871
+noise2,RPNI-tol oracle,RandomDFA n=12,108010,10,17,57.945
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108010,10,16,58.419
+noise2,RPNI-tol oracle,RandomDFA n=12,108010,20,16,54.672
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108010,20,12,59.72
+noise2,RPNI-tol fixed10,RandomDFA n=12,108010,20,12,55.138
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108010,20,15,60.023
+noise2,RPNI-tol oracle,RandomDFA n=12,108017,0,19,59.37
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108017,0,16,62.739
+noise2,RPNI-tol fixed10,RandomDFA n=12,108017,0,16,62.26
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108017,0,15,58.479
+noise2,RPNI-tol oracle,RandomDFA n=12,108017,5,17,55.99
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108017,5,15,61.967
+noise2,RPNI-tol fixed10,RandomDFA n=12,108017,5,16,60.548
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108017,5,16,60.174
+noise2,RPNI-tol oracle,RandomDFA n=12,108017,10,17,59.07
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108017,10,13,58.847
+noise2,RPNI-tol oracle,RandomDFA n=12,108017,20,17,53.785
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108017,20,16,51.665
+noise2,RPNI-tol fixed10,RandomDFA n=12,108017,20,21,57.148
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108017,20,20,57.761
+noise2,RPNI-tol oracle,RandomDFA n=12,108019,0,18,62.821
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108019,0,19,61.541
+noise2,RPNI-tol fixed10,RandomDFA n=12,108019,0,14,59.79
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108019,0,15,58.478
+noise2,RPNI-tol oracle,RandomDFA n=12,108019,5,18,58.821
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108019,5,16,59.123
+noise2,RPNI-tol fixed10,RandomDFA n=12,108019,5,16,59.05
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108019,5,18,61.071
+noise2,RPNI-tol oracle,RandomDFA n=12,108019,10,15,60.338
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108019,10,14,64.256
+noise2,RPNI-tol oracle,RandomDFA n=12,108019,20,18,55.138
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108019,20,15,61.458
+noise2,RPNI-tol fixed10,RandomDFA n=12,108019,20,16,59.298
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108019,20,15,59.687
+noise2,RPNI-tol oracle,RandomDFA n=12,108021,0,16,56.965
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108021,0,18,58.392
+noise2,RPNI-tol fixed10,RandomDFA n=12,108021,0,18,60.994
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108021,0,14,57.685
+noise2,RPNI-tol oracle,RandomDFA n=12,108021,5,19,63.312
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108021,5,15,59.534
+noise2,RPNI-tol fixed10,RandomDFA n=12,108021,5,18,61.866
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108021,5,14,54.732
+noise2,RPNI-tol oracle,RandomDFA n=12,108021,10,13,61.206
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108021,10,18,62.269
+noise2,RPNI-tol oracle,RandomDFA n=12,108021,20,15,45.419
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108021,20,17,49.408
+noise2,RPNI-tol fixed10,RandomDFA n=12,108021,20,18,57.215
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108021,20,17,54.489
+noise2,RPNI-tol oracle,RandomDFA n=12,108023,0,20,56.097
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108023,0,17,50.401
+noise2,RPNI-tol fixed10,RandomDFA n=12,108023,0,18,54.08
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108023,0,15,58.034
+noise2,RPNI-tol oracle,RandomDFA n=12,108023,5,16,56.888
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108023,5,17,58.94
+noise2,RPNI-tol fixed10,RandomDFA n=12,108023,5,16,53.741
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108023,5,17,52.734
+noise2,RPNI-tol oracle,RandomDFA n=12,108023,10,15,57.34
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108023,10,14,55.436
+noise2,RPNI-tol oracle,RandomDFA n=12,108023,20,17,51.272
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108023,20,16,52.016
+noise2,RPNI-tol fixed10,RandomDFA n=12,108023,20,19,52.999
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108023,20,17,49.388
+noise2,RPNI-tol oracle,RandomDFA n=12,108024,0,16,57.248
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108024,0,15,58.239
+noise2,RPNI-tol fixed10,RandomDFA n=12,108024,0,17,54.245
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108024,0,15,56.491
+noise2,RPNI-tol oracle,RandomDFA n=12,108024,5,17,57.253
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108024,5,17,52.481
+noise2,RPNI-tol fixed10,RandomDFA n=12,108024,5,18,50.607
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108024,5,19,51.782
+noise2,RPNI-tol oracle,RandomDFA n=12,108024,10,16,53.656
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108024,10,17,56.057
+noise2,RPNI-tol oracle,RandomDFA n=12,108024,20,15,55.298
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108024,20,14,49.948
+noise2,RPNI-tol fixed10,RandomDFA n=12,108024,20,20,55.498
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108024,20,18,50.124
+noise2,RPNI-tol oracle,RandomDFA n=12,108025,0,14,55.459
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108025,0,17,55.45
+noise2,RPNI-tol fixed10,RandomDFA n=12,108025,0,15,55.632
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108025,0,14,60.509
+noise2,RPNI-tol oracle,RandomDFA n=12,108025,5,14,60.315
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108025,5,18,60.977
+noise2,RPNI-tol fixed10,RandomDFA n=12,108025,5,14,69.229
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108025,5,16,52.807
+noise2,RPNI-tol oracle,RandomDFA n=12,108025,10,16,64.692
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108025,10,15,64.879
+noise2,RPNI-tol oracle,RandomDFA n=12,108025,20,17,55.661
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108025,20,18,50.943
+noise2,RPNI-tol fixed10,RandomDFA n=12,108025,20,16,53.255
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108025,20,17,54.196
+noise2,RPNI-tol oracle,RandomDFA n=12,108028,0,16,57.335
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108028,0,16,60.687
+noise2,RPNI-tol fixed10,RandomDFA n=12,108028,0,17,55.617
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108028,0,14,52.097
+noise2,RPNI-tol oracle,RandomDFA n=12,108028,5,19,49.709
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108028,5,16,55.819
+noise2,RPNI-tol fixed10,RandomDFA n=12,108028,5,17,55.617
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108028,5,14,52.097
+noise2,RPNI-tol oracle,RandomDFA n=12,108028,10,18,56.238
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108028,10,19,56.76
+noise2,RPNI-tol oracle,RandomDFA n=12,108028,20,11,47.052
+noise2,PSM-BF-tol oracle,RandomDFA n=12,108028,20,13,47.054
+noise2,RPNI-tol fixed10,RandomDFA n=12,108028,20,15,52.195
+noise2,PSM-BF-tol fixed10,RandomDFA n=12,108028,20,17,49.726
