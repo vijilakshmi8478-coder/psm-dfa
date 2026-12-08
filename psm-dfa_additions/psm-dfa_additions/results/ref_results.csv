@@ -1,0 +1,501 @@
+Learner,Benchmark,Seed,States,BalancedAcc,Status,Seconds
+Our RPNI,Tomita1,1000,1,100.0,ok,0.0
+AALpy RPNI classic,Tomita1,1000,3,96.36,ok,0.01
+AALpy RPNI gsm,Tomita1,1000,3,96.36,ok,0.01
+Our EDSM,Tomita1,1000,2,96.36,ok,0.01
+AALpy EDSM,Tomita1,1000,3,96.36,ok,0.01
+Our RPNI,Tomita1,1001,2,100.0,ok,0.0
+AALpy RPNI classic,Tomita1,1001,3,96.36,ok,0.01
+AALpy RPNI gsm,Tomita1,1001,3,96.36,ok,0.01
+Our EDSM,Tomita1,1001,3,91.33,ok,0.01
+AALpy EDSM,Tomita1,1001,4,91.33,ok,0.01
+Our RPNI,Tomita1,1002,1,100.0,ok,0.0
+AALpy RPNI classic,Tomita1,1002,4,85.45,ok,0.02
+AALpy RPNI gsm,Tomita1,1002,4,85.45,ok,0.01
+Our EDSM,Tomita1,1002,3,79.94,ok,0.01
+AALpy EDSM,Tomita1,1002,3,79.94,ok,0.01
+Our RPNI,Tomita1,1003,1,100.0,ok,0.0
+AALpy RPNI classic,Tomita1,1003,3,83.34,ok,0.02
+AALpy RPNI gsm,Tomita1,1003,3,83.34,ok,0.01
+Our EDSM,Tomita1,1003,3,83.34,ok,0.01
+AALpy EDSM,Tomita1,1003,3,83.34,ok,0.01
+Our RPNI,Tomita1,1004,1,100.0,ok,0.0
+AALpy RPNI classic,Tomita1,1004,3,96.36,ok,0.01
+AALpy RPNI gsm,Tomita1,1004,3,96.36,ok,0.01
+Our EDSM,Tomita1,1004,3,91.33,ok,0.01
+AALpy EDSM,Tomita1,1004,4,91.33,ok,0.01
+Our RPNI,Tomita1,1005,1,100.0,ok,0.0
+AALpy RPNI classic,Tomita1,1005,4,87.66,ok,0.02
+AALpy RPNI gsm,Tomita1,1005,4,87.66,ok,0.01
+Our EDSM,Tomita1,1005,4,76.91,ok,0.01
+AALpy EDSM,Tomita1,1005,4,76.91,ok,0.01
+Our RPNI,Tomita1,1006,2,100.0,ok,0.0
+AALpy RPNI classic,Tomita1,1006,2,100.0,ok,0.01
+AALpy RPNI gsm,Tomita1,1006,2,100.0,ok,0.01
+Our EDSM,Tomita1,1006,1,100.0,ok,0.01
+AALpy EDSM,Tomita1,1006,2,100.0,ok,0.01
+Our RPNI,Tomita1,1007,2,100.0,ok,0.0
+AALpy RPNI classic,Tomita1,1007,4,86.97,ok,0.01
+AALpy RPNI gsm,Tomita1,1007,4,86.97,ok,0.01
+Our EDSM,Tomita1,1007,6,83.99,ok,0.01
+AALpy EDSM,Tomita1,1007,6,83.99,ok,0.01
+Our RPNI,Tomita1,1008,2,100.0,ok,0.0
+AALpy RPNI classic,Tomita1,1008,2,100.0,ok,0.01
+AALpy RPNI gsm,Tomita1,1008,2,100.0,ok,0.01
+Our EDSM,Tomita1,1008,3,79.94,ok,0.01
+AALpy EDSM,Tomita1,1008,3,79.94,ok,0.01
+Our RPNI,Tomita1,1009,2,100.0,ok,0.0
+AALpy RPNI classic,Tomita1,1009,3,96.36,ok,0.01
+AALpy RPNI gsm,Tomita1,1009,3,96.36,ok,0.01
+Our EDSM,Tomita1,1009,2,96.36,ok,0.01
+AALpy EDSM,Tomita1,1009,3,96.36,ok,0.01
+Our RPNI,Tomita2,1000,2,97.74,ok,0.01
+AALpy RPNI classic,Tomita2,1000,5,87.58,ok,0.01
+AALpy RPNI gsm,Tomita2,1000,5,87.58,ok,0.01
+Our EDSM,Tomita2,1000,4,85.74,ok,0.01
+AALpy EDSM,Tomita2,1000,4,85.74,ok,0.01
+Our RPNI,Tomita2,1001,2,97.74,ok,0.01
+AALpy RPNI classic,Tomita2,1001,4,88.89,ok,0.01
+AALpy RPNI gsm,Tomita2,1001,4,88.89,ok,0.01
+Our EDSM,Tomita2,1001,3,93.29,ok,0.01
+AALpy EDSM,Tomita2,1001,4,88.89,ok,0.01
+Our RPNI,Tomita2,1002,2,97.74,ok,0.01
+AALpy RPNI classic,Tomita2,1002,2,83.35,ok,0.01
+AALpy RPNI gsm,Tomita2,1002,2,83.35,ok,0.01
+Our EDSM,Tomita2,1002,2,83.35,ok,0.01
+AALpy EDSM,Tomita2,1002,2,83.35,ok,0.01
+Our RPNI,Tomita2,1003,2,97.74,ok,0.01
+AALpy RPNI classic,Tomita2,1003,3,87.52,ok,0.01
+AALpy RPNI gsm,Tomita2,1003,3,87.52,ok,0.01
+Our EDSM,Tomita2,1003,3,87.52,ok,0.01
+AALpy EDSM,Tomita2,1003,3,87.52,ok,0.01
+Our RPNI,Tomita2,1004,3,98.11,ok,0.0
+AALpy RPNI classic,Tomita2,1004,5,62.51,ok,0.01
+AALpy RPNI gsm,Tomita2,1004,5,62.51,ok,0.01
+Our EDSM,Tomita2,1004,6,86.49,ok,0.01
+AALpy EDSM,Tomita2,1004,5,89.16,ok,0.01
+Our RPNI,Tomita2,1005,2,97.74,ok,0.01
+AALpy RPNI classic,Tomita2,1005,4,86.06,ok,0.01
+AALpy RPNI gsm,Tomita2,1005,4,86.06,ok,0.01
+Our EDSM,Tomita2,1005,4,90.22,ok,0.01
+AALpy EDSM,Tomita2,1005,4,86.06,ok,0.01
+Our RPNI,Tomita2,1006,2,97.74,ok,0.01
+AALpy RPNI classic,Tomita2,1006,2,83.35,ok,0.01
+AALpy RPNI gsm,Tomita2,1006,2,83.35,ok,0.01
+Our EDSM,Tomita2,1006,2,83.35,ok,0.01
+AALpy EDSM,Tomita2,1006,2,83.35,ok,0.01
+Our RPNI,Tomita2,1007,2,97.74,ok,0.01
+AALpy RPNI classic,Tomita2,1007,4,89.89,ok,0.01
+AALpy RPNI gsm,Tomita2,1007,4,89.89,ok,0.01
+Our EDSM,Tomita2,1007,5,86.04,ok,0.01
+AALpy EDSM,Tomita2,1007,4,93.29,ok,0.01
+Our RPNI,Tomita2,1008,2,97.74,ok,0.01
+AALpy RPNI classic,Tomita2,1008,3,87.52,ok,0.01
+AALpy RPNI gsm,Tomita2,1008,3,87.52,ok,0.01
+Our EDSM,Tomita2,1008,3,87.52,ok,0.01
+AALpy EDSM,Tomita2,1008,3,87.52,ok,0.01
+Our RPNI,Tomita2,1009,2,97.74,ok,0.01
+AALpy RPNI classic,Tomita2,1009,2,83.36,ok,0.01
+AALpy RPNI gsm,Tomita2,1009,2,83.36,ok,0.01
+Our EDSM,Tomita2,1009,2,83.36,ok,0.01
+AALpy EDSM,Tomita2,1009,2,83.36,ok,0.01
+Our RPNI,Tomita3,1000,17,51.62,ok,0.01
+AALpy RPNI classic,Tomita3,1000,19,53.92,ok,0.1
+AALpy RPNI gsm,Tomita3,1000,19,53.92,ok,0.01
+Our EDSM,Tomita3,1000,4,100.0,ok,0.01
+AALpy EDSM,Tomita3,1000,5,100.0,ok,0.02
+Our RPNI,Tomita3,1001,4,100.0,ok,0.01
+AALpy RPNI classic,Tomita3,1001,4,92.49,ok,0.03
+AALpy RPNI gsm,Tomita3,1001,4,92.49,ok,0.01
+Our EDSM,Tomita3,1001,3,92.49,ok,0.01
+AALpy EDSM,Tomita3,1001,4,92.49,ok,0.02
+Our RPNI,Tomita3,1002,4,100.0,ok,0.0
+AALpy RPNI classic,Tomita3,1002,18,68.18,ok,0.08
+AALpy RPNI gsm,Tomita3,1002,18,68.18,ok,0.01
+Our EDSM,Tomita3,1002,16,63.12,ok,0.01
+AALpy EDSM,Tomita3,1002,15,63.02,ok,0.04
+Our RPNI,Tomita3,1003,19,54.51,ok,0.01
+AALpy RPNI classic,Tomita3,1003,5,100.0,ok,0.03
+AALpy RPNI gsm,Tomita3,1003,5,100.0,ok,0.01
+Our EDSM,Tomita3,1003,4,100.0,ok,0.01
+AALpy EDSM,Tomita3,1003,5,100.0,ok,0.01
+Our RPNI,Tomita3,1004,18,58.5,ok,0.01
+AALpy RPNI classic,Tomita3,1004,14,64.85,ok,0.07
+AALpy RPNI gsm,Tomita3,1004,14,64.85,ok,0.01
+Our EDSM,Tomita3,1004,4,100.0,ok,0.01
+AALpy EDSM,Tomita3,1004,5,100.0,ok,0.02
+Our RPNI,Tomita3,1005,20,55.98,ok,0.01
+AALpy RPNI classic,Tomita3,1005,5,100.0,ok,0.03
+AALpy RPNI gsm,Tomita3,1005,5,100.0,ok,0.01
+Our EDSM,Tomita3,1005,4,100.0,ok,0.01
+AALpy EDSM,Tomita3,1005,5,100.0,ok,0.02
+Our RPNI,Tomita3,1006,18,54.67,ok,0.01
+AALpy RPNI classic,Tomita3,1006,11,68.82,ok,0.04
+AALpy RPNI gsm,Tomita3,1006,11,68.82,ok,0.03
+Our EDSM,Tomita3,1006,9,86.49,ok,0.01
+AALpy EDSM,Tomita3,1006,8,87.89,ok,0.02
+Our RPNI,Tomita3,1007,17,52.05,ok,0.01
+AALpy RPNI classic,Tomita3,1007,19,49.41,ok,0.07
+AALpy RPNI gsm,Tomita3,1007,19,49.41,ok,0.02
+Our EDSM,Tomita3,1007,4,100.0,ok,0.01
+AALpy EDSM,Tomita3,1007,5,100.0,ok,0.02
+Our RPNI,Tomita3,1008,15,65.31,ok,0.01
+AALpy RPNI classic,Tomita3,1008,18,56.79,ok,0.08
+AALpy RPNI gsm,Tomita3,1008,18,56.79,ok,0.01
+Our EDSM,Tomita3,1008,4,100.0,ok,0.01
+AALpy EDSM,Tomita3,1008,5,100.0,ok,0.02
+Our RPNI,Tomita3,1009,4,100.0,ok,0.01
+AALpy RPNI classic,Tomita3,1009,13,75.82,ok,0.06
+AALpy RPNI gsm,Tomita3,1009,12,75.38,ok,0.01
+Our EDSM,Tomita3,1009,4,100.0,ok,0.01
+AALpy EDSM,Tomita3,1009,5,100.0,ok,0.02
+Our RPNI,Tomita4,1000,19,65.87,ok,0.01
+AALpy RPNI classic,Tomita4,1000,19,56.11,ok,0.09
+AALpy RPNI gsm,Tomita4,1000,19,56.11,ok,0.02
+Our EDSM,Tomita4,1000,17,56.23,ok,0.02
+AALpy EDSM,Tomita4,1000,17,59.59,ok,0.06
+Our RPNI,Tomita4,1001,19,53.95,ok,0.01
+AALpy RPNI classic,Tomita4,1001,4,100.0,ok,0.02
+AALpy RPNI gsm,Tomita4,1001,4,100.0,ok,0.01
+Our EDSM,Tomita4,1001,16,53.25,ok,0.01
+AALpy EDSM,Tomita4,1001,16,59.3,ok,0.08
+Our RPNI,Tomita4,1002,18,56.3,ok,0.01
+AALpy RPNI classic,Tomita4,1002,17,54.03,ok,0.08
+AALpy RPNI gsm,Tomita4,1002,17,54.03,ok,0.01
+Our EDSM,Tomita4,1002,20,47.62,ok,0.02
+AALpy EDSM,Tomita4,1002,16,52.18,ok,0.05
+Our RPNI,Tomita4,1003,19,53.77,ok,0.01
+AALpy RPNI classic,Tomita4,1003,4,100.0,ok,0.02
+AALpy RPNI gsm,Tomita4,1003,4,100.0,ok,0.01
+Our EDSM,Tomita4,1003,15,70.21,ok,0.01
+AALpy EDSM,Tomita4,1003,15,69.82,ok,0.05
+Our RPNI,Tomita4,1004,18,57.44,ok,0.01
+AALpy RPNI classic,Tomita4,1004,22,54.96,ok,0.12
+AALpy RPNI gsm,Tomita4,1004,22,54.96,ok,0.01
+Our EDSM,Tomita4,1004,15,59.4,ok,0.01
+AALpy EDSM,Tomita4,1004,15,59.93,ok,0.04
+Our RPNI,Tomita4,1005,17,57.55,ok,0.01
+AALpy RPNI classic,Tomita4,1005,18,56.2,ok,0.08
+AALpy RPNI gsm,Tomita4,1005,18,56.2,ok,0.01
+Our EDSM,Tomita4,1005,14,53.94,ok,0.01
+AALpy EDSM,Tomita4,1005,14,53.49,ok,0.04
+Our RPNI,Tomita4,1006,20,47.57,ok,0.01
+AALpy RPNI classic,Tomita4,1006,4,100.0,ok,0.02
+AALpy RPNI gsm,Tomita4,1006,4,100.0,ok,0.01
+Our EDSM,Tomita4,1006,12,64.95,ok,0.01
+AALpy EDSM,Tomita4,1006,11,66.71,ok,0.03
+Our RPNI,Tomita4,1007,13,67.44,ok,0.01
+AALpy RPNI classic,Tomita4,1007,4,100.0,ok,0.02
+AALpy RPNI gsm,Tomita4,1007,4,100.0,ok,0.01
+Our EDSM,Tomita4,1007,13,68.78,ok,0.01
+AALpy EDSM,Tomita4,1007,13,68.11,ok,0.03
+Our RPNI,Tomita4,1008,17,58.74,ok,0.01
+AALpy RPNI classic,Tomita4,1008,17,56.66,ok,0.13
+AALpy RPNI gsm,Tomita4,1008,17,56.66,ok,0.01
+Our EDSM,Tomita4,1008,15,53.31,ok,0.01
+AALpy EDSM,Tomita4,1008,16,65.91,ok,0.05
+Our RPNI,Tomita4,1009,19,51.12,ok,0.01
+AALpy RPNI classic,Tomita4,1009,20,49.0,ok,0.11
+AALpy RPNI gsm,Tomita4,1009,20,49.0,ok,0.02
+Our EDSM,Tomita4,1009,18,55.77,ok,0.02
+AALpy EDSM,Tomita4,1009,18,52.7,ok,0.07
+Our RPNI,Tomita5,1000,16,67.21,ok,0.01
+AALpy RPNI classic,Tomita5,1000,21,50.81,ok,0.12
+AALpy RPNI gsm,Tomita5,1000,21,50.81,ok,0.01
+Our EDSM,Tomita5,1000,16,49.64,ok,0.01
+AALpy EDSM,Tomita5,1000,17,49.83,ok,0.06
+Our RPNI,Tomita5,1001,16,74.18,ok,0.01
+AALpy RPNI classic,Tomita5,1001,19,50.77,ok,0.1
+AALpy RPNI gsm,Tomita5,1001,20,50.49,ok,0.02
+Our EDSM,Tomita5,1001,17,75.6,ok,0.01
+AALpy EDSM,Tomita5,1001,16,71.47,ok,0.06
+Our RPNI,Tomita5,1002,18,50.25,ok,0.01
+AALpy RPNI classic,Tomita5,1002,18,50.32,ok,0.09
+AALpy RPNI gsm,Tomita5,1002,18,50.32,ok,0.01
+Our EDSM,Tomita5,1002,4,100.0,ok,0.01
+AALpy EDSM,Tomita5,1002,18,50.16,ok,0.05
+Our RPNI,Tomita5,1003,23,50.21,ok,0.01
+AALpy RPNI classic,Tomita5,1003,17,48.81,ok,0.09
+AALpy RPNI gsm,Tomita5,1003,17,48.81,ok,0.01
+Our EDSM,Tomita5,1003,18,49.87,ok,0.02
+AALpy EDSM,Tomita5,1003,16,49.3,ok,0.06
+Our RPNI,Tomita5,1004,18,49.67,ok,0.01
+AALpy RPNI classic,Tomita5,1004,11,84.51,ok,0.04
+AALpy RPNI gsm,Tomita5,1004,11,84.51,ok,0.01
+Our EDSM,Tomita5,1004,13,80.63,ok,0.01
+AALpy EDSM,Tomita5,1004,17,49.51,ok,0.07
+Our RPNI,Tomita5,1005,18,49.0,ok,0.01
+AALpy RPNI classic,Tomita5,1005,18,50.14,ok,0.12
+AALpy RPNI gsm,Tomita5,1005,18,50.14,ok,0.02
+Our EDSM,Tomita5,1005,16,80.18,ok,0.02
+AALpy EDSM,Tomita5,1005,19,51.3,ok,0.08
+Our RPNI,Tomita5,1006,20,53.64,ok,0.01
+AALpy RPNI classic,Tomita5,1006,19,50.02,ok,0.08
+AALpy RPNI gsm,Tomita5,1006,19,50.12,ok,0.02
+Our EDSM,Tomita5,1006,17,70.55,ok,0.01
+AALpy EDSM,Tomita5,1006,16,58.32,ok,0.06
+Our RPNI,Tomita5,1007,20,49.58,ok,0.01
+AALpy RPNI classic,Tomita5,1007,17,49.62,ok,0.09
+AALpy RPNI gsm,Tomita5,1007,17,49.62,ok,0.01
+Our EDSM,Tomita5,1007,17,51.75,ok,0.02
+AALpy EDSM,Tomita5,1007,17,49.59,ok,0.07
+Our RPNI,Tomita5,1008,19,50.07,ok,0.01
+AALpy RPNI classic,Tomita5,1008,17,50.08,ok,0.08
+AALpy RPNI gsm,Tomita5,1008,16,49.91,ok,0.01
+Our EDSM,Tomita5,1008,18,81.71,ok,0.01
+AALpy EDSM,Tomita5,1008,16,80.19,ok,0.05
+Our RPNI,Tomita5,1009,15,50.24,ok,0.01
+AALpy RPNI classic,Tomita5,1009,18,50.01,ok,0.07
+AALpy RPNI gsm,Tomita5,1009,18,50.01,ok,0.01
+Our EDSM,Tomita5,1009,14,76.23,ok,0.01
+AALpy EDSM,Tomita5,1009,15,78.36,ok,0.04
+Our RPNI,Tomita6,1000,21,49.88,ok,0.02
+AALpy RPNI classic,Tomita6,1000,19,49.5,ok,0.08
+AALpy RPNI gsm,Tomita6,1000,19,49.5,ok,0.01
+Our EDSM,Tomita6,1000,15,49.7,ok,0.01
+AALpy EDSM,Tomita6,1000,19,47.94,ok,0.07
+Our RPNI,Tomita6,1001,19,49.58,ok,0.01
+AALpy RPNI classic,Tomita6,1001,20,49.98,ok,0.1
+AALpy RPNI gsm,Tomita6,1001,20,49.87,ok,0.02
+Our EDSM,Tomita6,1001,3,100.0,ok,0.01
+AALpy EDSM,Tomita6,1001,17,49.51,ok,0.06
+Our RPNI,Tomita6,1002,20,49.84,ok,0.01
+AALpy RPNI classic,Tomita6,1002,21,50.28,ok,0.15
+AALpy RPNI gsm,Tomita6,1002,21,50.28,ok,0.02
+Our EDSM,Tomita6,1002,18,48.33,ok,0.01
+AALpy EDSM,Tomita6,1002,17,49.22,ok,0.05
+Our RPNI,Tomita6,1003,21,49.86,ok,0.01
+AALpy RPNI classic,Tomita6,1003,18,49.82,ok,0.1
+AALpy RPNI gsm,Tomita6,1003,18,49.82,ok,0.02
+Our EDSM,Tomita6,1003,18,49.91,ok,0.02
+AALpy EDSM,Tomita6,1003,13,42.1,ok,0.04
+Our RPNI,Tomita6,1004,21,49.85,ok,0.01
+AALpy RPNI classic,Tomita6,1004,19,50.12,ok,0.11
+AALpy RPNI gsm,Tomita6,1004,20,50.0,ok,0.02
+Our EDSM,Tomita6,1004,18,50.08,ok,0.01
+AALpy EDSM,Tomita6,1004,16,49.65,ok,0.05
+Our RPNI,Tomita6,1005,21,50.09,ok,0.01
+AALpy RPNI classic,Tomita6,1005,18,50.1,ok,0.12
+AALpy RPNI gsm,Tomita6,1005,21,50.02,ok,0.01
+Our EDSM,Tomita6,1005,19,49.86,ok,0.02
+AALpy EDSM,Tomita6,1005,16,50.36,ok,0.07
+Our RPNI,Tomita6,1006,19,49.82,ok,0.01
+AALpy RPNI classic,Tomita6,1006,20,50.1,ok,0.09
+AALpy RPNI gsm,Tomita6,1006,20,50.1,ok,0.01
+Our EDSM,Tomita6,1006,18,49.53,ok,0.01
+AALpy EDSM,Tomita6,1006,17,49.88,ok,0.05
+Our RPNI,Tomita6,1007,19,49.95,ok,0.01
+AALpy RPNI classic,Tomita6,1007,20,49.61,ok,0.12
+AALpy RPNI gsm,Tomita6,1007,20,49.65,ok,0.02
+Our EDSM,Tomita6,1007,17,49.12,ok,0.02
+AALpy EDSM,Tomita6,1007,16,49.76,ok,0.05
+Our RPNI,Tomita6,1008,20,49.65,ok,0.01
+AALpy RPNI classic,Tomita6,1008,18,49.85,ok,0.1
+AALpy RPNI gsm,Tomita6,1008,20,50.03,ok,0.02
+Our EDSM,Tomita6,1008,17,50.22,ok,0.01
+AALpy EDSM,Tomita6,1008,15,49.73,ok,0.06
+Our RPNI,Tomita6,1009,19,49.88,ok,0.01
+AALpy RPNI classic,Tomita6,1009,21,49.92,ok,0.15
+AALpy RPNI gsm,Tomita6,1009,21,49.92,ok,0.01
+Our EDSM,Tomita6,1009,19,49.83,ok,0.02
+AALpy EDSM,Tomita6,1009,15,50.36,ok,0.05
+Our RPNI,Tomita7,1000,14,75.11,ok,0.01
+AALpy RPNI classic,Tomita7,1000,17,60.69,ok,0.07
+AALpy RPNI gsm,Tomita7,1000,17,60.69,ok,0.01
+Our EDSM,Tomita7,1000,4,99.44,ok,0.01
+AALpy EDSM,Tomita7,1000,5,99.44,ok,0.02
+Our RPNI,Tomita7,1001,10,80.41,ok,0.01
+AALpy RPNI classic,Tomita7,1001,5,99.44,ok,0.03
+AALpy RPNI gsm,Tomita7,1001,5,99.44,ok,0.01
+Our EDSM,Tomita7,1001,4,99.44,ok,0.01
+AALpy EDSM,Tomita7,1001,5,99.44,ok,0.02
+Our RPNI,Tomita7,1002,15,67.66,ok,0.01
+AALpy RPNI classic,Tomita7,1002,15,74.85,ok,0.07
+AALpy RPNI gsm,Tomita7,1002,16,73.95,ok,0.01
+Our EDSM,Tomita7,1002,4,99.44,ok,0.01
+AALpy EDSM,Tomita7,1002,5,99.44,ok,0.02
+Our RPNI,Tomita7,1003,17,69.17,ok,0.01
+AALpy RPNI classic,Tomita7,1003,16,57.39,ok,0.07
+AALpy RPNI gsm,Tomita7,1003,16,57.39,ok,0.01
+Our EDSM,Tomita7,1003,13,74.65,ok,0.01
+AALpy EDSM,Tomita7,1003,13,74.65,ok,0.03
+Our RPNI,Tomita7,1004,15,70.18,ok,0.01
+AALpy RPNI classic,Tomita7,1004,14,71.04,ok,0.05
+AALpy RPNI gsm,Tomita7,1004,14,71.04,ok,0.01
+Our EDSM,Tomita7,1004,12,71.36,ok,0.01
+AALpy EDSM,Tomita7,1004,12,75.8,ok,0.03
+Our RPNI,Tomita7,1005,16,67.25,ok,0.01
+AALpy RPNI classic,Tomita7,1005,5,99.44,ok,0.03
+AALpy RPNI gsm,Tomita7,1005,5,99.44,ok,0.01
+Our EDSM,Tomita7,1005,16,63.7,ok,0.01
+AALpy EDSM,Tomita7,1005,15,66.11,ok,0.03
+Our RPNI,Tomita7,1006,16,63.18,ok,0.01
+AALpy RPNI classic,Tomita7,1006,13,75.48,ok,0.05
+AALpy RPNI gsm,Tomita7,1006,15,73.3,ok,0.01
+Our EDSM,Tomita7,1006,4,99.44,ok,0.01
+AALpy EDSM,Tomita7,1006,5,99.44,ok,0.02
+Our RPNI,Tomita7,1007,15,69.72,ok,0.01
+AALpy RPNI classic,Tomita7,1007,5,99.44,ok,0.02
+AALpy RPNI gsm,Tomita7,1007,5,99.44,ok,0.01
+Our EDSM,Tomita7,1007,4,99.44,ok,0.01
+AALpy EDSM,Tomita7,1007,5,99.44,ok,0.02
+Our RPNI,Tomita7,1008,21,64.11,ok,0.01
+AALpy RPNI classic,Tomita7,1008,20,57.39,ok,0.07
+AALpy RPNI gsm,Tomita7,1008,19,57.01,ok,0.01
+Our EDSM,Tomita7,1008,4,99.44,ok,0.01
+AALpy EDSM,Tomita7,1008,5,99.44,ok,0.02
+Our RPNI,Tomita7,1009,14,71.43,ok,0.01
+AALpy RPNI classic,Tomita7,1009,15,67.19,ok,0.06
+AALpy RPNI gsm,Tomita7,1009,14,67.43,ok,0.01
+Our EDSM,Tomita7,1009,4,99.44,ok,0.01
+AALpy EDSM,Tomita7,1009,5,99.44,ok,0.02
+Our RPNI,RandomDFA n=4,36001,4,100.0,ok,0.01
+AALpy RPNI classic,RandomDFA n=4,36001,5,99.95,ok,0.01
+AALpy RPNI gsm,RandomDFA n=4,36001,5,99.95,ok,0.01
+Our EDSM,RandomDFA n=4,36001,5,99.95,ok,0.01
+AALpy EDSM,RandomDFA n=4,36001,5,99.95,ok,0.01
+Our RPNI,RandomDFA n=4,36006,4,100.0,ok,0.01
+AALpy RPNI classic,RandomDFA n=4,36006,4,100.0,ok,0.02
+AALpy RPNI gsm,RandomDFA n=4,36006,4,100.0,ok,0.01
+Our EDSM,RandomDFA n=4,36006,4,100.0,ok,0.01
+AALpy EDSM,RandomDFA n=4,36006,4,100.0,ok,0.02
+Our RPNI,RandomDFA n=4,36008,4,100.0,ok,0.01
+AALpy RPNI classic,RandomDFA n=4,36008,4,100.0,ok,0.02
+AALpy RPNI gsm,RandomDFA n=4,36008,4,100.0,ok,0.01
+Our EDSM,RandomDFA n=4,36008,4,100.0,ok,0.01
+AALpy EDSM,RandomDFA n=4,36008,4,100.0,ok,0.01
+Our RPNI,RandomDFA n=4,36010,4,100.0,ok,0.01
+AALpy RPNI classic,RandomDFA n=4,36010,4,100.0,ok,0.02
+AALpy RPNI gsm,RandomDFA n=4,36010,4,100.0,ok,0.01
+Our EDSM,RandomDFA n=4,36010,4,100.0,ok,0.01
+AALpy EDSM,RandomDFA n=4,36010,4,100.0,ok,0.01
+Our RPNI,RandomDFA n=4,36011,6,88.05,ok,0.01
+AALpy RPNI classic,RandomDFA n=4,36011,4,100.0,ok,0.02
+AALpy RPNI gsm,RandomDFA n=4,36011,4,100.0,ok,0.01
+Our EDSM,RandomDFA n=4,36011,4,100.0,ok,0.01
+AALpy EDSM,RandomDFA n=4,36011,4,100.0,ok,0.02
+Our RPNI,RandomDFA n=4,36013,6,100.0,ok,0.01
+AALpy RPNI classic,RandomDFA n=4,36013,11,76.11,ok,0.03
+AALpy RPNI gsm,RandomDFA n=4,36013,11,76.11,ok,0.01
+Our EDSM,RandomDFA n=4,36013,9,80.25,ok,0.01
+AALpy EDSM,RandomDFA n=4,36013,10,80.07,ok,0.02
+Our RPNI,RandomDFA n=4,36018,4,94.99,ok,0.01
+AALpy RPNI classic,RandomDFA n=4,36018,3,100.0,ok,0.01
+AALpy RPNI gsm,RandomDFA n=4,36018,3,100.0,ok,0.01
+Our EDSM,RandomDFA n=4,36018,3,100.0,ok,0.01
+AALpy EDSM,RandomDFA n=4,36018,3,100.0,ok,0.01
+Our RPNI,RandomDFA n=4,36020,6,95.94,ok,0.01
+AALpy RPNI classic,RandomDFA n=4,36020,4,100.0,ok,0.02
+AALpy RPNI gsm,RandomDFA n=4,36020,4,100.0,ok,0.01
+Our EDSM,RandomDFA n=4,36020,4,100.0,ok,0.01
+AALpy EDSM,RandomDFA n=4,36020,4,100.0,ok,0.01
+Our RPNI,RandomDFA n=4,36021,3,100.0,ok,0.01
+AALpy RPNI classic,RandomDFA n=4,36021,3,100.0,ok,0.02
+AALpy RPNI gsm,RandomDFA n=4,36021,3,100.0,ok,0.01
+Our EDSM,RandomDFA n=4,36021,6,97.85,ok,0.01
+AALpy EDSM,RandomDFA n=4,36021,6,97.85,ok,0.01
+Our RPNI,RandomDFA n=4,36022,4,99.58,ok,0.01
+AALpy RPNI classic,RandomDFA n=4,36022,4,99.58,ok,0.02
+AALpy RPNI gsm,RandomDFA n=4,36022,4,99.58,ok,0.01
+Our EDSM,RandomDFA n=4,36022,3,100.0,ok,0.01
+AALpy EDSM,RandomDFA n=4,36022,3,100.0,ok,0.01
+Our RPNI,RandomDFA n=8,72001,18,55.08,ok,0.01
+AALpy RPNI classic,RandomDFA n=8,72001,16,55.34,ok,0.05
+AALpy RPNI gsm,RandomDFA n=8,72001,16,55.34,ok,0.01
+Our EDSM,RandomDFA n=8,72001,13,53.22,ok,0.01
+AALpy EDSM,RandomDFA n=8,72001,12,53.88,ok,0.04
+Our RPNI,RandomDFA n=8,72002,14,58.01,ok,0.01
+AALpy RPNI classic,RandomDFA n=8,72002,14,68.94,ok,0.04
+AALpy RPNI gsm,RandomDFA n=8,72002,14,68.94,ok,0.01
+Our EDSM,RandomDFA n=8,72002,13,63.13,ok,0.01
+AALpy EDSM,RandomDFA n=8,72002,14,68.94,ok,0.04
+Our RPNI,RandomDFA n=8,72003,12,73.69,ok,0.01
+AALpy RPNI classic,RandomDFA n=8,72003,11,74.36,ok,0.09
+AALpy RPNI gsm,RandomDFA n=8,72003,11,74.36,ok,0.01
+Our EDSM,RandomDFA n=8,72003,13,79.29,ok,0.01
+AALpy EDSM,RandomDFA n=8,72003,14,68.19,ok,0.05
+Our RPNI,RandomDFA n=8,72005,10,93.34,ok,0.01
+AALpy RPNI classic,RandomDFA n=8,72005,11,75.97,ok,0.03
+AALpy RPNI gsm,RandomDFA n=8,72005,11,75.97,ok,0.01
+Our EDSM,RandomDFA n=8,72005,11,71.81,ok,0.01
+AALpy EDSM,RandomDFA n=8,72005,11,71.81,ok,0.03
+Our RPNI,RandomDFA n=8,72008,11,85.25,ok,0.01
+AALpy RPNI classic,RandomDFA n=8,72008,12,72.91,ok,0.04
+AALpy RPNI gsm,RandomDFA n=8,72008,12,72.91,ok,0.01
+Our EDSM,RandomDFA n=8,72008,8,100.0,ok,0.01
+AALpy EDSM,RandomDFA n=8,72008,8,100.0,ok,0.02
+Our RPNI,RandomDFA n=8,72009,19,63.27,ok,0.01
+AALpy RPNI classic,RandomDFA n=8,72009,16,68.7,ok,0.07
+AALpy RPNI gsm,RandomDFA n=8,72009,16,68.7,ok,0.01
+Our EDSM,RandomDFA n=8,72009,14,65.53,ok,0.01
+AALpy EDSM,RandomDFA n=8,72009,14,64.36,ok,0.05
+Our RPNI,RandomDFA n=8,72013,5,90.67,ok,0.01
+AALpy RPNI classic,RandomDFA n=8,72013,8,90.22,ok,0.04
+AALpy RPNI gsm,RandomDFA n=8,72013,8,90.22,ok,0.01
+Our EDSM,RandomDFA n=8,72013,5,90.67,ok,0.01
+AALpy EDSM,RandomDFA n=8,72013,6,90.67,ok,0.02
+Our RPNI,RandomDFA n=8,72014,16,59.67,ok,0.01
+AALpy RPNI classic,RandomDFA n=8,72014,11,80.83,ok,0.04
+AALpy RPNI gsm,RandomDFA n=8,72014,11,80.83,ok,0.01
+Our EDSM,RandomDFA n=8,72014,7,99.08,ok,0.01
+AALpy EDSM,RandomDFA n=8,72014,7,99.08,ok,0.02
+Our RPNI,RandomDFA n=8,72015,15,57.77,ok,0.01
+AALpy RPNI classic,RandomDFA n=8,72015,14,55.68,ok,0.06
+AALpy RPNI gsm,RandomDFA n=8,72015,14,55.68,ok,0.01
+Our EDSM,RandomDFA n=8,72015,8,91.77,ok,0.01
+AALpy EDSM,RandomDFA n=8,72015,8,91.77,ok,0.03
+Our RPNI,RandomDFA n=8,72016,15,54.84,ok,0.01
+AALpy RPNI classic,RandomDFA n=8,72016,15,58.24,ok,0.05
+AALpy RPNI gsm,RandomDFA n=8,72016,15,58.24,ok,0.01
+Our EDSM,RandomDFA n=8,72016,13,57.27,ok,0.01
+AALpy EDSM,RandomDFA n=8,72016,13,57.27,ok,0.03
+Our RPNI,RandomDFA n=12,108001,14,59.92,ok,0.01
+AALpy RPNI classic,RandomDFA n=12,108001,15,67.09,ok,0.05
+AALpy RPNI gsm,RandomDFA n=12,108001,15,67.09,ok,0.01
+Our EDSM,RandomDFA n=12,108001,11,77.41,ok,0.01
+AALpy EDSM,RandomDFA n=12,108001,11,77.41,ok,0.02
+Our RPNI,RandomDFA n=12,108009,17,59.62,ok,0.01
+AALpy RPNI classic,RandomDFA n=12,108009,17,54.02,ok,0.07
+AALpy RPNI gsm,RandomDFA n=12,108009,17,54.02,ok,0.01
+Our EDSM,RandomDFA n=12,108009,14,54.54,ok,0.01
+AALpy EDSM,RandomDFA n=12,108009,12,75.87,ok,0.04
+Our RPNI,RandomDFA n=12,108010,16,56.23,ok,0.01
+AALpy RPNI classic,RandomDFA n=12,108010,14,59.79,ok,0.07
+AALpy RPNI gsm,RandomDFA n=12,108010,14,59.79,ok,0.01
+Our EDSM,RandomDFA n=12,108010,14,66.87,ok,0.01
+AALpy EDSM,RandomDFA n=12,108010,14,64.93,ok,0.05
+Our RPNI,RandomDFA n=12,108017,19,59.37,ok,0.01
+AALpy RPNI classic,RandomDFA n=12,108017,19,57.81,ok,0.12
+AALpy RPNI gsm,RandomDFA n=12,108017,19,57.81,ok,0.01
+Our EDSM,RandomDFA n=12,108017,16,59.89,ok,0.01
+AALpy EDSM,RandomDFA n=12,108017,16,61.53,ok,0.06
+Our RPNI,RandomDFA n=12,108019,18,62.82,ok,0.01
+AALpy RPNI classic,RandomDFA n=12,108019,16,58.38,ok,0.12
+AALpy RPNI gsm,RandomDFA n=12,108019,16,58.38,ok,0.01
+Our EDSM,RandomDFA n=12,108019,12,57.21,ok,0.01
+AALpy EDSM,RandomDFA n=12,108019,14,62.25,ok,0.06
+Our RPNI,RandomDFA n=12,108021,16,56.96,ok,0.01
+AALpy RPNI classic,RandomDFA n=12,108021,19,67.49,ok,0.09
+AALpy RPNI gsm,RandomDFA n=12,108021,18,63.59,ok,0.01
+Our EDSM,RandomDFA n=12,108021,16,62.72,ok,0.01
+AALpy EDSM,RandomDFA n=12,108021,14,63.93,ok,0.03
+Our RPNI,RandomDFA n=12,108023,20,56.1,ok,0.01
+AALpy RPNI classic,RandomDFA n=12,108023,14,57.57,ok,0.06
+AALpy RPNI gsm,RandomDFA n=12,108023,14,57.57,ok,0.01
+Our EDSM,RandomDFA n=12,108023,17,51.8,ok,0.01
+AALpy EDSM,RandomDFA n=12,108023,16,55.5,ok,0.04
+Our RPNI,RandomDFA n=12,108024,16,57.25,ok,0.01
+AALpy RPNI classic,RandomDFA n=12,108024,18,57.01,ok,0.08
+AALpy RPNI gsm,RandomDFA n=12,108024,18,57.01,ok,0.01
+Our EDSM,RandomDFA n=12,108024,15,55.64,ok,0.01
+AALpy EDSM,RandomDFA n=12,108024,15,61.85,ok,0.06
+Our RPNI,RandomDFA n=12,108025,14,55.46,ok,0.01
+AALpy RPNI classic,RandomDFA n=12,108025,16,57.15,ok,0.07
+AALpy RPNI gsm,RandomDFA n=12,108025,16,57.15,ok,0.01
+Our EDSM,RandomDFA n=12,108025,16,55.47,ok,0.01
+AALpy EDSM,RandomDFA n=12,108025,16,52.54,ok,0.05
+Our RPNI,RandomDFA n=12,108028,16,57.34,ok,0.01
+AALpy RPNI classic,RandomDFA n=12,108028,13,56.8,ok,0.06
+AALpy RPNI gsm,RandomDFA n=12,108028,13,56.8,ok,0.01
+Our EDSM,RandomDFA n=12,108028,15,63.27,ok,0.01
+AALpy EDSM,RandomDFA n=12,108028,12,56.77,ok,0.04

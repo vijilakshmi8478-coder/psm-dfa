@@ -1,0 +1,1961 @@
+Family,Size,Benchmark,Seed,NoisePct,Learner,Rho,HoldoutV,TestBalancedAcc,Status,Seconds
+syn,60,Tomita1,1060,0,EDSM-tol,0,66.67,79.86,ok,0.0
+syn,60,Tomita1,1060,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,60,Tomita1,1060,10,EDSM-tol,0,75.0,79.49,ok,0.0
+syn,60,Tomita1,1060,10,PSM-BF-tol,0,83.33,78.54,ok,0.0
+syn,60,Tomita1,1060,20,EDSM-tol,0,75.0,64.12,ok,0.0
+syn,60,Tomita1,1060,20,PSM-BF-tol,0,100.0,81.66,ok,0.0
+syn,60,Tomita1,1061,0,EDSM-tol,0,100.0,96.36,ok,0.0
+syn,60,Tomita1,1061,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,60,Tomita1,1061,10,EDSM-tol,0,83.33,81.96,ok,0.0
+syn,60,Tomita1,1061,10,PSM-BF-tol,0,83.33,83.34,ok,0.0
+syn,60,Tomita1,1061,20,EDSM-tol,0,50.0,48.11,ok,0.0
+syn,60,Tomita1,1061,20,PSM-BF-tol,0,83.33,75.0,ok,0.0
+syn,60,Tomita1,1062,0,EDSM-tol,0,83.33,96.35,ok,0.0
+syn,60,Tomita1,1062,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,60,Tomita1,1062,10,EDSM-tol,0,58.33,37.12,ok,0.0
+syn,60,Tomita1,1062,10,PSM-BF-tol,0.2,83.33,100.0,ok,0.0
+syn,60,Tomita1,1062,20,EDSM-tol,0,50.0,37.18,ok,0.0
+syn,60,Tomita1,1062,20,PSM-BF-tol,0,66.67,57.21,ok,0.0
+syn,60,Tomita1,1063,0,EDSM-tol,0,83.33,91.33,ok,0.0
+syn,60,Tomita1,1063,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,60,Tomita1,1063,10,EDSM-tol,0,41.67,72.38,ok,0.0
+syn,60,Tomita1,1063,10,PSM-BF-tol,0.2,100.0,100.0,ok,0.0
+syn,60,Tomita1,1063,20,EDSM-tol,0,100.0,61.39,ok,0.0
+syn,60,Tomita1,1063,20,PSM-BF-tol,0,100.0,73.84,ok,0.0
+syn,60,Tomita1,1064,0,EDSM-tol,0,100.0,87.66,ok,0.0
+syn,60,Tomita1,1064,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,60,Tomita1,1064,10,EDSM-tol,0,100.0,90.18,ok,0.0
+syn,60,Tomita1,1064,10,PSM-BF-tol,0.2,100.0,100.0,ok,0.0
+syn,60,Tomita1,1064,20,EDSM-tol,0,100.0,90.18,ok,0.0
+syn,60,Tomita1,1064,20,PSM-BF-tol,0.2,100.0,100.0,ok,0.0
+syn,60,Tomita1,1065,0,EDSM-tol,0,83.33,100.0,ok,0.0
+syn,60,Tomita1,1065,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,60,Tomita1,1065,10,EDSM-tol,0,25.0,85.75,ok,0.0
+syn,60,Tomita1,1065,10,PSM-BF-tol,0.2,83.33,83.33,ok,0.0
+syn,60,Tomita1,1065,20,EDSM-tol,0,58.33,64.01,ok,0.0
+syn,60,Tomita1,1065,20,PSM-BF-tol,0,58.33,86.07,ok,0.0
+syn,60,Tomita1,1066,0,EDSM-tol,0,66.67,79.94,ok,0.0
+syn,60,Tomita1,1066,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,60,Tomita1,1066,10,EDSM-tol,0,66.67,70.69,ok,0.0
+syn,60,Tomita1,1066,10,PSM-BF-tol,0,66.67,90.21,ok,0.0
+syn,60,Tomita1,1066,20,EDSM-tol,0,66.67,57.63,ok,0.0
+syn,60,Tomita1,1066,20,PSM-BF-tol,0,83.33,89.84,ok,0.0
+syn,60,Tomita1,1067,0,EDSM-tol,0,66.67,91.33,ok,0.0
+syn,60,Tomita1,1067,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,60,Tomita1,1067,10,EDSM-tol,0,50.0,82.72,ok,0.0
+syn,60,Tomita1,1067,10,PSM-BF-tol,0.2,100.0,100.0,ok,0.0
+syn,60,Tomita1,1067,20,EDSM-tol,0,25.0,66.72,ok,0.0
+syn,60,Tomita1,1067,20,PSM-BF-tol,0.2,75.0,56.78,ok,0.0
+syn,60,Tomita1,1068,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,60,Tomita1,1068,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,60,Tomita1,1068,10,EDSM-tol,0,58.33,42.1,ok,0.0
+syn,60,Tomita1,1068,10,PSM-BF-tol,0,58.33,45.74,ok,0.0
+syn,60,Tomita1,1068,20,EDSM-tol,0,58.33,49.66,ok,0.0
+syn,60,Tomita1,1068,20,PSM-BF-tol,0,58.33,60.76,ok,0.0
+syn,60,Tomita1,1069,0,EDSM-tol,0,100.0,78.58,ok,0.0
+syn,60,Tomita1,1069,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,60,Tomita1,1069,10,EDSM-tol,0,33.33,73.82,ok,0.0
+syn,60,Tomita1,1069,10,PSM-BF-tol,0,83.33,83.14,ok,0.0
+syn,60,Tomita1,1069,20,EDSM-tol,0,83.33,75.03,ok,0.0
+syn,60,Tomita1,1069,20,PSM-BF-tol,0,66.67,85.76,ok,0.0
+syn,60,Tomita2,1060,0,EDSM-tol,0,100.0,85.46,ok,0.0
+syn,60,Tomita2,1060,0,PSM-BF-tol,0,100.0,99.78,ok,0.0
+syn,60,Tomita2,1060,10,EDSM-tol,0,100.0,83.36,ok,0.0
+syn,60,Tomita2,1060,10,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,60,Tomita2,1060,20,EDSM-tol,0,100.0,95.86,ok,0.0
+syn,60,Tomita2,1060,20,PSM-BF-tol,0,100.0,96.39,ok,0.0
+syn,60,Tomita2,1061,0,EDSM-tol,0,100.0,97.74,ok,0.0
+syn,60,Tomita2,1061,0,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,60,Tomita2,1061,10,EDSM-tol,0,100.0,97.74,ok,0.0
+syn,60,Tomita2,1061,10,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,60,Tomita2,1061,20,EDSM-tol,0,100.0,97.74,ok,0.0
+syn,60,Tomita2,1061,20,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,60,Tomita2,1062,0,EDSM-tol,0,50.0,87.52,ok,0.0
+syn,60,Tomita2,1062,0,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,60,Tomita2,1062,10,EDSM-tol,0,100.0,87.52,ok,0.0
+syn,60,Tomita2,1062,10,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,60,Tomita2,1062,20,EDSM-tol,0,50.0,64.44,ok,0.0
+syn,60,Tomita2,1062,20,PSM-BF-tol,0,50.0,49.6,ok,0.0
+syn,60,Tomita2,1063,0,EDSM-tol,0,100.0,83.36,ok,0.0
+syn,60,Tomita2,1063,0,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,60,Tomita2,1063,10,EDSM-tol,0,100.0,83.36,ok,0.0
+syn,60,Tomita2,1063,10,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,60,Tomita2,1063,20,EDSM-tol,0,100.0,83.36,ok,0.0
+syn,60,Tomita2,1063,20,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,60,Tomita2,1064,0,EDSM-tol,0,100.0,87.52,ok,0.0
+syn,60,Tomita2,1064,0,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,60,Tomita2,1064,10,EDSM-tol,0,100.0,47.2,ok,0.0
+syn,60,Tomita2,1064,10,PSM-BF-tol,0,75.0,96.39,ok,0.0
+syn,60,Tomita2,1064,20,EDSM-tol,0,50.0,32.24,ok,0.0
+syn,60,Tomita2,1064,20,PSM-BF-tol,0,50.0,49.88,ok,0.0
+syn,60,Tomita2,1065,0,EDSM-tol,0,100.0,89.41,ok,0.0
+syn,60,Tomita2,1065,0,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,60,Tomita2,1065,10,EDSM-tol,0,50.0,41.66,ok,0.0
+syn,60,Tomita2,1065,10,PSM-BF-tol,0,100.0,65.9,ok,0.0
+syn,60,Tomita2,1065,20,EDSM-tol,0,50.0,33.29,ok,0.0
+syn,60,Tomita2,1065,20,PSM-BF-tol,0,100.0,96.39,ok,0.0
+syn,60,Tomita2,1066,0,EDSM-tol,0,100.0,85.74,ok,0.0
+syn,60,Tomita2,1066,0,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,60,Tomita2,1066,10,EDSM-tol,0,100.0,85.74,ok,0.0
+syn,60,Tomita2,1066,10,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,60,Tomita2,1066,20,EDSM-tol,0,50.0,85.74,ok,0.0
+syn,60,Tomita2,1066,20,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,60,Tomita2,1067,0,EDSM-tol,0,50.0,87.33,ok,0.0
+syn,60,Tomita2,1067,0,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,60,Tomita2,1067,10,EDSM-tol,0,0.0,95.12,ok,0.0
+syn,60,Tomita2,1067,10,PSM-BF-tol,0,100.0,96.39,ok,0.0
+syn,60,Tomita2,1067,20,EDSM-tol,0,25.0,93.29,ok,0.0
+syn,60,Tomita2,1067,20,PSM-BF-tol,0,75.0,97.49,ok,0.0
+syn,60,Tomita2,1068,0,EDSM-tol,0,100.0,86.66,ok,0.0
+syn,60,Tomita2,1068,0,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,60,Tomita2,1068,10,EDSM-tol,0,100.0,86.66,ok,0.0
+syn,60,Tomita2,1068,10,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,60,Tomita2,1068,20,EDSM-tol,0,25.0,75.02,ok,0.0
+syn,60,Tomita2,1068,20,PSM-BF-tol,0,50.0,75.02,ok,0.0
+syn,60,Tomita2,1069,0,EDSM-tol,0,100.0,85.74,ok,0.0
+syn,60,Tomita2,1069,0,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,60,Tomita2,1069,10,EDSM-tol,0,50.0,83.36,ok,0.0
+syn,60,Tomita2,1069,10,PSM-BF-tol,0,75.0,75.02,ok,0.0
+syn,60,Tomita2,1069,20,EDSM-tol,0,25.0,66.07,ok,0.0
+syn,60,Tomita2,1069,20,PSM-BF-tol,0,25.0,60.02,ok,0.0
+syn,60,Tomita3,1060,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,60,Tomita3,1060,0,PSM-BF-tol,0,94.44,100.0,ok,0.0
+syn,60,Tomita3,1060,10,EDSM-tol,0,61.11,52.45,ok,0.1
+syn,60,Tomita3,1060,10,PSM-BF-tol,0.1,55.56,83.23,ok,0.0
+syn,60,Tomita3,1060,20,EDSM-tol,0.2,61.36,68.79,ok,0.0
+syn,60,Tomita3,1060,20,PSM-BF-tol,0.2,75.57,66.11,ok,0.1
+syn,60,Tomita3,1061,0,EDSM-tol,0,61.11,100.0,ok,0.0
+syn,60,Tomita3,1061,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,60,Tomita3,1061,10,EDSM-tol,0.2,68.89,96.25,ok,0.0
+syn,60,Tomita3,1061,10,PSM-BF-tol,0.2,57.78,90.49,ok,0.1
+syn,60,Tomita3,1061,20,EDSM-tol,0.2,53.33,48.4,ok,0.1
+syn,60,Tomita3,1061,20,PSM-BF-tol,0,58.89,52.91,ok,0.2
+syn,60,Tomita3,1063,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,60,Tomita3,1063,0,PSM-BF-tol,0,83.33,84.44,ok,0.0
+syn,60,Tomita3,1063,10,EDSM-tol,0,73.33,54.46,ok,0.1
+syn,60,Tomita3,1063,10,PSM-BF-tol,0.05,88.89,71.05,ok,0.0
+syn,60,Tomita3,1063,20,EDSM-tol,0,46.67,54.93,ok,0.1
+syn,60,Tomita3,1063,20,PSM-BF-tol,0.1,68.33,67.34,ok,0.1
+syn,60,Tomita3,1064,0,EDSM-tol,0,72.22,100.0,ok,0.0
+syn,60,Tomita3,1064,0,PSM-BF-tol,0.1,100.0,92.5,ok,0.0
+syn,60,Tomita3,1064,10,EDSM-tol,0,61.11,53.93,ok,0.1
+syn,60,Tomita3,1064,10,PSM-BF-tol,0.05,77.78,54.34,ok,0.1
+syn,60,Tomita3,1064,20,EDSM-tol,0.2,67.86,68.89,ok,0.1
+syn,60,Tomita3,1064,20,PSM-BF-tol,0.1,67.86,65.26,ok,0.1
+syn,60,Tomita3,1065,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,60,Tomita3,1065,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,60,Tomita3,1065,10,EDSM-tol,0,72.22,70.4,ok,0.1
+syn,60,Tomita3,1065,10,PSM-BF-tol,0,72.22,79.34,ok,0.0
+syn,60,Tomita3,1065,20,EDSM-tol,0.2,52.78,63.54,ok,0.1
+syn,60,Tomita3,1065,20,PSM-BF-tol,0.2,57.78,75.32,ok,0.1
+syn,60,Tomita3,1062,0,EDSM-tol,0,72.22,100.0,ok,0.0
+syn,60,Tomita3,1062,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,60,Tomita3,1062,10,EDSM-tol,0.2,43.33,90.67,ok,0.0
+syn,60,Tomita3,1062,10,PSM-BF-tol,0.05,58.89,57.87,ok,0.1
+syn,60,Tomita3,1062,20,EDSM-tol,0,57.78,55.76,ok,0.1
+syn,60,Tomita3,1062,20,PSM-BF-tol,0,57.78,54.42,ok,0.2
+syn,60,Tomita3,1066,0,EDSM-tol,0.1,94.44,92.51,ok,0.0
+syn,60,Tomita3,1066,0,PSM-BF-tol,0.2,83.33,65.5,ok,0.0
+syn,60,Tomita3,1066,10,EDSM-tol,0,60.71,52.76,ok,0.1
+syn,60,Tomita3,1066,10,PSM-BF-tol,0.1,70.24,70.08,ok,0.1
+syn,60,Tomita3,1066,20,EDSM-tol,0,42.22,51.38,ok,0.0
+syn,60,Tomita3,1066,20,PSM-BF-tol,0,67.78,57.15,ok,0.1
+syn,60,Tomita3,1069,0,EDSM-tol,0.2,94.44,85.47,ok,0.0
+syn,60,Tomita3,1069,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,60,Tomita3,1069,10,EDSM-tol,0,53.33,60.5,ok,0.1
+syn,60,Tomita3,1069,10,PSM-BF-tol,0.2,63.33,67.98,ok,0.0
+syn,60,Tomita3,1069,20,EDSM-tol,0,52.78,58.08,ok,0.0
+syn,60,Tomita3,1069,20,PSM-BF-tol,0.1,79.44,71.15,ok,0.1
+syn,60,Tomita3,1067,0,EDSM-tol,0.2,66.67,93.96,ok,0.0
+syn,60,Tomita3,1067,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,60,Tomita3,1067,10,EDSM-tol,0,46.02,54.34,ok,0.1
+syn,60,Tomita3,1067,10,PSM-BF-tol,0.1,53.41,50.42,ok,0.1
+syn,60,Tomita3,1067,20,EDSM-tol,0.2,72.22,66.06,ok,0.1
+syn,60,Tomita3,1067,20,PSM-BF-tol,0.1,83.33,89.34,ok,0.0
+syn,60,Tomita3,1068,0,EDSM-tol,0.1,61.11,100.0,ok,0.0
+syn,60,Tomita3,1068,0,PSM-BF-tol,0.05,94.44,75.39,ok,0.0
+syn,60,Tomita3,1068,10,EDSM-tol,0.2,47.78,100.0,ok,0.1
+syn,60,Tomita3,1068,10,PSM-BF-tol,0.1,73.33,73.01,ok,0.1
+syn,60,Tomita3,1068,20,EDSM-tol,0.2,47.16,72.88,ok,0.1
+syn,60,Tomita3,1068,20,PSM-BF-tol,0.2,58.52,63.95,ok,0.1
+syn,60,Tomita4,1060,0,EDSM-tol,0.2,66.67,54.79,ok,0.0
+syn,60,Tomita4,1060,0,PSM-BF-tol,0.05,66.67,100.0,ok,0.0
+syn,60,Tomita4,1060,10,EDSM-tol,0,56.67,52.53,ok,0.1
+syn,60,Tomita4,1060,10,PSM-BF-tol,0.05,78.89,71.18,ok,0.0
+syn,60,Tomita4,1060,20,EDSM-tol,0,56.82,56.68,ok,0.1
+syn,60,Tomita4,1060,20,PSM-BF-tol,0.1,75.0,61.9,ok,0.1
+syn,60,Tomita4,1061,0,EDSM-tol,0,100.0,58.7,ok,0.0
+syn,60,Tomita4,1061,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,60,Tomita4,1061,10,EDSM-tol,0.2,72.78,59.24,ok,0.1
+syn,60,Tomita4,1061,10,PSM-BF-tol,0,73.33,69.6,ok,0.1
+syn,60,Tomita4,1061,20,EDSM-tol,0.2,58.33,63.78,ok,0.0
+syn,60,Tomita4,1061,20,PSM-BF-tol,0.1,63.89,58.83,ok,0.1
+syn,60,Tomita4,1062,0,EDSM-tol,0,100.0,74.14,ok,0.0
+syn,60,Tomita4,1062,0,PSM-BF-tol,0,100.0,77.81,ok,0.0
+syn,60,Tomita4,1062,10,EDSM-tol,0.2,75.0,51.64,ok,0.0
+syn,60,Tomita4,1062,10,PSM-BF-tol,0.2,70.45,81.99,ok,0.0
+syn,60,Tomita4,1062,20,EDSM-tol,0.2,58.33,50.52,ok,0.1
+syn,60,Tomita4,1062,20,PSM-BF-tol,0.05,72.22,49.99,ok,0.1
+syn,60,Tomita4,1064,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,60,Tomita4,1064,0,PSM-BF-tol,0.2,94.44,95.85,ok,0.0
+syn,60,Tomita4,1064,10,EDSM-tol,0,68.89,57.29,ok,0.1
+syn,60,Tomita4,1064,10,PSM-BF-tol,0.2,73.89,83.19,ok,0.1
+syn,60,Tomita4,1064,20,EDSM-tol,0.2,68.89,84.9,ok,0.0
+syn,60,Tomita4,1064,20,PSM-BF-tol,0,63.89,56.74,ok,0.1
+syn,60,Tomita4,1063,0,EDSM-tol,0,100.0,66.96,ok,0.0
+syn,60,Tomita4,1063,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,60,Tomita4,1063,10,EDSM-tol,0.2,89.44,63.01,ok,0.0
+syn,60,Tomita4,1063,10,PSM-BF-tol,0.05,63.89,53.01,ok,0.2
+syn,60,Tomita4,1063,20,EDSM-tol,0,52.78,57.94,ok,0.1
+syn,60,Tomita4,1063,20,PSM-BF-tol,0,73.33,53.95,ok,0.1
+syn,60,Tomita4,1066,0,EDSM-tol,0.2,66.67,63.6,ok,0.1
+syn,60,Tomita4,1066,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,60,Tomita4,1066,10,EDSM-tol,0,66.67,67.85,ok,0.0
+syn,60,Tomita4,1066,10,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,60,Tomita4,1066,20,EDSM-tol,0,62.78,52.55,ok,0.1
+syn,60,Tomita4,1066,20,PSM-BF-tol,0.2,38.89,51.45,ok,0.1
+syn,60,Tomita4,1065,0,EDSM-tol,0.2,94.44,54.76,ok,0.1
+syn,60,Tomita4,1065,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,60,Tomita4,1065,10,EDSM-tol,0.2,74.44,58.44,ok,0.1
+syn,60,Tomita4,1065,10,PSM-BF-tol,0.2,90.0,65.48,ok,0.1
+syn,60,Tomita4,1065,20,EDSM-tol,0.2,67.61,48.98,ok,0.0
+syn,60,Tomita4,1065,20,PSM-BF-tol,0.2,69.32,73.21,ok,0.1
+syn,60,Tomita4,1067,0,EDSM-tol,0.2,66.67,55.26,ok,0.1
+syn,60,Tomita4,1067,0,PSM-BF-tol,0,100.0,93.41,ok,0.0
+syn,60,Tomita4,1067,10,EDSM-tol,0.1,68.33,59.8,ok,0.1
+syn,60,Tomita4,1067,10,PSM-BF-tol,0.1,68.33,60.34,ok,0.1
+syn,60,Tomita4,1067,20,EDSM-tol,0,73.33,52.76,ok,0.1
+syn,60,Tomita4,1067,20,PSM-BF-tol,0,68.89,53.74,ok,0.0
+syn,60,Tomita4,1068,0,EDSM-tol,0,100.0,51.46,ok,0.1
+syn,60,Tomita4,1068,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,60,Tomita4,1068,10,EDSM-tol,0,46.02,55.53,ok,0.1
+syn,60,Tomita4,1068,10,PSM-BF-tol,0.2,90.91,83.14,ok,0.0
+syn,60,Tomita4,1068,20,EDSM-tol,0,69.44,57.27,ok,0.1
+syn,60,Tomita4,1068,20,PSM-BF-tol,0,79.44,69.23,ok,0.1
+syn,60,Tomita4,1069,0,EDSM-tol,0.2,72.22,62.79,ok,0.0
+syn,60,Tomita4,1069,0,PSM-BF-tol,0,100.0,90.62,ok,0.0
+syn,60,Tomita4,1069,10,EDSM-tol,0.2,66.67,59.29,ok,0.1
+syn,60,Tomita4,1069,10,PSM-BF-tol,0,66.67,60.54,ok,0.1
+syn,60,Tomita4,1069,20,EDSM-tol,0.2,61.36,53.78,ok,0.1
+syn,60,Tomita4,1069,20,PSM-BF-tol,0,59.66,57.42,ok,0.1
+syn,60,Tomita5,1060,0,EDSM-tol,0.1,88.89,87.49,ok,0.0
+syn,60,Tomita5,1060,0,PSM-BF-tol,0,88.89,48.92,ok,0.1
+syn,60,Tomita5,1060,10,EDSM-tol,0.2,100.0,87.49,ok,0.0
+syn,60,Tomita5,1060,10,PSM-BF-tol,0.05,69.44,71.97,ok,0.1
+syn,60,Tomita5,1060,20,EDSM-tol,0.2,61.36,64.06,ok,0.1
+syn,60,Tomita5,1060,20,PSM-BF-tol,0.1,60.23,50.17,ok,0.1
+syn,60,Tomita5,1063,0,EDSM-tol,0.2,88.89,87.5,ok,0.0
+syn,60,Tomita5,1063,0,PSM-BF-tol,0.1,77.78,48.97,ok,0.1
+syn,60,Tomita5,1063,10,EDSM-tol,0.2,80.0,87.5,ok,0.0
+syn,60,Tomita5,1063,10,PSM-BF-tol,0.1,57.22,49.48,ok,0.1
+syn,60,Tomita5,1063,20,EDSM-tol,0.2,58.52,51.85,ok,0.1
+syn,60,Tomita5,1063,20,PSM-BF-tol,0.05,51.14,50.09,ok,0.1
+syn,60,Tomita5,1062,0,EDSM-tol,0.2,66.67,49.68,ok,0.1
+syn,60,Tomita5,1062,0,PSM-BF-tol,0.05,55.56,49.35,ok,0.1
+syn,60,Tomita5,1062,10,EDSM-tol,0,79.44,49.82,ok,0.0
+syn,60,Tomita5,1062,10,PSM-BF-tol,0,58.89,49.02,ok,0.1
+syn,60,Tomita5,1062,20,EDSM-tol,0.2,95.0,49.96,ok,0.0
+syn,60,Tomita5,1062,20,PSM-BF-tol,0.1,62.22,49.31,ok,0.1
+syn,60,Tomita5,1061,0,EDSM-tol,0.2,88.89,87.5,ok,0.0
+syn,60,Tomita5,1061,0,PSM-BF-tol,0.1,50.0,49.77,ok,0.2
+syn,60,Tomita5,1061,10,EDSM-tol,0.2,90.0,87.5,ok,0.0
+syn,60,Tomita5,1061,10,PSM-BF-tol,0.1,47.78,49.7,ok,0.1
+syn,60,Tomita5,1061,20,EDSM-tol,0.2,85.0,64.66,ok,0.1
+syn,60,Tomita5,1061,20,PSM-BF-tol,0,72.78,51.02,ok,0.1
+syn,60,Tomita5,1064,0,EDSM-tol,0.2,77.78,87.49,ok,0.1
+syn,60,Tomita5,1064,0,PSM-BF-tol,0.2,66.67,48.87,ok,0.1
+syn,60,Tomita5,1064,10,EDSM-tol,0.2,57.78,60.08,ok,0.1
+syn,60,Tomita5,1064,10,PSM-BF-tol,0.2,61.67,64.59,ok,0.1
+syn,60,Tomita5,1064,20,EDSM-tol,0.2,37.22,49.84,ok,0.1
+syn,60,Tomita5,1064,20,PSM-BF-tol,0.2,79.44,59.22,ok,0.2
+syn,60,Tomita5,1065,0,EDSM-tol,0,33.33,75.77,ok,0.1
+syn,60,Tomita5,1065,0,PSM-BF-tol,0.2,55.56,82.69,ok,0.1
+syn,60,Tomita5,1065,10,EDSM-tol,0.2,79.44,49.85,ok,0.1
+syn,60,Tomita5,1065,10,PSM-BF-tol,0,52.22,49.59,ok,0.2
+syn,60,Tomita5,1065,20,EDSM-tol,0.2,52.22,71.04,ok,0.0
+syn,60,Tomita5,1065,20,PSM-BF-tol,0.1,57.78,50.67,ok,0.2
+syn,60,Tomita5,1068,0,EDSM-tol,0.2,100.0,87.5,ok,0.0
+syn,60,Tomita5,1068,0,PSM-BF-tol,0.05,83.33,74.35,ok,0.1
+syn,60,Tomita5,1068,10,EDSM-tol,0,38.89,61.09,ok,0.1
+syn,60,Tomita5,1068,10,PSM-BF-tol,0.2,88.89,49.73,ok,0.1
+syn,60,Tomita5,1068,20,EDSM-tol,0.2,62.78,50.03,ok,0.1
+syn,60,Tomita5,1068,20,PSM-BF-tol,0.2,62.78,49.56,ok,0.1
+syn,60,Tomita5,1067,0,EDSM-tol,0,50.0,49.79,ok,0.1
+syn,60,Tomita5,1067,0,PSM-BF-tol,0.2,72.22,83.68,ok,0.1
+syn,60,Tomita5,1067,10,EDSM-tol,0.2,72.78,51.25,ok,0.1
+syn,60,Tomita5,1067,10,PSM-BF-tol,0.1,68.33,63.4,ok,0.1
+syn,60,Tomita5,1067,20,EDSM-tol,0,36.67,52.26,ok,0.1
+syn,60,Tomita5,1067,20,PSM-BF-tol,0.2,62.22,67.67,ok,0.1
+syn,60,Tomita5,1066,0,EDSM-tol,0,66.67,73.66,ok,0.1
+syn,60,Tomita5,1066,0,PSM-BF-tol,0.05,55.56,49.49,ok,0.2
+syn,60,Tomita5,1066,10,EDSM-tol,0.2,69.44,55.95,ok,0.1
+syn,60,Tomita5,1066,10,PSM-BF-tol,0,57.22,49.7,ok,0.1
+syn,60,Tomita5,1066,20,EDSM-tol,0,47.22,52.35,ok,0.1
+syn,60,Tomita5,1066,20,PSM-BF-tol,0.1,67.22,49.97,ok,0.2
+syn,60,Tomita6,1060,0,EDSM-tol,0,61.11,49.8,ok,0.1
+syn,60,Tomita6,1060,0,PSM-BF-tol,0.05,55.56,49.98,ok,0.1
+syn,60,Tomita6,1060,10,EDSM-tol,0,51.11,49.67,ok,0.0
+syn,60,Tomita6,1060,10,PSM-BF-tol,0.05,56.67,49.94,ok,0.1
+syn,60,Tomita6,1060,20,EDSM-tol,0.2,55.56,50.14,ok,0.1
+syn,60,Tomita6,1060,20,PSM-BF-tol,0.05,72.22,50.0,ok,0.1
+syn,60,Tomita5,1069,0,EDSM-tol,0.2,50.0,87.49,ok,0.1
+syn,60,Tomita5,1069,0,PSM-BF-tol,0.05,55.56,68.17,ok,0.1
+syn,60,Tomita5,1069,10,EDSM-tol,0,83.33,52.12,ok,0.1
+syn,60,Tomita5,1069,10,PSM-BF-tol,0,72.22,55.1,ok,0.2
+syn,60,Tomita5,1069,20,EDSM-tol,0,57.78,55.09,ok,0.1
+syn,60,Tomita5,1069,20,PSM-BF-tol,0,46.67,51.66,ok,0.2
+syn,60,Tomita6,1062,0,EDSM-tol,0,66.67,49.29,ok,0.1
+syn,60,Tomita6,1062,0,PSM-BF-tol,0,55.56,49.84,ok,0.1
+syn,60,Tomita6,1062,10,EDSM-tol,0,41.67,49.65,ok,0.1
+syn,60,Tomita6,1062,10,PSM-BF-tol,0,63.89,50.24,ok,0.1
+syn,60,Tomita6,1062,20,EDSM-tol,0,63.33,49.57,ok,0.0
+syn,60,Tomita6,1062,20,PSM-BF-tol,0,72.78,51.85,ok,0.1
+syn,60,Tomita6,1061,0,EDSM-tol,0,55.56,49.91,ok,0.1
+syn,60,Tomita6,1061,0,PSM-BF-tol,0,55.56,51.07,ok,0.1
+syn,60,Tomita6,1061,10,EDSM-tol,0,47.22,50.27,ok,0.1
+syn,60,Tomita6,1061,10,PSM-BF-tol,0.2,52.22,50.59,ok,0.1
+syn,60,Tomita6,1061,20,EDSM-tol,0.2,67.22,50.1,ok,0.1
+syn,60,Tomita6,1061,20,PSM-BF-tol,0.05,78.89,49.98,ok,0.1
+syn,60,Tomita6,1064,0,EDSM-tol,0.2,61.11,49.86,ok,0.1
+syn,60,Tomita6,1064,0,PSM-BF-tol,0.2,83.33,49.11,ok,0.1
+syn,60,Tomita6,1064,10,EDSM-tol,0,46.02,49.98,ok,0.1
+syn,60,Tomita6,1064,10,PSM-BF-tol,0.05,64.2,49.95,ok,0.1
+syn,60,Tomita6,1064,20,EDSM-tol,0,52.27,50.15,ok,0.1
+syn,60,Tomita6,1064,20,PSM-BF-tol,0.1,71.02,50.01,ok,0.1
+syn,60,Tomita6,1063,0,EDSM-tol,0,55.56,46.3,ok,0.1
+syn,60,Tomita6,1063,0,PSM-BF-tol,0,50.0,50.0,ok,0.2
+syn,60,Tomita6,1063,10,EDSM-tol,0,68.33,49.41,ok,0.1
+syn,60,Tomita6,1063,10,PSM-BF-tol,0.05,59.44,49.7,ok,0.1
+syn,60,Tomita6,1063,20,EDSM-tol,0,72.78,48.86,ok,0.1
+syn,60,Tomita6,1063,20,PSM-BF-tol,0.2,53.33,50.63,ok,0.2
+syn,60,Tomita6,1065,0,EDSM-tol,0,44.44,49.85,ok,0.1
+syn,60,Tomita6,1065,0,PSM-BF-tol,0.2,72.22,50.79,ok,0.1
+syn,60,Tomita6,1065,10,EDSM-tol,0,41.67,47.61,ok,0.1
+syn,60,Tomita6,1065,10,PSM-BF-tol,0.2,46.11,50.95,ok,0.1
+syn,60,Tomita6,1065,20,EDSM-tol,0.2,67.61,49.38,ok,0.0
+syn,60,Tomita6,1065,20,PSM-BF-tol,0.05,59.66,49.48,ok,0.2
+syn,60,Tomita6,1066,0,EDSM-tol,0,72.22,49.59,ok,0.1
+syn,60,Tomita6,1066,0,PSM-BF-tol,0.05,61.11,49.67,ok,0.2
+syn,60,Tomita6,1066,10,EDSM-tol,0.2,58.33,46.42,ok,0.1
+syn,60,Tomita6,1066,10,PSM-BF-tol,0.2,52.22,50.17,ok,0.1
+syn,60,Tomita6,1066,20,EDSM-tol,0.2,59.66,48.73,ok,0.1
+syn,60,Tomita6,1066,20,PSM-BF-tol,0.1,55.11,50.02,ok,0.1
+syn,60,Tomita7,1060,0,EDSM-tol,0,72.22,99.44,ok,0.0
+syn,60,Tomita7,1060,0,PSM-BF-tol,0.1,88.89,81.96,ok,0.0
+syn,60,Tomita7,1060,10,EDSM-tol,0.2,95.0,69.6,ok,0.0
+syn,60,Tomita7,1060,10,PSM-BF-tol,0.1,95.0,92.91,ok,0.0
+syn,60,Tomita7,1060,20,EDSM-tol,0,31.67,53.8,ok,0.1
+syn,60,Tomita7,1060,20,PSM-BF-tol,0.05,78.89,59.31,ok,0.1
+syn,60,Tomita7,1061,0,EDSM-tol,0,72.22,62.5,ok,0.0
+syn,60,Tomita7,1061,0,PSM-BF-tol,0.2,88.89,88.11,ok,0.0
+syn,60,Tomita7,1061,10,EDSM-tol,0.2,72.22,87.27,ok,0.0
+syn,60,Tomita7,1061,10,PSM-BF-tol,0,72.22,84.06,ok,0.0
+syn,60,Tomita7,1061,20,EDSM-tol,0,57.22,63.26,ok,0.1
+syn,60,Tomita7,1061,20,PSM-BF-tol,0,63.33,69.48,ok,0.1
+syn,60,Tomita6,1067,0,EDSM-tol,0,44.44,49.34,ok,0.1
+syn,60,Tomita6,1067,0,PSM-BF-tol,0.1,38.89,49.99,ok,0.2
+syn,60,Tomita6,1067,10,EDSM-tol,0,46.11,49.81,ok,0.1
+syn,60,Tomita6,1067,10,PSM-BF-tol,0.05,51.67,49.64,ok,0.1
+syn,60,Tomita6,1067,20,EDSM-tol,0.2,73.33,50.11,ok,0.1
+syn,60,Tomita6,1067,20,PSM-BF-tol,0.2,62.78,49.86,ok,0.1
+syn,60,Tomita7,1062,0,EDSM-tol,0,100.0,99.44,ok,0.0
+syn,60,Tomita7,1062,0,PSM-BF-tol,0,94.44,79.73,ok,0.0
+syn,60,Tomita7,1062,10,EDSM-tol,0,66.67,55.41,ok,0.0
+syn,60,Tomita7,1062,10,PSM-BF-tol,0.2,83.33,73.08,ok,0.0
+syn,60,Tomita7,1062,20,EDSM-tol,0,58.52,56.54,ok,0.0
+syn,60,Tomita7,1062,20,PSM-BF-tol,0.2,70.45,65.35,ok,0.1
+syn,60,Tomita6,1068,0,EDSM-tol,0,55.56,49.97,ok,0.1
+syn,60,Tomita6,1068,0,PSM-BF-tol,0.1,55.56,50.22,ok,0.2
+syn,60,Tomita6,1068,10,EDSM-tol,0.2,67.22,45.38,ok,0.1
+syn,60,Tomita6,1068,10,PSM-BF-tol,0,43.33,49.96,ok,0.2
+syn,60,Tomita6,1068,20,EDSM-tol,0,56.82,49.13,ok,0.1
+syn,60,Tomita6,1068,20,PSM-BF-tol,0.1,56.82,49.99,ok,0.2
+syn,60,Tomita7,1063,0,EDSM-tol,0,100.0,95.84,ok,0.0
+syn,60,Tomita7,1063,0,PSM-BF-tol,0,100.0,95.84,ok,0.0
+syn,60,Tomita7,1063,10,EDSM-tol,0.2,50.57,61.23,ok,0.1
+syn,60,Tomita7,1063,10,PSM-BF-tol,0.05,65.91,69.49,ok,0.0
+syn,60,Tomita7,1063,20,EDSM-tol,0.2,55.68,58.92,ok,0.1
+syn,60,Tomita7,1063,20,PSM-BF-tol,0,72.16,60.93,ok,0.1
+syn,60,Tomita7,1065,0,EDSM-tol,0.2,83.33,71.59,ok,0.0
+syn,60,Tomita7,1065,0,PSM-BF-tol,0.05,100.0,79.55,ok,0.0
+syn,60,Tomita7,1065,10,EDSM-tol,0.2,73.89,80.22,ok,0.1
+syn,60,Tomita7,1065,10,PSM-BF-tol,0.05,94.44,65.89,ok,0.0
+syn,60,Tomita7,1065,20,EDSM-tol,0,66.67,55.42,ok,0.1
+syn,60,Tomita7,1065,20,PSM-BF-tol,0.1,72.22,65.81,ok,0.1
+syn,60,Tomita7,1064,0,EDSM-tol,0.2,88.89,90.25,ok,0.0
+syn,60,Tomita7,1064,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,60,Tomita7,1064,10,EDSM-tol,0.2,62.22,48.61,ok,0.1
+syn,60,Tomita7,1064,10,PSM-BF-tol,0,63.33,63.41,ok,0.1
+syn,60,Tomita7,1064,20,EDSM-tol,0.2,58.89,49.48,ok,0.1
+syn,60,Tomita7,1064,20,PSM-BF-tol,0.05,68.33,57.81,ok,0.1
+syn,60,Tomita6,1069,0,EDSM-tol,0,55.56,50.28,ok,0.1
+syn,60,Tomita6,1069,0,PSM-BF-tol,0.2,72.22,49.87,ok,0.1
+syn,60,Tomita6,1069,10,EDSM-tol,0,43.89,47.72,ok,0.1
+syn,60,Tomita6,1069,10,PSM-BF-tol,0,69.44,49.88,ok,0.3
+syn,60,Tomita6,1069,20,EDSM-tol,0.2,59.44,49.78,ok,0.1
+syn,60,Tomita6,1069,20,PSM-BF-tol,0.2,67.22,50.12,ok,0.2
+syn,60,Tomita7,1066,0,EDSM-tol,0.2,83.33,71.35,ok,0.0
+syn,60,Tomita7,1066,0,PSM-BF-tol,0.05,88.89,94.07,ok,0.0
+syn,60,Tomita7,1066,10,EDSM-tol,0.2,68.75,60.23,ok,0.1
+syn,60,Tomita7,1066,10,PSM-BF-tol,0.05,82.95,79.43,ok,0.0
+syn,60,Tomita7,1066,20,EDSM-tol,0,58.52,52.91,ok,0.1
+syn,60,Tomita7,1066,20,PSM-BF-tol,0,71.02,68.08,ok,0.1
+syn,60,Tomita7,1067,0,EDSM-tol,0,88.89,99.44,ok,0.0
+syn,60,Tomita7,1067,0,PSM-BF-tol,0.05,88.89,99.44,ok,0.0
+syn,60,Tomita7,1067,10,EDSM-tol,0,78.41,53.08,ok,0.1
+syn,60,Tomita7,1067,10,PSM-BF-tol,0.05,63.07,80.38,ok,0.0
+syn,60,Tomita7,1067,20,EDSM-tol,0.2,63.89,59.62,ok,0.1
+syn,60,Tomita7,1067,20,PSM-BF-tol,0.2,79.44,86.42,ok,0.1
+syn,60,Tomita7,1068,0,EDSM-tol,0,100.0,99.44,ok,0.0
+syn,60,Tomita7,1068,0,PSM-BF-tol,0,100.0,99.44,ok,0.0
+syn,60,Tomita7,1068,10,EDSM-tol,0.2,78.89,63.07,ok,0.0
+syn,60,Tomita7,1068,10,PSM-BF-tol,0,95.0,73.43,ok,0.0
+syn,60,Tomita7,1068,20,EDSM-tol,0.2,78.89,58.74,ok,0.1
+syn,60,Tomita7,1068,20,PSM-BF-tol,0.2,66.67,69.25,ok,0.1
+syn,60,RandomDFA n=4,36110,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,60,RandomDFA n=4,36110,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,60,RandomDFA n=4,36110,10,EDSM-tol,0.2,94.44,82.38,ok,0.0
+syn,60,RandomDFA n=4,36110,10,PSM-BF-tol,0,78.89,67.01,ok,0.0
+syn,60,RandomDFA n=4,36110,20,EDSM-tol,0.2,66.67,75.22,ok,0.0
+syn,60,RandomDFA n=4,36110,20,PSM-BF-tol,0.2,66.67,59.39,ok,0.1
+syn,60,Tomita7,1069,0,EDSM-tol,0,100.0,99.44,ok,0.0
+syn,60,Tomita7,1069,0,PSM-BF-tol,0.05,88.89,76.74,ok,0.0
+syn,60,Tomita7,1069,10,EDSM-tol,0.2,77.78,99.44,ok,0.0
+syn,60,Tomita7,1069,10,PSM-BF-tol,0.1,77.78,81.08,ok,0.0
+syn,60,Tomita7,1069,20,EDSM-tol,0,36.11,54.56,ok,0.1
+syn,60,Tomita7,1069,20,PSM-BF-tol,0.1,67.78,61.74,ok,0.1
+syn,60,RandomDFA n=4,36116,0,EDSM-tol,0.2,72.22,100.0,ok,0.0
+syn,60,RandomDFA n=4,36116,0,PSM-BF-tol,0.05,72.22,100.0,ok,0.0
+syn,60,RandomDFA n=4,36116,10,EDSM-tol,0,61.11,80.73,ok,0.0
+syn,60,RandomDFA n=4,36116,10,PSM-BF-tol,0.05,88.89,71.95,ok,0.0
+syn,60,RandomDFA n=4,36116,20,EDSM-tol,0,66.07,64.35,ok,0.0
+syn,60,RandomDFA n=4,36116,20,PSM-BF-tol,0.1,51.79,48.0,ok,0.0
+syn,60,RandomDFA n=4,36115,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,60,RandomDFA n=4,36115,0,PSM-BF-tol,0,94.44,69.27,ok,0.0
+syn,60,RandomDFA n=4,36115,10,EDSM-tol,0.2,100.0,87.86,ok,0.0
+syn,60,RandomDFA n=4,36115,10,PSM-BF-tol,0.1,72.22,70.22,ok,0.0
+syn,60,RandomDFA n=4,36115,20,EDSM-tol,0,68.89,75.09,ok,0.0
+syn,60,RandomDFA n=4,36115,20,PSM-BF-tol,0,73.33,60.11,ok,0.1
+syn,60,RandomDFA n=4,36119,0,EDSM-tol,0.2,100.0,99.07,ok,0.0
+syn,60,RandomDFA n=4,36119,0,PSM-BF-tol,0,94.44,100.0,ok,0.0
+syn,60,RandomDFA n=4,36119,10,EDSM-tol,0,73.89,76.27,ok,0.0
+syn,60,RandomDFA n=4,36119,10,PSM-BF-tol,0.2,84.44,86.98,ok,0.0
+syn,60,RandomDFA n=4,36119,20,EDSM-tol,0.2,73.86,56.52,ok,0.0
+syn,60,RandomDFA n=4,36119,20,PSM-BF-tol,0.2,63.07,60.3,ok,0.1
+syn,60,RandomDFA n=4,36123,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,60,RandomDFA n=4,36123,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,60,RandomDFA n=4,36123,10,EDSM-tol,0.2,78.89,100.0,ok,0.0
+syn,60,RandomDFA n=4,36123,10,PSM-BF-tol,0.1,89.44,79.01,ok,0.0
+syn,60,RandomDFA n=4,36123,20,EDSM-tol,0.2,68.33,86.84,ok,0.0
+syn,60,RandomDFA n=4,36123,20,PSM-BF-tol,0.1,83.89,62.94,ok,0.0
+syn,60,RandomDFA n=4,36111,0,EDSM-tol,0,100.0,99.96,ok,0.0
+syn,60,RandomDFA n=4,36111,0,PSM-BF-tol,0,88.89,99.65,ok,0.0
+syn,60,RandomDFA n=4,36111,10,EDSM-tol,0,52.22,62.84,ok,0.0
+syn,60,RandomDFA n=4,36111,10,PSM-BF-tol,0.2,57.78,56.21,ok,0.1
+syn,60,RandomDFA n=4,36111,20,EDSM-tol,0.2,72.22,59.2,ok,0.0
+syn,60,RandomDFA n=4,36111,20,PSM-BF-tol,0,66.67,59.25,ok,0.1
+syn,60,RandomDFA n=4,36120,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,60,RandomDFA n=4,36120,0,PSM-BF-tol,0,94.44,93.8,ok,0.0
+syn,60,RandomDFA n=4,36120,10,EDSM-tol,0.2,79.44,100.0,ok,0.0
+syn,60,RandomDFA n=4,36120,10,PSM-BF-tol,0.1,64.44,71.99,ok,0.1
+syn,60,RandomDFA n=4,36120,20,EDSM-tol,0.2,78.41,74.88,ok,0.0
+syn,60,RandomDFA n=4,36120,20,PSM-BF-tol,0.05,57.95,57.92,ok,0.1
+syn,60,RandomDFA n=4,36124,0,EDSM-tol,0,77.78,99.94,ok,0.0
+syn,60,RandomDFA n=4,36124,0,PSM-BF-tol,0,94.44,97.84,ok,0.0
+syn,60,RandomDFA n=4,36124,10,EDSM-tol,0.2,95.0,99.89,ok,0.0
+syn,60,RandomDFA n=4,36124,10,PSM-BF-tol,0.2,90.0,99.89,ok,0.0
+syn,60,RandomDFA n=4,36124,20,EDSM-tol,0,68.33,64.6,ok,0.0
+syn,60,RandomDFA n=4,36124,20,PSM-BF-tol,0.2,69.44,64.25,ok,0.1
+syn,60,RandomDFA n=4,36125,0,EDSM-tol,0.1,94.44,100.0,ok,0.0
+syn,60,RandomDFA n=4,36125,0,PSM-BF-tol,0,100.0,80.29,ok,0.0
+syn,60,RandomDFA n=4,36125,10,EDSM-tol,0.2,90.0,100.0,ok,0.0
+syn,60,RandomDFA n=4,36125,10,PSM-BF-tol,0,58.89,51.3,ok,0.1
+syn,60,RandomDFA n=4,36125,20,EDSM-tol,0.2,88.89,95.47,ok,0.0
+syn,60,RandomDFA n=4,36125,20,PSM-BF-tol,0,72.22,59.38,ok,0.0
+syn,60,RandomDFA n=4,36127,0,EDSM-tol,0,88.89,63.31,ok,0.0
+syn,60,RandomDFA n=4,36127,0,PSM-BF-tol,0.1,66.67,54.74,ok,0.0
+syn,60,RandomDFA n=4,36127,10,EDSM-tol,0,57.22,58.27,ok,0.0
+syn,60,RandomDFA n=4,36127,10,PSM-BF-tol,0,77.78,63.33,ok,0.1
+syn,60,RandomDFA n=4,36127,20,EDSM-tol,0,58.89,59.34,ok,0.0
+syn,60,RandomDFA n=4,36127,20,PSM-BF-tol,0.2,47.78,55.84,ok,0.1
+syn,60,RandomDFA n=8,72151,0,EDSM-tol,0.2,66.67,71.64,ok,0.0
+syn,60,RandomDFA n=8,72151,0,PSM-BF-tol,0.2,50.0,52.76,ok,0.1
+syn,60,RandomDFA n=8,72151,10,EDSM-tol,0.2,57.78,55.69,ok,0.0
+syn,60,RandomDFA n=8,72151,10,PSM-BF-tol,0.05,67.78,66.36,ok,0.1
+syn,60,RandomDFA n=8,72151,20,EDSM-tol,0.2,52.78,65.19,ok,0.0
+syn,60,RandomDFA n=8,72151,20,PSM-BF-tol,0,75.0,54.57,ok,0.2
+syn,60,RandomDFA n=8,72149,0,EDSM-tol,0.2,83.33,61.42,ok,0.0
+syn,60,RandomDFA n=8,72149,0,PSM-BF-tol,0.1,66.67,55.26,ok,0.1
+syn,60,RandomDFA n=8,72149,10,EDSM-tol,0.1,38.89,50.08,ok,0.1
+syn,60,RandomDFA n=8,72149,10,PSM-BF-tol,0.05,72.22,54.74,ok,0.2
+syn,60,RandomDFA n=8,72149,20,EDSM-tol,0,51.67,57.48,ok,0.1
+syn,60,RandomDFA n=8,72149,20,PSM-BF-tol,0.05,79.44,56.11,ok,0.1
+syn,60,RandomDFA n=8,72155,0,EDSM-tol,0,94.44,92.34,ok,0.0
+syn,60,RandomDFA n=8,72155,0,PSM-BF-tol,0,77.78,78.31,ok,0.1
+syn,60,RandomDFA n=8,72155,10,EDSM-tol,0.2,77.78,88.34,ok,0.0
+syn,60,RandomDFA n=8,72155,10,PSM-BF-tol,0.2,68.33,55.31,ok,0.1
+syn,60,RandomDFA n=8,72155,20,EDSM-tol,0,52.78,75.51,ok,0.1
+syn,60,RandomDFA n=8,72155,20,PSM-BF-tol,0,74.44,62.79,ok,0.1
+syn,60,RandomDFA n=8,72153,0,EDSM-tol,0,61.11,60.69,ok,0.0
+syn,60,RandomDFA n=8,72153,0,PSM-BF-tol,0.05,77.78,51.73,ok,0.1
+syn,60,RandomDFA n=8,72153,10,EDSM-tol,0.2,61.11,55.44,ok,0.0
+syn,60,RandomDFA n=8,72153,10,PSM-BF-tol,0.05,50.0,48.69,ok,0.1
+syn,60,RandomDFA n=8,72153,20,EDSM-tol,0,37.78,51.6,ok,0.0
+syn,60,RandomDFA n=8,72153,20,PSM-BF-tol,0.1,57.22,49.52,ok,0.2
+syn,60,RandomDFA n=8,72158,0,EDSM-tol,0,94.44,84.28,ok,0.0
+syn,60,RandomDFA n=8,72158,0,PSM-BF-tol,0.1,83.33,82.36,ok,0.0
+syn,60,RandomDFA n=8,72158,10,EDSM-tol,0,84.44,69.83,ok,0.0
+syn,60,RandomDFA n=8,72158,10,PSM-BF-tol,0.2,78.89,80.19,ok,0.0
+syn,60,RandomDFA n=8,72158,20,EDSM-tol,0.2,69.44,58.07,ok,0.1
+syn,60,RandomDFA n=8,72158,20,PSM-BF-tol,0.2,67.78,61.96,ok,0.1
+syn,60,RandomDFA n=8,72156,0,EDSM-tol,0,61.11,63.28,ok,0.0
+syn,60,RandomDFA n=8,72156,0,PSM-BF-tol,0.1,77.78,58.35,ok,0.1
+syn,60,RandomDFA n=8,72156,10,EDSM-tol,0,77.78,53.18,ok,0.0
+syn,60,RandomDFA n=8,72156,10,PSM-BF-tol,0.2,61.11,58.52,ok,0.1
+syn,60,RandomDFA n=8,72156,20,EDSM-tol,0,63.89,51.2,ok,0.1
+syn,60,RandomDFA n=8,72156,20,PSM-BF-tol,0.1,63.33,54.1,ok,0.2
+syn,60,RandomDFA n=8,72160,0,EDSM-tol,0.2,88.89,78.79,ok,0.0
+syn,60,RandomDFA n=8,72160,0,PSM-BF-tol,0,61.11,74.8,ok,0.0
+syn,60,RandomDFA n=8,72160,10,EDSM-tol,0,68.33,67.98,ok,0.0
+syn,60,RandomDFA n=8,72160,10,PSM-BF-tol,0.2,77.78,68.76,ok,0.0
+syn,60,RandomDFA n=8,72160,20,EDSM-tol,0,72.16,62.31,ok,0.0
+syn,60,RandomDFA n=8,72160,20,PSM-BF-tol,0.2,66.48,58.89,ok,0.1
+syn,60,RandomDFA n=8,72161,0,EDSM-tol,0.1,94.44,89.2,ok,0.0
+syn,60,RandomDFA n=8,72161,0,PSM-BF-tol,0.05,88.89,86.59,ok,0.0
+syn,60,RandomDFA n=8,72161,10,EDSM-tol,0.2,87.5,66.83,ok,0.1
+syn,60,RandomDFA n=8,72161,10,PSM-BF-tol,0,65.91,77.24,ok,0.1
+syn,60,RandomDFA n=8,72161,20,EDSM-tol,0.2,74.44,68.44,ok,0.0
+syn,60,RandomDFA n=8,72161,20,PSM-BF-tol,0.05,63.33,59.44,ok,0.1
+syn,60,RandomDFA n=8,72165,0,EDSM-tol,0,83.33,95.06,ok,0.0
+syn,60,RandomDFA n=8,72165,0,PSM-BF-tol,0,83.33,71.57,ok,0.0
+syn,60,RandomDFA n=8,72165,10,EDSM-tol,0,52.78,57.08,ok,0.1
+syn,60,RandomDFA n=8,72165,10,PSM-BF-tol,0.2,74.44,52.37,ok,0.2
+syn,60,RandomDFA n=8,72165,20,EDSM-tol,0.2,68.89,55.74,ok,0.0
+syn,60,RandomDFA n=8,72165,20,PSM-BF-tol,0.1,68.89,65.88,ok,0.1
+syn,60,RandomDFA n=8,72168,0,EDSM-tol,0.2,55.56,66.22,ok,0.0
+syn,60,RandomDFA n=8,72168,0,PSM-BF-tol,0,66.67,58.19,ok,0.2
+syn,60,RandomDFA n=8,72168,10,EDSM-tol,0,52.22,66.19,ok,0.1
+syn,60,RandomDFA n=8,72168,10,PSM-BF-tol,0.05,63.33,54.58,ok,0.2
+syn,60,RandomDFA n=8,72168,20,EDSM-tol,0.2,42.78,52.71,ok,0.0
+syn,60,RandomDFA n=8,72168,20,PSM-BF-tol,0.1,64.44,50.49,ok,0.1
+syn,60,RandomDFA n=12,108222,0,EDSM-tol,0,61.11,58.54,ok,0.1
+syn,60,RandomDFA n=12,108222,0,PSM-BF-tol,0.05,61.11,54.56,ok,0.1
+syn,60,RandomDFA n=12,108222,10,EDSM-tol,0,63.89,56.56,ok,0.0
+syn,60,RandomDFA n=12,108222,10,PSM-BF-tol,0.1,67.78,59.16,ok,0.1
+syn,60,RandomDFA n=12,108222,20,EDSM-tol,0,73.89,48.79,ok,0.1
+syn,60,RandomDFA n=12,108222,20,PSM-BF-tol,0.05,67.22,53.0,ok,0.1
+syn,60,RandomDFA n=12,108220,0,EDSM-tol,0.2,72.22,58.76,ok,0.1
+syn,60,RandomDFA n=12,108220,0,PSM-BF-tol,0.1,77.78,55.38,ok,0.2
+syn,60,RandomDFA n=12,108220,10,EDSM-tol,0.2,46.02,50.73,ok,0.1
+syn,60,RandomDFA n=12,108220,10,PSM-BF-tol,0.1,52.27,56.44,ok,0.1
+syn,60,RandomDFA n=12,108220,20,EDSM-tol,0,57.22,47.49,ok,0.1
+syn,60,RandomDFA n=12,108220,20,PSM-BF-tol,0.2,52.22,51.02,ok,0.1
+syn,60,RandomDFA n=12,108228,0,EDSM-tol,0.2,61.11,60.74,ok,0.0
+syn,60,RandomDFA n=12,108228,0,PSM-BF-tol,0,50.0,53.67,ok,0.1
+syn,60,RandomDFA n=12,108228,10,EDSM-tol,0,41.11,51.3,ok,0.0
+syn,60,RandomDFA n=12,108228,10,PSM-BF-tol,0.2,67.78,55.42,ok,0.0
+syn,60,RandomDFA n=12,108228,20,EDSM-tol,0.2,52.78,51.82,ok,0.0
+syn,60,RandomDFA n=12,108228,20,PSM-BF-tol,0.05,57.22,53.4,ok,0.1
+syn,60,RandomDFA n=12,108226,0,EDSM-tol,0.2,77.78,56.59,ok,0.0
+syn,60,RandomDFA n=12,108226,0,PSM-BF-tol,0.05,77.78,64.75,ok,0.1
+syn,60,RandomDFA n=12,108226,10,EDSM-tol,0.2,63.89,71.24,ok,0.0
+syn,60,RandomDFA n=12,108226,10,PSM-BF-tol,0.05,62.78,58.53,ok,0.0
+syn,60,RandomDFA n=12,108226,20,EDSM-tol,0,52.78,56.93,ok,0.0
+syn,60,RandomDFA n=12,108226,20,PSM-BF-tol,0.05,52.22,55.29,ok,0.1
+syn,60,RandomDFA n=12,108224,0,EDSM-tol,0,61.11,59.65,ok,0.1
+syn,60,RandomDFA n=12,108224,0,PSM-BF-tol,0.05,66.67,53.86,ok,0.1
+syn,60,RandomDFA n=12,108224,10,EDSM-tol,0.2,69.44,49.97,ok,0.1
+syn,60,RandomDFA n=12,108224,10,PSM-BF-tol,0.2,47.78,48.95,ok,0.1
+syn,60,RandomDFA n=12,108224,20,EDSM-tol,0.2,56.11,46.98,ok,0.0
+syn,60,RandomDFA n=12,108224,20,PSM-BF-tol,0.1,63.33,50.95,ok,0.1
+syn,150,Tomita1,1060,0,EDSM-tol,0,83.33,79.86,ok,0.0
+syn,150,Tomita1,1060,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita1,1060,10,EDSM-tol,0,75.0,79.49,ok,0.0
+syn,150,Tomita1,1060,10,PSM-BF-tol,0,58.33,78.54,ok,0.0
+syn,150,Tomita1,1060,20,EDSM-tol,0,16.67,64.12,ok,0.0
+syn,150,Tomita1,1060,20,PSM-BF-tol,0,100.0,81.66,ok,0.0
+syn,150,Tomita1,1061,0,EDSM-tol,0,83.33,96.36,ok,0.0
+syn,150,Tomita1,1061,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita1,1061,10,EDSM-tol,0,50.0,81.96,ok,0.0
+syn,150,Tomita1,1061,10,PSM-BF-tol,0,100.0,83.34,ok,0.0
+syn,150,Tomita1,1061,20,EDSM-tol,0,83.33,48.11,ok,0.0
+syn,150,Tomita1,1061,20,PSM-BF-tol,0,83.33,75.0,ok,0.0
+syn,150,Tomita1,1062,0,EDSM-tol,0,66.67,96.35,ok,0.0
+syn,150,Tomita1,1062,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita1,1062,10,EDSM-tol,0,41.67,37.12,ok,0.0
+syn,150,Tomita1,1062,10,PSM-BF-tol,0.2,83.33,100.0,ok,0.0
+syn,150,Tomita1,1062,20,EDSM-tol,0,33.33,37.18,ok,0.0
+syn,150,Tomita1,1062,20,PSM-BF-tol,0,83.33,57.21,ok,0.0
+syn,150,Tomita1,1063,0,EDSM-tol,0,66.67,91.33,ok,0.0
+syn,150,Tomita1,1063,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita1,1063,10,EDSM-tol,0,75.0,72.38,ok,0.0
+syn,150,Tomita1,1063,10,PSM-BF-tol,0.2,100.0,100.0,ok,0.0
+syn,150,Tomita1,1063,20,EDSM-tol,0,83.33,61.39,ok,0.0
+syn,150,Tomita1,1063,20,PSM-BF-tol,0,50.0,73.84,ok,0.0
+syn,150,Tomita1,1064,0,EDSM-tol,0,83.33,87.66,ok,0.0
+syn,150,Tomita1,1064,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita1,1064,10,EDSM-tol,0,100.0,90.18,ok,0.0
+syn,150,Tomita1,1064,10,PSM-BF-tol,0,83.33,100.0,ok,0.0
+syn,150,Tomita1,1064,20,EDSM-tol,0,66.67,90.18,ok,0.0
+syn,150,Tomita1,1064,20,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita1,1065,0,EDSM-tol,0,83.33,100.0,ok,0.0
+syn,150,Tomita1,1065,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita1,1065,10,EDSM-tol,0,25.0,85.75,ok,0.0
+syn,150,Tomita1,1065,10,PSM-BF-tol,0.2,83.33,83.33,ok,0.0
+syn,150,Tomita1,1065,20,EDSM-tol,0,50.0,64.01,ok,0.0
+syn,150,Tomita1,1065,20,PSM-BF-tol,0,75.0,86.07,ok,0.0
+syn,60,RandomDFA n=12,108248,0,EDSM-tol,0,50.0,70.18,ok,0.0
+syn,60,RandomDFA n=12,108248,0,PSM-BF-tol,0.2,66.67,61.47,ok,0.1
+syn,60,RandomDFA n=12,108248,10,EDSM-tol,0.2,78.89,59.7,ok,0.0
+syn,60,RandomDFA n=12,108248,10,PSM-BF-tol,0.05,68.33,58.96,ok,0.1
+syn,60,RandomDFA n=12,108248,20,EDSM-tol,0,41.11,51.73,ok,0.1
+syn,60,RandomDFA n=12,108248,20,PSM-BF-tol,0.2,72.78,53.46,ok,0.1
+syn,150,Tomita1,1066,0,EDSM-tol,0,100.0,79.94,ok,0.0
+syn,150,Tomita1,1066,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita1,1066,10,EDSM-tol,0,66.67,70.69,ok,0.0
+syn,150,Tomita1,1066,10,PSM-BF-tol,0,66.67,90.21,ok,0.0
+syn,150,Tomita1,1066,20,EDSM-tol,0,50.0,57.63,ok,0.0
+syn,150,Tomita1,1066,20,PSM-BF-tol,0,66.67,89.84,ok,0.0
+syn,60,RandomDFA n=12,108244,0,EDSM-tol,0,72.22,56.55,ok,0.0
+syn,60,RandomDFA n=12,108244,0,PSM-BF-tol,0.05,72.22,59.92,ok,0.1
+syn,60,RandomDFA n=12,108244,10,EDSM-tol,0,74.44,55.42,ok,0.0
+syn,60,RandomDFA n=12,108244,10,PSM-BF-tol,0.1,78.89,58.3,ok,0.1
+syn,60,RandomDFA n=12,108244,20,EDSM-tol,0,68.89,51.11,ok,0.1
+syn,60,RandomDFA n=12,108244,20,PSM-BF-tol,0.05,61.67,56.49,ok,0.1
+syn,60,RandomDFA n=12,108229,0,EDSM-tol,0,33.33,54.81,ok,0.1
+syn,60,RandomDFA n=12,108229,0,PSM-BF-tol,0.05,55.56,57.71,ok,0.1
+syn,60,RandomDFA n=12,108229,10,EDSM-tol,0.2,66.67,60.24,ok,0.1
+syn,60,RandomDFA n=12,108229,10,PSM-BF-tol,0.2,66.67,67.46,ok,0.1
+syn,60,RandomDFA n=12,108229,20,EDSM-tol,0.2,58.33,59.43,ok,0.1
+syn,60,RandomDFA n=12,108229,20,PSM-BF-tol,0,48.89,57.4,ok,0.2
+syn,150,Tomita1,1069,0,EDSM-tol,0,83.33,78.58,ok,0.0
+syn,150,Tomita1,1069,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita1,1069,10,EDSM-tol,0,100.0,73.82,ok,0.0
+syn,150,Tomita1,1069,10,PSM-BF-tol,0,75.0,83.14,ok,0.0
+syn,150,Tomita1,1069,20,EDSM-tol,0,66.67,75.03,ok,0.0
+syn,150,Tomita1,1069,20,PSM-BF-tol,0,66.67,85.76,ok,0.0
+syn,150,Tomita1,1067,0,EDSM-tol,0,83.33,91.33,ok,0.0
+syn,150,Tomita1,1067,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita1,1067,10,EDSM-tol,0,75.0,82.72,ok,0.0
+syn,150,Tomita1,1067,10,PSM-BF-tol,0.2,75.0,100.0,ok,0.0
+syn,150,Tomita1,1067,20,EDSM-tol,0,83.33,66.72,ok,0.0
+syn,150,Tomita1,1067,20,PSM-BF-tol,0.2,75.0,56.78,ok,0.0
+syn,60,RandomDFA n=12,108246,0,EDSM-tol,0,72.22,61.14,ok,0.0
+syn,60,RandomDFA n=12,108246,0,PSM-BF-tol,0.05,55.56,63.99,ok,0.1
+syn,60,RandomDFA n=12,108246,10,EDSM-tol,0,62.22,54.58,ok,0.1
+syn,60,RandomDFA n=12,108246,10,PSM-BF-tol,0.2,57.22,59.89,ok,0.1
+syn,60,RandomDFA n=12,108246,20,EDSM-tol,0,62.78,59.31,ok,0.1
+syn,60,RandomDFA n=12,108246,20,PSM-BF-tol,0.05,67.78,54.7,ok,0.1
+syn,150,Tomita1,1068,0,EDSM-tol,0,83.33,100.0,ok,0.0
+syn,150,Tomita1,1068,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita1,1068,10,EDSM-tol,0,41.67,42.1,ok,0.0
+syn,150,Tomita1,1068,10,PSM-BF-tol,0.2,66.67,64.98,ok,0.0
+syn,150,Tomita1,1068,20,EDSM-tol,0,50.0,49.66,ok,0.0
+syn,150,Tomita1,1068,20,PSM-BF-tol,0,33.33,60.76,ok,0.0
+syn,150,Tomita2,1060,0,EDSM-tol,0,0.0,85.46,ok,0.0
+syn,150,Tomita2,1060,0,PSM-BF-tol,0,50.0,99.78,ok,0.0
+syn,150,Tomita2,1060,10,EDSM-tol,0,100.0,83.36,ok,0.0
+syn,150,Tomita2,1060,10,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,150,Tomita2,1060,20,EDSM-tol,0,50.0,95.86,ok,0.0
+syn,150,Tomita2,1060,20,PSM-BF-tol,0,100.0,96.39,ok,0.0
+syn,60,RandomDFA n=12,108245,0,EDSM-tol,0,66.67,54.37,ok,0.0
+syn,60,RandomDFA n=12,108245,0,PSM-BF-tol,0.05,55.56,52.1,ok,0.1
+syn,60,RandomDFA n=12,108245,10,EDSM-tol,0,65.91,50.85,ok,0.0
+syn,60,RandomDFA n=12,108245,10,PSM-BF-tol,0.1,58.52,53.44,ok,0.1
+syn,60,RandomDFA n=12,108245,20,EDSM-tol,0,58.33,51.69,ok,0.0
+syn,60,RandomDFA n=12,108245,20,PSM-BF-tol,0,73.33,49.36,ok,0.2
+syn,150,Tomita2,1061,0,EDSM-tol,0,100.0,97.74,ok,0.0
+syn,150,Tomita2,1061,0,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,150,Tomita2,1061,10,EDSM-tol,0,100.0,97.74,ok,0.0
+syn,150,Tomita2,1061,10,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,150,Tomita2,1061,20,EDSM-tol,0,100.0,97.74,ok,0.0
+syn,150,Tomita2,1061,20,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,150,Tomita2,1062,0,EDSM-tol,0,100.0,87.52,ok,0.0
+syn,150,Tomita2,1062,0,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,150,Tomita2,1062,10,EDSM-tol,0,50.0,87.52,ok,0.0
+syn,150,Tomita2,1062,10,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,150,Tomita2,1062,20,EDSM-tol,0,25.0,64.44,ok,0.0
+syn,150,Tomita2,1062,20,PSM-BF-tol,0,0.0,49.6,ok,0.0
+syn,150,Tomita2,1063,0,EDSM-tol,0,100.0,83.36,ok,0.0
+syn,150,Tomita2,1063,0,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,150,Tomita2,1063,10,EDSM-tol,0,100.0,83.36,ok,0.0
+syn,150,Tomita2,1063,10,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,150,Tomita2,1063,20,EDSM-tol,0,100.0,83.36,ok,0.0
+syn,150,Tomita2,1063,20,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,150,Tomita2,1064,0,EDSM-tol,0,100.0,87.52,ok,0.0
+syn,150,Tomita2,1064,0,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,150,Tomita2,1064,10,EDSM-tol,0,50.0,47.2,ok,0.0
+syn,150,Tomita2,1064,10,PSM-BF-tol,0,75.0,96.39,ok,0.0
+syn,150,Tomita2,1064,20,EDSM-tol,0,50.0,32.24,ok,0.0
+syn,150,Tomita2,1064,20,PSM-BF-tol,0,75.0,49.88,ok,0.0
+syn,150,Tomita2,1066,0,EDSM-tol,0,100.0,85.74,ok,0.0
+syn,150,Tomita2,1066,0,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,150,Tomita2,1066,10,EDSM-tol,0,50.0,85.74,ok,0.0
+syn,150,Tomita2,1066,10,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,150,Tomita2,1066,20,EDSM-tol,0,50.0,85.74,ok,0.0
+syn,150,Tomita2,1066,20,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,150,Tomita2,1067,0,EDSM-tol,0,100.0,87.33,ok,0.0
+syn,150,Tomita2,1067,0,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,150,Tomita2,1067,10,EDSM-tol,0,50.0,95.12,ok,0.0
+syn,150,Tomita2,1067,10,PSM-BF-tol,0,75.0,96.39,ok,0.0
+syn,150,Tomita2,1067,20,EDSM-tol,0,25.0,93.29,ok,0.0
+syn,150,Tomita2,1067,20,PSM-BF-tol,0,100.0,97.49,ok,0.0
+syn,150,Tomita2,1065,0,EDSM-tol,0,50.0,89.41,ok,0.0
+syn,150,Tomita2,1065,0,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,150,Tomita2,1065,10,EDSM-tol,0,100.0,41.66,ok,0.0
+syn,150,Tomita2,1065,10,PSM-BF-tol,0,50.0,65.9,ok,0.0
+syn,150,Tomita2,1065,20,EDSM-tol,0,75.0,33.29,ok,0.0
+syn,150,Tomita2,1065,20,PSM-BF-tol,0,75.0,96.39,ok,0.0
+syn,150,Tomita2,1068,0,EDSM-tol,0,100.0,86.66,ok,0.0
+syn,150,Tomita2,1068,0,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,150,Tomita2,1068,10,EDSM-tol,0,100.0,86.66,ok,0.0
+syn,150,Tomita2,1068,10,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,150,Tomita2,1068,20,EDSM-tol,0,25.0,75.02,ok,0.0
+syn,150,Tomita2,1068,20,PSM-BF-tol,0,50.0,75.02,ok,0.0
+syn,150,Tomita2,1069,0,EDSM-tol,0,50.0,85.74,ok,0.0
+syn,150,Tomita2,1069,0,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,150,Tomita2,1069,10,EDSM-tol,0,100.0,83.36,ok,0.0
+syn,150,Tomita2,1069,10,PSM-BF-tol,0,75.0,75.02,ok,0.0
+syn,150,Tomita2,1069,20,EDSM-tol,0,50.0,66.07,ok,0.0
+syn,150,Tomita2,1069,20,PSM-BF-tol,0,25.0,60.02,ok,0.0
+syn,150,Tomita3,1065,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita3,1065,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita3,1065,10,EDSM-tol,0.1,73.3,70.16,ok,0.5
+syn,150,Tomita3,1065,10,PSM-BF-tol,0.2,71.59,70.14,ok,0.5
+syn,150,Tomita3,1065,20,EDSM-tol,0.2,78.26,57.79,ok,0.2
+syn,150,Tomita3,1065,20,PSM-BF-tol,0.1,67.39,79.69,ok,0.7
+syn,150,Tomita3,1062,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita3,1062,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita3,1062,10,EDSM-tol,0.2,69.57,64.69,ok,0.4
+syn,150,Tomita3,1062,10,PSM-BF-tol,0.1,69.57,84.78,ok,0.6
+syn,150,Tomita3,1062,20,EDSM-tol,0,65.19,53.3,ok,0.4
+syn,150,Tomita3,1062,20,PSM-BF-tol,0.2,75.19,84.51,ok,0.7
+syn,150,Tomita3,1060,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita3,1060,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita3,1060,10,EDSM-tol,0.2,72.57,82.95,ok,0.3
+syn,150,Tomita3,1060,10,PSM-BF-tol,0.1,65.43,52.49,ok,0.8
+syn,150,Tomita3,1060,20,EDSM-tol,0.2,63.64,69.37,ok,0.3
+syn,150,Tomita3,1060,20,PSM-BF-tol,0.2,60.61,55.51,ok,0.8
+syn,150,Tomita3,1064,0,EDSM-tol,0,100.0,55.52,ok,0.3
+syn,150,Tomita3,1064,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita3,1064,10,EDSM-tol,0.1,65.22,56.86,ok,0.4
+syn,150,Tomita3,1064,10,PSM-BF-tol,0.2,80.43,88.94,ok,0.5
+syn,150,Tomita3,1064,20,EDSM-tol,0,56.52,56.3,ok,0.4
+syn,150,Tomita3,1064,20,PSM-BF-tol,0.1,69.57,55.94,ok,0.7
+syn,150,Tomita3,1063,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita3,1063,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita3,1063,10,EDSM-tol,0,49.33,56.01,ok,0.5
+syn,150,Tomita3,1063,10,PSM-BF-tol,0.2,59.71,67.04,ok,0.5
+syn,150,Tomita3,1063,20,EDSM-tol,0,63.64,59.04,ok,0.4
+syn,150,Tomita3,1063,20,PSM-BF-tol,0,65.15,53.98,ok,1.2
+syn,150,Tomita3,1061,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita3,1061,0,PSM-BF-tol,0,100.0,99.73,ok,0.0
+syn,150,Tomita3,1061,10,EDSM-tol,0,50.0,55.45,ok,0.5
+syn,150,Tomita3,1061,10,PSM-BF-tol,0.1,78.26,68.49,ok,0.6
+syn,150,Tomita3,1061,20,EDSM-tol,0.2,64.04,56.13,ok,0.3
+syn,150,Tomita3,1061,20,PSM-BF-tol,0,65.19,55.4,ok,1.4
+syn,150,Tomita3,1069,0,EDSM-tol,0.1,100.0,100.0,ok,0.1
+syn,150,Tomita3,1069,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita3,1069,10,EDSM-tol,0.2,63.04,85.86,ok,0.4
+syn,150,Tomita3,1069,10,PSM-BF-tol,0.2,67.39,80.71,ok,0.3
+syn,150,Tomita3,1069,20,EDSM-tol,0.2,82.61,100.0,ok,0.2
+syn,150,Tomita3,1069,20,PSM-BF-tol,0.1,76.09,81.7,ok,0.4
+syn,150,Tomita3,1067,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita3,1067,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita3,1067,10,EDSM-tol,0.2,48.3,76.76,ok,0.4
+syn,150,Tomita3,1067,10,PSM-BF-tol,0,65.34,60.37,ok,0.8
+syn,150,Tomita3,1067,20,EDSM-tol,0.2,68.94,92.03,ok,0.2
+syn,150,Tomita3,1067,20,PSM-BF-tol,0.2,60.98,85.04,ok,0.4
+syn,150,Tomita3,1068,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita3,1068,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita3,1068,10,EDSM-tol,0.1,89.13,95.7,ok,0.3
+syn,150,Tomita3,1068,10,PSM-BF-tol,0,86.96,70.55,ok,0.3
+syn,150,Tomita3,1068,20,EDSM-tol,0.2,70.27,82.93,ok,0.3
+syn,150,Tomita3,1068,20,PSM-BF-tol,0,62.31,53.51,ok,1.3
+syn,150,Tomita4,1061,0,EDSM-tol,0,100.0,78.43,ok,0.1
+syn,150,Tomita4,1061,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita4,1061,10,EDSM-tol,0.2,64.77,86.86,ok,0.5
+syn,150,Tomita4,1061,10,PSM-BF-tol,0.1,69.32,67.59,ok,0.4
+syn,150,Tomita4,1061,20,EDSM-tol,0.2,48.95,66.14,ok,0.3
+syn,150,Tomita4,1061,20,PSM-BF-tol,0.2,74.48,65.54,ok,0.9
+syn,150,Tomita4,1060,0,EDSM-tol,0.1,80.43,69.96,ok,0.3
+syn,150,Tomita4,1060,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita4,1060,10,EDSM-tol,0.2,89.13,89.25,ok,0.3
+syn,150,Tomita4,1060,10,PSM-BF-tol,0.1,82.61,86.45,ok,0.2
+syn,150,Tomita4,1060,20,EDSM-tol,0,59.28,58.86,ok,0.4
+syn,150,Tomita4,1060,20,PSM-BF-tol,0,64.77,55.5,ok,1.2
+syn,150,Tomita3,1066,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita3,1066,0,PSM-BF-tol,0,100.0,76.16,ok,0.2
+syn,150,Tomita3,1066,10,EDSM-tol,0.2,58.7,55.27,ok,0.4
+syn,150,Tomita3,1066,10,PSM-BF-tol,0.05,54.35,54.47,ok,1.4
+syn,150,Tomita3,1066,20,EDSM-tol,0,62.95,51.39,ok,0.5
+syn,150,Tomita3,1066,20,PSM-BF-tol,0,61.43,53.35,ok,1.0
+syn,150,Tomita4,1062,0,EDSM-tol,0,100.0,57.14,ok,0.1
+syn,150,Tomita4,1062,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita4,1062,10,EDSM-tol,0.2,86.96,63.18,ok,0.2
+syn,150,Tomita4,1062,10,PSM-BF-tol,0.05,65.22,61.77,ok,0.9
+syn,150,Tomita4,1062,20,EDSM-tol,0,58.7,52.53,ok,0.4
+syn,150,Tomita4,1062,20,PSM-BF-tol,0.1,69.57,71.13,ok,0.6
+syn,150,Tomita4,1063,0,EDSM-tol,0.2,95.65,66.58,ok,0.2
+syn,150,Tomita4,1063,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita4,1063,10,EDSM-tol,0,43.48,52.89,ok,0.4
+syn,150,Tomita4,1063,10,PSM-BF-tol,0.2,89.13,90.16,ok,0.3
+syn,150,Tomita4,1063,20,EDSM-tol,0.2,64.62,50.28,ok,0.4
+syn,150,Tomita4,1063,20,PSM-BF-tol,0.05,62.69,55.94,ok,1.0
+syn,150,Tomita4,1064,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita4,1064,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita4,1064,10,EDSM-tol,0.2,58.7,54.42,ok,0.2
+syn,150,Tomita4,1064,10,PSM-BF-tol,0.1,82.61,84.39,ok,0.4
+syn,150,Tomita4,1064,20,EDSM-tol,0.2,67.39,56.8,ok,0.2
+syn,150,Tomita4,1064,20,PSM-BF-tol,0.1,56.52,59.92,ok,1.4
+syn,150,Tomita4,1065,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita4,1065,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita4,1065,10,EDSM-tol,0,63.1,57.3,ok,0.4
+syn,150,Tomita4,1065,10,PSM-BF-tol,0.2,78.27,89.67,ok,0.3
+syn,150,Tomita4,1065,20,EDSM-tol,0.2,56.52,67.93,ok,0.3
+syn,150,Tomita4,1065,20,PSM-BF-tol,0,69.57,63.51,ok,1.0
+syn,150,Tomita4,1066,0,EDSM-tol,0,80.43,84.5,ok,0.1
+syn,150,Tomita4,1066,0,PSM-BF-tol,0.05,93.48,100.0,ok,0.0
+syn,150,Tomita4,1066,10,EDSM-tol,0.1,93.75,83.36,ok,0.1
+syn,150,Tomita4,1066,10,PSM-BF-tol,0.1,90.91,90.46,ok,0.1
+syn,150,Tomita4,1066,20,EDSM-tol,0,56.52,53.68,ok,0.5
+syn,150,Tomita4,1066,20,PSM-BF-tol,0.05,63.04,54.44,ok,1.2
+syn,150,Tomita4,1067,0,EDSM-tol,0.2,100.0,86.45,ok,0.1
+syn,150,Tomita4,1067,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita4,1067,10,EDSM-tol,0.2,93.48,70.85,ok,0.1
+syn,150,Tomita4,1067,10,PSM-BF-tol,0,76.09,75.66,ok,0.4
+syn,150,Tomita4,1067,20,EDSM-tol,0,69.51,56.06,ok,0.4
+syn,150,Tomita4,1067,20,PSM-BF-tol,0.2,63.07,47.95,ok,0.8
+syn,150,Tomita4,1069,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita4,1069,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita4,1069,10,EDSM-tol,0.2,93.48,97.64,ok,0.1
+syn,150,Tomita4,1069,10,PSM-BF-tol,0.05,84.78,84.16,ok,0.1
+syn,150,Tomita4,1069,20,EDSM-tol,0.2,58.7,90.12,ok,0.2
+syn,150,Tomita4,1069,20,PSM-BF-tol,0,63.04,59.98,ok,1.2
+syn,150,Tomita4,1068,0,EDSM-tol,0,100.0,59.61,ok,0.2
+syn,150,Tomita4,1068,0,PSM-BF-tol,0,86.96,100.0,ok,0.0
+syn,150,Tomita4,1068,10,EDSM-tol,0.1,77.38,55.72,ok,0.3
+syn,150,Tomita4,1068,10,PSM-BF-tol,0.05,60.12,55.58,ok,1.1
+syn,150,Tomita4,1068,20,EDSM-tol,0.1,54.76,53.32,ok,0.4
+syn,150,Tomita4,1068,20,PSM-BF-tol,0.2,70.83,55.75,ok,0.5
+syn,150,Tomita5,1060,0,EDSM-tol,0.2,84.78,87.5,ok,0.1
+syn,150,Tomita5,1060,0,PSM-BF-tol,0.2,80.43,84.36,ok,0.8
+syn,150,Tomita5,1060,10,EDSM-tol,0.2,78.95,84.7,ok,0.3
+syn,150,Tomita5,1060,10,PSM-BF-tol,0.1,60.57,50.93,ok,1.5
+syn,150,Tomita5,1060,20,EDSM-tol,0.2,49.43,54.74,ok,0.3
+syn,150,Tomita5,1060,20,PSM-BF-tol,0.1,62.88,57.95,ok,1.5
+syn,150,Tomita5,1061,0,EDSM-tol,0,56.52,80.09,ok,0.4
+syn,150,Tomita5,1061,0,PSM-BF-tol,0.2,78.26,74.96,ok,0.7
+syn,150,Tomita5,1061,10,EDSM-tol,0,57.58,50.0,ok,0.6
+syn,150,Tomita5,1061,10,PSM-BF-tol,0.2,52.84,49.25,ok,1.4
+syn,150,Tomita5,1061,20,EDSM-tol,0.1,58.7,70.91,ok,0.4
+syn,150,Tomita5,1061,20,PSM-BF-tol,0.1,58.7,49.23,ok,1.5
+syn,150,Tomita5,1064,0,EDSM-tol,0.2,78.26,52.68,ok,0.3
+syn,150,Tomita5,1064,0,PSM-BF-tol,0.1,69.57,80.34,ok,1.0
+syn,150,Tomita5,1064,10,EDSM-tol,0.2,82.61,95.88,ok,0.3
+syn,150,Tomita5,1064,10,PSM-BF-tol,0,63.04,51.61,ok,1.5
+syn,150,Tomita5,1064,20,EDSM-tol,0.2,54.17,75.2,ok,0.3
+syn,150,Tomita5,1064,20,PSM-BF-tol,0.05,66.1,58.06,ok,1.0
+syn,150,Tomita5,1062,0,EDSM-tol,0.1,60.87,79.96,ok,0.3
+syn,150,Tomita5,1062,0,PSM-BF-tol,0.05,69.57,50.25,ok,1.7
+syn,150,Tomita5,1062,10,EDSM-tol,0.2,58.9,50.63,ok,0.4
+syn,150,Tomita5,1062,10,PSM-BF-tol,0.05,55.87,50.03,ok,1.6
+syn,150,Tomita5,1062,20,EDSM-tol,0.2,66.67,50.59,ok,0.5
+syn,150,Tomita5,1062,20,PSM-BF-tol,0,51.79,55.58,ok,1.6
+syn,150,Tomita5,1063,0,EDSM-tol,0.2,89.13,87.5,ok,0.2
+syn,150,Tomita5,1063,0,PSM-BF-tol,0.1,76.09,79.33,ok,0.8
+syn,150,Tomita5,1063,10,EDSM-tol,0,47.54,61.25,ok,0.5
+syn,150,Tomita5,1063,10,PSM-BF-tol,0.05,67.05,49.28,ok,1.8
+syn,150,Tomita5,1063,20,EDSM-tol,0.2,60.8,73.46,ok,0.3
+syn,150,Tomita5,1063,20,PSM-BF-tol,0,51.52,50.47,ok,2.3
+syn,150,Tomita5,1065,0,EDSM-tol,0.2,89.13,87.5,ok,0.3
+syn,150,Tomita5,1065,0,PSM-BF-tol,0.2,82.61,49.34,ok,1.3
+syn,150,Tomita5,1065,10,EDSM-tol,0,52.17,72.7,ok,0.5
+syn,150,Tomita5,1065,10,PSM-BF-tol,0.2,65.22,49.58,ok,1.2
+syn,150,Tomita5,1065,20,EDSM-tol,0.2,51.14,67.17,ok,0.4
+syn,150,Tomita5,1065,20,PSM-BF-tol,0.2,51.81,48.59,ok,1.4
+syn,150,Tomita5,1066,0,EDSM-tol,0.2,91.3,87.49,ok,0.2
+syn,150,Tomita5,1066,0,PSM-BF-tol,0,58.7,50.68,ok,1.9
+syn,150,Tomita5,1066,10,EDSM-tol,0.2,66.95,51.42,ok,0.3
+syn,150,Tomita5,1066,10,PSM-BF-tol,0.2,61.33,72.8,ok,0.9
+syn,150,Tomita5,1066,20,EDSM-tol,0,58.19,49.76,ok,0.4
+syn,150,Tomita5,1066,20,PSM-BF-tol,0.2,61.71,48.77,ok,0.8
+syn,150,Tomita5,1067,0,EDSM-tol,0.2,56.52,49.8,ok,0.3
+syn,150,Tomita5,1067,0,PSM-BF-tol,0.1,47.83,81.89,ok,1.0
+syn,150,Tomita5,1067,10,EDSM-tol,0.2,50.0,49.82,ok,0.3
+syn,150,Tomita5,1067,10,PSM-BF-tol,0.05,67.39,57.29,ok,1.2
+syn,150,Tomita5,1067,20,EDSM-tol,0,49.81,49.06,ok,0.5
+syn,150,Tomita5,1067,20,PSM-BF-tol,0,61.71,50.37,ok,1.9
+syn,150,Tomita5,1068,0,EDSM-tol,0.2,54.35,49.67,ok,0.5
+syn,150,Tomita5,1068,0,PSM-BF-tol,0.1,86.96,81.9,ok,0.7
+syn,150,Tomita5,1068,10,EDSM-tol,0.2,60.98,49.69,ok,0.5
+syn,150,Tomita5,1068,10,PSM-BF-tol,0.05,63.45,58.75,ok,1.4
+syn,150,Tomita5,1068,20,EDSM-tol,0,61.17,52.17,ok,0.5
+syn,150,Tomita5,1068,20,PSM-BF-tol,0,49.24,50.73,ok,1.7
+syn,150,Tomita5,1069,0,EDSM-tol,0.2,54.35,71.92,ok,0.4
+syn,150,Tomita5,1069,0,PSM-BF-tol,0.05,76.09,76.45,ok,0.7
+syn,150,Tomita5,1069,10,EDSM-tol,0,38.64,69.88,ok,0.5
+syn,150,Tomita5,1069,10,PSM-BF-tol,0,63.07,56.48,ok,1.9
+syn,150,Tomita5,1069,20,EDSM-tol,0.2,50.0,73.3,ok,0.3
+syn,150,Tomita5,1069,20,PSM-BF-tol,0.2,56.52,54.43,ok,1.5
+syn,150,Tomita6,1061,0,EDSM-tol,0.2,56.52,100.0,ok,0.2
+syn,150,Tomita6,1061,0,PSM-BF-tol,0.1,50.0,49.4,ok,1.2
+syn,150,Tomita6,1061,10,EDSM-tol,0,58.7,83.8,ok,0.4
+syn,150,Tomita6,1061,10,PSM-BF-tol,0.1,67.39,50.14,ok,1.2
+syn,150,Tomita6,1061,20,EDSM-tol,0.1,58.7,51.66,ok,0.6
+syn,150,Tomita6,1061,20,PSM-BF-tol,0.2,50.0,49.38,ok,1.4
+syn,150,Tomita6,1060,0,EDSM-tol,0,100.0,53.82,ok,0.3
+syn,150,Tomita6,1060,0,PSM-BF-tol,0.05,63.04,49.84,ok,1.3
+syn,150,Tomita6,1060,10,EDSM-tol,0.2,60.87,49.13,ok,0.4
+syn,150,Tomita6,1060,10,PSM-BF-tol,0.1,58.7,49.56,ok,1.7
+syn,150,Tomita6,1060,20,EDSM-tol,0.2,63.04,50.05,ok,0.4
+syn,150,Tomita6,1060,20,PSM-BF-tol,0,60.87,49.24,ok,1.6
+syn,150,Tomita6,1062,0,EDSM-tol,0,100.0,49.68,ok,0.2
+syn,150,Tomita6,1062,0,PSM-BF-tol,0.1,54.35,50.48,ok,1.3
+syn,150,Tomita6,1062,10,EDSM-tol,0,58.14,50.17,ok,0.5
+syn,150,Tomita6,1062,10,PSM-BF-tol,0,60.8,49.49,ok,1.4
+syn,150,Tomita6,1062,20,EDSM-tol,0.2,41.92,50.6,ok,0.4
+syn,150,Tomita6,1062,20,PSM-BF-tol,0.2,63.85,49.84,ok,1.4
+syn,150,Tomita6,1064,0,EDSM-tol,0.2,63.04,49.66,ok,0.4
+syn,150,Tomita6,1064,0,PSM-BF-tol,0,52.17,50.3,ok,1.7
+syn,150,Tomita6,1064,10,EDSM-tol,0.2,54.35,49.67,ok,0.4
+syn,150,Tomita6,1064,10,PSM-BF-tol,0.2,58.7,49.96,ok,0.9
+syn,150,Tomita6,1064,20,EDSM-tol,0.2,52.46,50.38,ok,0.4
+syn,150,Tomita6,1064,20,PSM-BF-tol,0,60.42,49.78,ok,1.4
+syn,150,Tomita6,1063,0,EDSM-tol,0.2,54.35,49.92,ok,0.4
+syn,150,Tomita6,1063,0,PSM-BF-tol,0.2,56.52,49.94,ok,1.6
+syn,150,Tomita6,1063,10,EDSM-tol,0,50.0,46.72,ok,0.6
+syn,150,Tomita6,1063,10,PSM-BF-tol,0.1,52.17,49.79,ok,1.7
+syn,150,Tomita6,1063,20,EDSM-tol,0,53.98,50.82,ok,0.4
+syn,150,Tomita6,1063,20,PSM-BF-tol,0.1,52.27,49.86,ok,1.4
+syn,150,Tomita6,1066,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita6,1066,0,PSM-BF-tol,0,54.35,50.29,ok,1.6
+syn,150,Tomita6,1066,10,EDSM-tol,0,56.44,49.03,ok,0.4
+syn,150,Tomita6,1066,10,PSM-BF-tol,0,51.7,49.98,ok,1.2
+syn,150,Tomita6,1066,20,EDSM-tol,0.1,54.36,50.07,ok,0.4
+syn,150,Tomita6,1066,20,PSM-BF-tol,0.2,56.63,49.9,ok,0.9
+syn,150,Tomita7,1061,0,EDSM-tol,0,100.0,99.43,ok,0.0
+syn,150,Tomita7,1061,0,PSM-BF-tol,0,100.0,99.43,ok,0.0
+syn,150,Tomita7,1061,10,EDSM-tol,0.2,85.04,99.43,ok,0.1
+syn,150,Tomita7,1061,10,PSM-BF-tol,0.05,82.58,75.62,ok,0.1
+syn,150,Tomita7,1061,20,EDSM-tol,0,60.42,56.15,ok,0.3
+syn,150,Tomita7,1061,20,PSM-BF-tol,0.2,78.22,86.38,ok,0.2
+syn,150,Tomita6,1067,0,EDSM-tol,0,56.52,49.49,ok,0.5
+syn,150,Tomita6,1067,0,PSM-BF-tol,0,45.65,49.79,ok,1.5
+syn,150,Tomita6,1067,10,EDSM-tol,0.2,60.42,48.16,ok,0.6
+syn,150,Tomita6,1067,10,PSM-BF-tol,0.1,55.87,49.6,ok,1.4
+syn,150,Tomita6,1067,20,EDSM-tol,0.2,50.0,49.51,ok,0.4
+syn,150,Tomita6,1067,20,PSM-BF-tol,0.2,60.87,49.78,ok,1.0
+syn,150,Tomita7,1060,0,EDSM-tol,0,100.0,99.43,ok,0.0
+syn,150,Tomita7,1060,0,PSM-BF-tol,0,100.0,99.43,ok,0.0
+syn,150,Tomita7,1060,10,EDSM-tol,0.2,91.3,83.47,ok,0.2
+syn,150,Tomita7,1060,10,PSM-BF-tol,0.2,80.43,72.92,ok,0.1
+syn,150,Tomita7,1060,20,EDSM-tol,0.2,56.52,55.66,ok,0.4
+syn,150,Tomita7,1060,20,PSM-BF-tol,0.2,60.87,69.45,ok,0.4
+syn,150,Tomita6,1065,0,EDSM-tol,0,47.83,49.65,ok,0.5
+syn,150,Tomita6,1065,0,PSM-BF-tol,0,58.7,50.34,ok,1.6
+syn,150,Tomita6,1065,10,EDSM-tol,0,49.81,49.77,ok,0.4
+syn,150,Tomita6,1065,10,PSM-BF-tol,0.05,58.19,50.27,ok,2.0
+syn,150,Tomita6,1065,20,EDSM-tol,0,50.0,49.68,ok,0.4
+syn,150,Tomita6,1065,20,PSM-BF-tol,0.2,67.39,50.24,ok,1.3
+syn,150,Tomita6,1068,0,EDSM-tol,0,54.35,49.66,ok,0.5
+syn,150,Tomita6,1068,0,PSM-BF-tol,0,56.52,49.88,ok,1.5
+syn,150,Tomita6,1068,10,EDSM-tol,0.2,45.65,48.79,ok,0.4
+syn,150,Tomita6,1068,10,PSM-BF-tol,0.2,58.7,47.68,ok,0.9
+syn,150,Tomita6,1068,20,EDSM-tol,0.2,54.73,50.16,ok,0.4
+syn,150,Tomita6,1068,20,PSM-BF-tol,0.2,58.14,46.78,ok,1.0
+syn,150,Tomita7,1063,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita7,1063,0,PSM-BF-tol,0,97.83,100.0,ok,0.0
+syn,150,Tomita7,1063,10,EDSM-tol,0.2,71.43,59.28,ok,0.2
+syn,150,Tomita7,1063,10,PSM-BF-tol,0.05,69.05,69.51,ok,0.4
+syn,150,Tomita7,1063,20,EDSM-tol,0.2,67.39,66.94,ok,0.3
+syn,150,Tomita7,1063,20,PSM-BF-tol,0.2,76.09,71.08,ok,0.4
+syn,150,Tomita7,1065,0,EDSM-tol,0.1,95.65,100.0,ok,0.1
+syn,150,Tomita7,1065,0,PSM-BF-tol,0.05,95.65,83.47,ok,0.1
+syn,150,Tomita7,1065,10,EDSM-tol,0.2,67.39,71.36,ok,0.2
+syn,150,Tomita7,1065,10,PSM-BF-tol,0.05,82.61,64.48,ok,0.4
+syn,150,Tomita7,1065,20,EDSM-tol,0.1,69.32,54.62,ok,0.4
+syn,150,Tomita7,1065,20,PSM-BF-tol,0.2,80.3,66.94,ok,0.4
+syn,150,Tomita7,1062,0,EDSM-tol,0,100.0,99.43,ok,0.0
+syn,150,Tomita7,1062,0,PSM-BF-tol,0,100.0,99.43,ok,0.0
+syn,150,Tomita7,1062,10,EDSM-tol,0,56.44,71.35,ok,0.4
+syn,150,Tomita7,1062,10,PSM-BF-tol,0,74.05,67.76,ok,0.5
+syn,150,Tomita7,1062,20,EDSM-tol,0.2,45.05,53.94,ok,0.4
+syn,150,Tomita7,1062,20,PSM-BF-tol,0.2,64.57,60.36,ok,0.7
+syn,150,Tomita7,1064,0,EDSM-tol,0,100.0,100.0,ok,0.1
+syn,150,Tomita7,1064,0,PSM-BF-tol,0,100.0,66.7,ok,0.3
+syn,150,Tomita7,1064,10,EDSM-tol,0.2,70.86,56.67,ok,0.3
+syn,150,Tomita7,1064,10,PSM-BF-tol,0.05,72.86,65.32,ok,0.5
+syn,150,Tomita7,1064,20,EDSM-tol,0,60.57,54.11,ok,0.5
+syn,150,Tomita7,1064,20,PSM-BF-tol,0.2,70.1,59.47,ok,0.5
+syn,150,Tomita7,1067,0,EDSM-tol,0,100.0,99.43,ok,0.0
+syn,150,Tomita7,1067,0,PSM-BF-tol,0,97.83,99.43,ok,0.0
+syn,150,Tomita7,1067,10,EDSM-tol,0,67.69,57.89,ok,0.4
+syn,150,Tomita7,1067,10,PSM-BF-tol,0.05,82.31,79.66,ok,0.2
+syn,150,Tomita7,1067,20,EDSM-tol,0.1,62.88,66.06,ok,0.3
+syn,150,Tomita7,1067,20,PSM-BF-tol,0,65.15,65.77,ok,0.7
+syn,150,Tomita7,1066,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita7,1066,0,PSM-BF-tol,0.2,93.48,90.36,ok,0.1
+syn,150,Tomita7,1066,10,EDSM-tol,0.2,86.93,62.59,ok,0.2
+syn,150,Tomita7,1066,10,PSM-BF-tol,0.1,78.41,77.44,ok,0.4
+syn,150,Tomita7,1066,20,EDSM-tol,0.2,58.33,59.34,ok,0.5
+syn,150,Tomita7,1066,20,PSM-BF-tol,0.2,67.23,68.94,ok,0.4
+syn,150,Tomita6,1069,0,EDSM-tol,0.2,63.04,49.52,ok,0.4
+syn,150,Tomita6,1069,0,PSM-BF-tol,0,65.22,50.84,ok,1.0
+syn,150,Tomita6,1069,10,EDSM-tol,0.2,48.67,50.74,ok,0.4
+syn,150,Tomita6,1069,10,PSM-BF-tol,0.05,54.57,49.65,ok,1.1
+syn,150,Tomita6,1069,20,EDSM-tol,0,53.05,49.98,ok,0.4
+syn,150,Tomita6,1069,20,PSM-BF-tol,0,59.33,49.97,ok,1.6
+syn,150,RandomDFA n=4,36110,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,150,RandomDFA n=4,36110,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,RandomDFA n=4,36110,10,EDSM-tol,0.2,84.78,84.95,ok,0.1
+syn,150,RandomDFA n=4,36110,10,PSM-BF-tol,0.05,69.57,63.9,ok,0.4
+syn,150,RandomDFA n=4,36110,20,EDSM-tol,0.2,77.88,70.91,ok,0.1
+syn,150,RandomDFA n=4,36110,20,PSM-BF-tol,0.2,64.62,62.13,ok,0.5
+syn,150,Tomita7,1068,0,EDSM-tol,0,86.96,100.0,ok,0.1
+syn,150,Tomita7,1068,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,Tomita7,1068,10,EDSM-tol,0.2,71.43,100.0,ok,0.2
+syn,150,Tomita7,1068,10,PSM-BF-tol,0.1,91.07,89.7,ok,0.1
+syn,150,Tomita7,1068,20,EDSM-tol,0.1,65.81,59.71,ok,0.3
+syn,150,Tomita7,1068,20,PSM-BF-tol,0.1,64.95,64.45,ok,0.7
+syn,150,Tomita7,1069,0,EDSM-tol,0,100.0,99.42,ok,0.0
+syn,150,Tomita7,1069,0,PSM-BF-tol,0,100.0,95.67,ok,0.0
+syn,150,Tomita7,1069,10,EDSM-tol,0.1,65.22,67.45,ok,0.3
+syn,150,Tomita7,1069,10,PSM-BF-tol,0.2,89.13,82.89,ok,0.2
+syn,150,Tomita7,1069,20,EDSM-tol,0.2,60.95,63.58,ok,0.3
+syn,150,Tomita7,1069,20,PSM-BF-tol,0,71.71,56.29,ok,0.8
+syn,150,RandomDFA n=4,36123,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,150,RandomDFA n=4,36123,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,RandomDFA n=4,36123,10,EDSM-tol,0.2,97.73,100.0,ok,0.0
+syn,150,RandomDFA n=4,36123,10,PSM-BF-tol,0.2,91.48,89.42,ok,0.1
+syn,150,RandomDFA n=4,36123,20,EDSM-tol,0.2,78.26,75.07,ok,0.1
+syn,150,RandomDFA n=4,36123,20,PSM-BF-tol,0.1,80.43,70.5,ok,0.6
+syn,150,RandomDFA n=4,36111,0,EDSM-tol,0,95.65,97.76,ok,0.0
+syn,150,RandomDFA n=4,36111,0,PSM-BF-tol,0,100.0,99.76,ok,0.1
+syn,150,RandomDFA n=4,36111,10,EDSM-tol,0.2,80.48,74.91,ok,0.1
+syn,150,RandomDFA n=4,36111,10,PSM-BF-tol,0.2,67.33,64.05,ok,0.4
+syn,150,RandomDFA n=4,36111,20,EDSM-tol,0,73.33,60.6,ok,0.3
+syn,150,RandomDFA n=4,36111,20,PSM-BF-tol,0,63.43,58.62,ok,0.9
+syn,150,RandomDFA n=4,36119,0,EDSM-tol,0.1,100.0,99.07,ok,0.0
+syn,150,RandomDFA n=4,36119,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,RandomDFA n=4,36119,10,EDSM-tol,0.2,79.17,75.37,ok,0.1
+syn,150,RandomDFA n=4,36119,10,PSM-BF-tol,0,79.55,80.47,ok,0.2
+syn,150,RandomDFA n=4,36119,20,EDSM-tol,0.2,70.27,56.97,ok,0.2
+syn,150,RandomDFA n=4,36119,20,PSM-BF-tol,0.05,67.61,76.6,ok,0.6
+syn,150,RandomDFA n=4,36116,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,150,RandomDFA n=4,36116,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,RandomDFA n=4,36116,10,EDSM-tol,0.1,68.57,72.72,ok,0.1
+syn,150,RandomDFA n=4,36116,10,PSM-BF-tol,0,65.33,63.37,ok,0.5
+syn,150,RandomDFA n=4,36116,20,EDSM-tol,0,51.43,59.9,ok,0.2
+syn,150,RandomDFA n=4,36116,20,PSM-BF-tol,0.1,65.33,58.49,ok,0.6
+syn,150,RandomDFA n=4,36120,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,150,RandomDFA n=4,36120,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,RandomDFA n=4,36120,10,EDSM-tol,0.2,84.28,87.53,ok,0.1
+syn,150,RandomDFA n=4,36120,10,PSM-BF-tol,0,82.58,73.5,ok,0.2
+syn,150,RandomDFA n=4,36120,20,EDSM-tol,0,73.91,73.67,ok,0.2
+syn,150,RandomDFA n=4,36120,20,PSM-BF-tol,0,71.74,60.44,ok,0.7
+syn,150,RandomDFA n=4,36115,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,150,RandomDFA n=4,36115,0,PSM-BF-tol,0,89.13,100.0,ok,0.2
+syn,150,RandomDFA n=4,36115,10,EDSM-tol,0.2,75.76,87.27,ok,0.1
+syn,150,RandomDFA n=4,36115,10,PSM-BF-tol,0.1,65.34,64.65,ok,0.8
+syn,150,RandomDFA n=4,36115,20,EDSM-tol,0.2,69.4,74.01,ok,0.2
+syn,150,RandomDFA n=4,36115,20,PSM-BF-tol,0.05,65.69,60.01,ok,0.7
+syn,150,RandomDFA n=4,36124,0,EDSM-tol,0,100.0,99.94,ok,0.0
+syn,150,RandomDFA n=4,36124,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,RandomDFA n=4,36124,10,EDSM-tol,0.1,80.49,96.71,ok,0.1
+syn,150,RandomDFA n=4,36124,10,PSM-BF-tol,0.2,73.48,76.56,ok,0.4
+syn,150,RandomDFA n=4,36124,20,EDSM-tol,0.2,76.09,90.83,ok,0.1
+syn,150,RandomDFA n=4,36124,20,PSM-BF-tol,0.2,65.22,69.75,ok,0.4
+syn,150,RandomDFA n=4,36127,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,150,RandomDFA n=4,36127,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,150,RandomDFA n=4,36127,10,EDSM-tol,0.2,89.13,83.06,ok,0.1
+syn,150,RandomDFA n=4,36127,10,PSM-BF-tol,0.1,71.74,72.07,ok,0.3
+syn,150,RandomDFA n=4,36127,20,EDSM-tol,0,45.58,58.26,ok,0.3
+syn,150,RandomDFA n=4,36127,20,PSM-BF-tol,0.1,67.69,58.22,ok,0.7
+syn,150,RandomDFA n=4,36125,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,150,RandomDFA n=4,36125,0,PSM-BF-tol,0,97.83,100.0,ok,0.2
+syn,150,RandomDFA n=4,36125,10,EDSM-tol,0.1,84.78,80.41,ok,0.1
+syn,150,RandomDFA n=4,36125,10,PSM-BF-tol,0,63.04,67.64,ok,0.6
+syn,150,RandomDFA n=4,36125,20,EDSM-tol,0.2,83.04,93.54,ok,0.1
+syn,150,RandomDFA n=4,36125,20,PSM-BF-tol,0,64.88,61.08,ok,1.0
+syn,150,RandomDFA n=8,72151,0,EDSM-tol,0,100.0,100.0,ok,0.1
+syn,150,RandomDFA n=8,72151,0,PSM-BF-tol,0,69.57,100.0,ok,0.4
+syn,150,RandomDFA n=8,72151,10,EDSM-tol,0,67.39,67.09,ok,0.2
+syn,150,RandomDFA n=8,72151,10,PSM-BF-tol,0.05,65.22,61.6,ok,0.8
+syn,150,RandomDFA n=8,72151,20,EDSM-tol,0,55.0,62.35,ok,0.3
+syn,150,RandomDFA n=8,72151,20,PSM-BF-tol,0.2,70.19,58.06,ok,0.9
+syn,150,RandomDFA n=8,72155,0,EDSM-tol,0,95.65,95.67,ok,0.0
+syn,150,RandomDFA n=8,72155,0,PSM-BF-tol,0,93.48,98.12,ok,0.1
+syn,150,RandomDFA n=8,72155,10,EDSM-tol,0.2,89.13,97.48,ok,0.1
+syn,150,RandomDFA n=8,72155,10,PSM-BF-tol,0.1,80.43,74.9,ok,0.3
+syn,150,RandomDFA n=8,72155,20,EDSM-tol,0.2,63.64,88.08,ok,0.2
+syn,150,RandomDFA n=8,72155,20,PSM-BF-tol,0.1,65.91,58.27,ok,1.1
+syn,150,RandomDFA n=8,72149,0,EDSM-tol,0,86.96,67.28,ok,0.1
+syn,150,RandomDFA n=8,72149,0,PSM-BF-tol,0.2,67.39,61.51,ok,0.7
+syn,150,RandomDFA n=8,72149,10,EDSM-tol,0,47.83,67.91,ok,0.4
+syn,150,RandomDFA n=8,72149,10,PSM-BF-tol,0.1,60.87,64.07,ok,0.8
+syn,150,RandomDFA n=8,72149,20,EDSM-tol,0,47.83,56.05,ok,0.4
+syn,150,RandomDFA n=8,72149,20,PSM-BF-tol,0.2,56.52,54.75,ok,1.0
+syn,150,RandomDFA n=8,72153,0,EDSM-tol,0,82.61,100.0,ok,0.1
+syn,150,RandomDFA n=8,72153,0,PSM-BF-tol,0.05,73.91,55.35,ok,0.5
+syn,150,RandomDFA n=8,72153,10,EDSM-tol,0.1,65.34,59.77,ok,0.2
+syn,150,RandomDFA n=8,72153,10,PSM-BF-tol,0.05,71.59,51.28,ok,0.9
+syn,150,RandomDFA n=8,72153,20,EDSM-tol,0.2,58.71,50.3,ok,0.3
+syn,150,RandomDFA n=8,72153,20,PSM-BF-tol,0.1,62.88,51.02,ok,1.1
+syn,150,RandomDFA n=8,72158,0,EDSM-tol,0,86.96,88.68,ok,0.1
+syn,150,RandomDFA n=8,72158,0,PSM-BF-tol,0,82.61,85.67,ok,0.2
+syn,150,RandomDFA n=8,72158,10,EDSM-tol,0.1,80.87,74.88,ok,0.2
+syn,150,RandomDFA n=8,72158,10,PSM-BF-tol,0.2,82.58,78.69,ok,0.4
+syn,150,RandomDFA n=8,72158,20,EDSM-tol,0.2,70.45,58.34,ok,0.3
+syn,150,RandomDFA n=8,72158,20,PSM-BF-tol,0.2,65.53,70.0,ok,0.7
+syn,150,RandomDFA n=8,72156,0,EDSM-tol,0.1,95.65,100.0,ok,0.1
+syn,150,RandomDFA n=8,72156,0,PSM-BF-tol,0.05,63.04,63.46,ok,0.5
+syn,150,RandomDFA n=8,72156,10,EDSM-tol,0.1,67.39,55.94,ok,0.3
+syn,150,RandomDFA n=8,72156,10,PSM-BF-tol,0,65.22,59.46,ok,0.9
+syn,150,RandomDFA n=8,72156,20,EDSM-tol,0.2,50.0,60.38,ok,0.3
+syn,150,RandomDFA n=8,72156,20,PSM-BF-tol,0.2,65.15,54.22,ok,0.7
+syn,150,RandomDFA n=8,72160,0,EDSM-tol,0.1,89.13,87.54,ok,0.1
+syn,150,RandomDFA n=8,72160,0,PSM-BF-tol,0,84.78,83.61,ok,0.2
+syn,150,RandomDFA n=8,72160,10,EDSM-tol,0.2,91.3,76.48,ok,0.1
+syn,150,RandomDFA n=8,72160,10,PSM-BF-tol,0.05,82.61,73.6,ok,0.5
+syn,150,RandomDFA n=8,72160,20,EDSM-tol,0,61.17,64.8,ok,0.3
+syn,150,RandomDFA n=8,72160,20,PSM-BF-tol,0.1,56.25,59.24,ok,0.8
+syn,150,RandomDFA n=8,72161,0,EDSM-tol,0,95.65,97.55,ok,0.0
+syn,150,RandomDFA n=8,72161,0,PSM-BF-tol,0.1,95.65,86.85,ok,0.1
+syn,150,RandomDFA n=8,72161,10,EDSM-tol,0.2,73.91,88.63,ok,0.2
+syn,150,RandomDFA n=8,72161,10,PSM-BF-tol,0.05,82.61,80.0,ok,0.7
+syn,150,RandomDFA n=8,72161,20,EDSM-tol,0.2,65.22,61.74,ok,0.3
+syn,150,RandomDFA n=8,72161,20,PSM-BF-tol,0.05,65.22,67.8,ok,1.0
+syn,150,RandomDFA n=8,72165,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,150,RandomDFA n=8,72165,0,PSM-BF-tol,0,100.0,100.0,ok,0.1
+syn,150,RandomDFA n=8,72165,10,EDSM-tol,0,72.16,60.14,ok,0.3
+syn,150,RandomDFA n=8,72165,10,PSM-BF-tol,0.2,69.32,65.42,ok,0.6
+syn,150,RandomDFA n=8,72165,20,EDSM-tol,0,63.39,59.07,ok,0.3
+syn,150,RandomDFA n=8,72165,20,PSM-BF-tol,0,69.05,59.19,ok,1.1
+syn,150,RandomDFA n=8,72168,0,EDSM-tol,0,100.0,100.0,ok,0.1
+syn,150,RandomDFA n=8,72168,0,PSM-BF-tol,0,67.39,60.48,ok,0.6
+syn,150,RandomDFA n=8,72168,10,EDSM-tol,0,60.87,55.41,ok,0.5
+syn,150,RandomDFA n=8,72168,10,PSM-BF-tol,0.2,65.22,51.19,ok,1.0
+syn,150,RandomDFA n=8,72168,20,EDSM-tol,0,52.12,60.17,ok,0.4
+syn,150,RandomDFA n=8,72168,20,PSM-BF-tol,0.05,64.42,58.25,ok,1.4
+syn,150,RandomDFA n=12,108222,0,EDSM-tol,0,78.26,100.0,ok,0.2
+syn,150,RandomDFA n=12,108222,0,PSM-BF-tol,0.2,63.04,63.33,ok,0.9
+syn,150,RandomDFA n=12,108222,10,EDSM-tol,0.2,54.35,63.52,ok,0.4
+syn,150,RandomDFA n=12,108222,10,PSM-BF-tol,0,58.7,55.18,ok,1.0
+syn,150,RandomDFA n=12,108222,20,EDSM-tol,0,46.29,53.19,ok,0.4
+syn,150,RandomDFA n=12,108222,20,PSM-BF-tol,0.1,54.95,57.46,ok,0.7
+syn,150,RandomDFA n=12,108220,0,EDSM-tol,0.1,60.87,72.67,ok,0.3
+syn,150,RandomDFA n=12,108220,0,PSM-BF-tol,0,63.04,69.55,ok,0.7
+syn,150,RandomDFA n=12,108220,10,EDSM-tol,0.2,60.42,52.92,ok,0.4
+syn,150,RandomDFA n=12,108220,10,PSM-BF-tol,0,65.53,55.16,ok,1.3
+syn,150,RandomDFA n=12,108220,20,EDSM-tol,0,50.0,53.49,ok,0.5
+syn,150,RandomDFA n=12,108220,20,PSM-BF-tol,0.1,58.7,56.13,ok,0.9
+syn,150,RandomDFA n=12,108224,0,EDSM-tol,0,91.3,100.0,ok,0.2
+syn,150,RandomDFA n=12,108224,0,PSM-BF-tol,0,71.74,59.56,ok,1.0
+syn,150,RandomDFA n=12,108224,10,EDSM-tol,0.2,65.72,62.38,ok,0.3
+syn,150,RandomDFA n=12,108224,10,PSM-BF-tol,0.05,69.7,57.58,ok,0.9
+syn,150,RandomDFA n=12,108224,20,EDSM-tol,0.2,65.22,62.38,ok,0.4
+syn,150,RandomDFA n=12,108224,20,PSM-BF-tol,0,58.7,50.27,ok,1.4
+syn,150,RandomDFA n=12,108228,0,EDSM-tol,0,73.91,92.49,ok,0.2
+syn,150,RandomDFA n=12,108228,0,PSM-BF-tol,0.05,56.52,58.37,ok,0.7
+syn,150,RandomDFA n=12,108228,10,EDSM-tol,0,56.25,62.66,ok,0.3
+syn,150,RandomDFA n=12,108228,10,PSM-BF-tol,0.1,62.69,55.03,ok,0.7
+syn,150,RandomDFA n=12,108228,20,EDSM-tol,0.2,52.17,53.91,ok,0.4
+syn,150,RandomDFA n=12,108228,20,PSM-BF-tol,0.05,56.52,53.68,ok,0.8
+syn,150,RandomDFA n=12,108226,0,EDSM-tol,0,76.09,67.37,ok,0.3
+syn,150,RandomDFA n=12,108226,0,PSM-BF-tol,0,71.74,63.79,ok,1.0
+syn,150,RandomDFA n=12,108226,10,EDSM-tol,0.1,47.92,60.29,ok,0.3
+syn,150,RandomDFA n=12,108226,10,PSM-BF-tol,0,61.17,54.6,ok,1.3
+syn,150,RandomDFA n=12,108226,20,EDSM-tol,0.2,60.87,60.04,ok,0.4
+syn,150,RandomDFA n=12,108226,20,PSM-BF-tol,0.2,60.87,51.9,ok,1.1
+syn,300,Tomita1,1060,0,EDSM-tol,0,83.33,79.86,ok,0.0
+syn,300,Tomita1,1060,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita1,1060,10,EDSM-tol,0,58.33,79.49,ok,0.0
+syn,300,Tomita1,1060,10,PSM-BF-tol,0,83.33,78.54,ok,0.0
+syn,300,Tomita1,1060,20,EDSM-tol,0,33.33,64.12,ok,0.0
+syn,300,Tomita1,1060,20,PSM-BF-tol,0,75.0,81.66,ok,0.0
+syn,300,Tomita1,1061,0,EDSM-tol,0,100.0,96.36,ok,0.0
+syn,300,Tomita1,1061,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita1,1061,10,EDSM-tol,0,100.0,81.96,ok,0.0
+syn,300,Tomita1,1061,10,PSM-BF-tol,0,100.0,83.34,ok,0.0
+syn,300,Tomita1,1061,20,EDSM-tol,0,50.0,48.11,ok,0.0
+syn,300,Tomita1,1061,20,PSM-BF-tol,0,100.0,75.0,ok,0.0
+syn,300,Tomita1,1062,0,EDSM-tol,0,83.33,96.35,ok,0.0
+syn,300,Tomita1,1062,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita1,1062,10,EDSM-tol,0,75.0,37.12,ok,0.0
+syn,300,Tomita1,1062,10,PSM-BF-tol,0,83.33,50.0,ok,0.0
+syn,300,Tomita1,1062,20,EDSM-tol,0,66.67,37.18,ok,0.0
+syn,300,Tomita1,1062,20,PSM-BF-tol,0,66.67,57.21,ok,0.0
+syn,300,Tomita1,1063,0,EDSM-tol,0,83.33,91.33,ok,0.0
+syn,300,Tomita1,1063,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita1,1063,10,EDSM-tol,0,75.0,72.38,ok,0.0
+syn,300,Tomita1,1063,10,PSM-BF-tol,0.2,100.0,100.0,ok,0.0
+syn,300,Tomita1,1063,20,EDSM-tol,0,83.33,61.39,ok,0.0
+syn,300,Tomita1,1063,20,PSM-BF-tol,0,100.0,73.84,ok,0.0
+syn,300,Tomita1,1064,0,EDSM-tol,0,66.67,87.66,ok,0.0
+syn,300,Tomita1,1064,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita1,1064,10,EDSM-tol,0,66.67,90.18,ok,0.0
+syn,300,Tomita1,1064,10,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita1,1064,20,EDSM-tol,0,66.67,90.18,ok,0.0
+syn,300,Tomita1,1064,20,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita1,1065,0,EDSM-tol,0,66.67,100.0,ok,0.0
+syn,300,Tomita1,1065,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita1,1065,10,EDSM-tol,0,41.67,85.75,ok,0.0
+syn,300,Tomita1,1065,10,PSM-BF-tol,0,100.0,91.67,ok,0.0
+syn,300,Tomita1,1065,20,EDSM-tol,0,41.67,64.01,ok,0.0
+syn,300,Tomita1,1065,20,PSM-BF-tol,0,75.0,86.07,ok,0.0
+syn,300,Tomita1,1066,0,EDSM-tol,0,100.0,79.94,ok,0.0
+syn,300,Tomita1,1066,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita1,1066,10,EDSM-tol,0,33.33,70.69,ok,0.0
+syn,300,Tomita1,1066,10,PSM-BF-tol,0,66.67,90.21,ok,0.0
+syn,300,Tomita1,1066,20,EDSM-tol,0,33.33,57.63,ok,0.0
+syn,300,Tomita1,1066,20,PSM-BF-tol,0,83.33,89.84,ok,0.0
+syn,300,Tomita1,1067,0,EDSM-tol,0,83.33,91.33,ok,0.0
+syn,300,Tomita1,1067,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita1,1067,10,EDSM-tol,0,58.33,82.72,ok,0.0
+syn,300,Tomita1,1067,10,PSM-BF-tol,0.2,100.0,100.0,ok,0.0
+syn,300,Tomita1,1067,20,EDSM-tol,0,0.0,66.72,ok,0.0
+syn,300,Tomita1,1067,20,PSM-BF-tol,0,83.33,57.04,ok,0.0
+syn,300,Tomita1,1068,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita1,1068,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita1,1068,10,EDSM-tol,0,41.67,42.1,ok,0.0
+syn,300,Tomita1,1068,10,PSM-BF-tol,0.2,66.67,64.98,ok,0.0
+syn,300,Tomita1,1068,20,EDSM-tol,0,75.0,49.66,ok,0.0
+syn,300,Tomita1,1068,20,PSM-BF-tol,0,33.33,60.76,ok,0.0
+syn,300,Tomita1,1069,0,EDSM-tol,0,66.67,78.58,ok,0.0
+syn,300,Tomita1,1069,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita1,1069,10,EDSM-tol,0,100.0,73.82,ok,0.0
+syn,300,Tomita1,1069,10,PSM-BF-tol,0,83.33,83.14,ok,0.0
+syn,300,Tomita1,1069,20,EDSM-tol,0,66.67,75.03,ok,0.0
+syn,300,Tomita1,1069,20,PSM-BF-tol,0,83.33,85.76,ok,0.0
+syn,300,Tomita2,1060,0,EDSM-tol,0,0.0,85.46,ok,0.0
+syn,300,Tomita2,1060,0,PSM-BF-tol,0,100.0,99.78,ok,0.0
+syn,300,Tomita2,1060,10,EDSM-tol,0,100.0,83.36,ok,0.0
+syn,300,Tomita2,1060,10,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,300,Tomita2,1060,20,EDSM-tol,0,50.0,95.86,ok,0.0
+syn,300,Tomita2,1060,20,PSM-BF-tol,0,50.0,96.39,ok,0.0
+syn,300,Tomita2,1061,0,EDSM-tol,0,50.0,97.74,ok,0.0
+syn,300,Tomita2,1061,0,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,300,Tomita2,1061,10,EDSM-tol,0,100.0,97.74,ok,0.0
+syn,300,Tomita2,1061,10,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,300,Tomita2,1061,20,EDSM-tol,0,100.0,97.74,ok,0.0
+syn,300,Tomita2,1061,20,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,300,Tomita2,1062,0,EDSM-tol,0,50.0,87.52,ok,0.0
+syn,300,Tomita2,1062,0,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,300,Tomita2,1062,10,EDSM-tol,0,50.0,87.52,ok,0.0
+syn,300,Tomita2,1062,10,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,300,Tomita2,1062,20,EDSM-tol,0,25.0,64.44,ok,0.0
+syn,300,Tomita2,1062,20,PSM-BF-tol,0,50.0,49.6,ok,0.0
+syn,300,Tomita2,1063,0,EDSM-tol,0,100.0,83.36,ok,0.0
+syn,300,Tomita2,1063,0,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,300,Tomita2,1063,10,EDSM-tol,0,100.0,83.36,ok,0.0
+syn,300,Tomita2,1063,10,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,300,Tomita2,1063,20,EDSM-tol,0,100.0,83.36,ok,0.0
+syn,300,Tomita2,1063,20,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,300,Tomita2,1064,0,EDSM-tol,0,100.0,87.52,ok,0.0
+syn,300,Tomita2,1064,0,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,300,Tomita2,1064,10,EDSM-tol,0,75.0,47.2,ok,0.0
+syn,300,Tomita2,1064,10,PSM-BF-tol,0,50.0,96.39,ok,0.0
+syn,300,Tomita2,1064,20,EDSM-tol,0,50.0,32.24,ok,0.0
+syn,300,Tomita2,1064,20,PSM-BF-tol,0,50.0,49.88,ok,0.0
+syn,300,Tomita2,1065,0,EDSM-tol,0,50.0,89.41,ok,0.0
+syn,300,Tomita2,1065,0,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,300,Tomita2,1065,10,EDSM-tol,0,75.0,41.66,ok,0.0
+syn,300,Tomita2,1065,10,PSM-BF-tol,0,100.0,65.9,ok,0.0
+syn,300,Tomita2,1065,20,EDSM-tol,0,100.0,33.29,ok,0.0
+syn,300,Tomita2,1065,20,PSM-BF-tol,0,100.0,96.39,ok,0.0
+syn,300,Tomita2,1066,0,EDSM-tol,0,100.0,85.74,ok,0.0
+syn,300,Tomita2,1066,0,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,300,Tomita2,1066,10,EDSM-tol,0,50.0,85.74,ok,0.0
+syn,300,Tomita2,1066,10,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,300,Tomita2,1066,20,EDSM-tol,0,100.0,85.74,ok,0.0
+syn,300,Tomita2,1066,20,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,300,Tomita2,1067,0,EDSM-tol,0,100.0,87.33,ok,0.0
+syn,300,Tomita2,1067,0,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,300,Tomita2,1067,10,EDSM-tol,0,75.0,95.12,ok,0.0
+syn,300,Tomita2,1067,10,PSM-BF-tol,0,75.0,96.39,ok,0.0
+syn,300,Tomita2,1067,20,EDSM-tol,0,100.0,93.29,ok,0.0
+syn,300,Tomita2,1067,20,PSM-BF-tol,0,75.0,97.49,ok,0.0
+syn,300,Tomita2,1068,0,EDSM-tol,0,50.0,86.66,ok,0.0
+syn,300,Tomita2,1068,0,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,300,Tomita2,1068,10,EDSM-tol,0,100.0,86.66,ok,0.0
+syn,300,Tomita2,1068,10,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,300,Tomita2,1068,20,EDSM-tol,0,50.0,75.02,ok,0.0
+syn,300,Tomita2,1068,20,PSM-BF-tol,0,50.0,75.02,ok,0.0
+syn,300,Tomita2,1069,0,EDSM-tol,0,100.0,85.74,ok,0.0
+syn,300,Tomita2,1069,0,PSM-BF-tol,0,100.0,97.74,ok,0.0
+syn,300,Tomita2,1069,10,EDSM-tol,0,100.0,83.36,ok,0.0
+syn,300,Tomita2,1069,10,PSM-BF-tol,0,75.0,75.02,ok,0.0
+syn,300,Tomita2,1069,20,EDSM-tol,0,50.0,66.07,ok,0.0
+syn,300,Tomita2,1069,20,PSM-BF-tol,0,25.0,60.02,ok,0.0
+syn,150,RandomDFA n=12,108229,0,EDSM-tol,0.2,60.87,71.33,ok,0.2
+syn,150,RandomDFA n=12,108229,0,PSM-BF-tol,0.2,67.39,66.86,ok,1.0
+syn,150,RandomDFA n=12,108229,10,EDSM-tol,0.2,56.25,54.06,ok,0.3
+syn,150,RandomDFA n=12,108229,10,PSM-BF-tol,0.2,59.09,61.05,ok,0.8
+syn,150,RandomDFA n=12,108229,20,EDSM-tol,0,58.71,56.41,ok,0.4
+syn,150,RandomDFA n=12,108229,20,PSM-BF-tol,0,64.2,53.54,ok,1.4
+syn,150,RandomDFA n=12,108246,0,EDSM-tol,0,71.74,64.13,ok,0.3
+syn,150,RandomDFA n=12,108246,0,PSM-BF-tol,0.2,73.91,63.6,ok,0.6
+syn,150,RandomDFA n=12,108246,10,EDSM-tol,0.2,60.87,67.96,ok,0.3
+syn,150,RandomDFA n=12,108246,10,PSM-BF-tol,0.05,60.87,61.75,ok,0.8
+syn,150,RandomDFA n=12,108246,20,EDSM-tol,0.2,58.7,54.02,ok,0.3
+syn,150,RandomDFA n=12,108246,20,PSM-BF-tol,0.1,56.52,58.66,ok,0.9
+syn,150,RandomDFA n=12,108248,0,EDSM-tol,0.2,63.04,72.98,ok,0.2
+syn,150,RandomDFA n=12,108248,0,PSM-BF-tol,0.05,58.7,57.8,ok,0.8
+syn,150,RandomDFA n=12,108248,10,EDSM-tol,0.2,67.39,76.16,ok,0.2
+syn,150,RandomDFA n=12,108248,10,PSM-BF-tol,0,69.57,64.64,ok,0.7
+syn,150,RandomDFA n=12,108248,20,EDSM-tol,0,54.35,47.9,ok,0.4
+syn,150,RandomDFA n=12,108248,20,PSM-BF-tol,0,54.35,52.04,ok,0.9
+syn,150,RandomDFA n=12,108245,0,EDSM-tol,0,54.35,60.49,ok,0.4
+syn,150,RandomDFA n=12,108245,0,PSM-BF-tol,0.2,56.52,51.96,ok,1.0
+syn,150,RandomDFA n=12,108245,10,EDSM-tol,0,63.83,54.95,ok,0.5
+syn,150,RandomDFA n=12,108245,10,PSM-BF-tol,0,60.61,51.14,ok,1.4
+syn,150,RandomDFA n=12,108245,20,EDSM-tol,0.2,52.65,51.94,ok,0.4
+syn,150,RandomDFA n=12,108245,20,PSM-BF-tol,0.1,54.17,50.76,ok,1.2
+syn,150,RandomDFA n=12,108244,0,EDSM-tol,0.2,58.7,58.04,ok,0.2
+syn,150,RandomDFA n=12,108244,0,PSM-BF-tol,0.1,58.7,55.15,ok,1.2
+syn,150,RandomDFA n=12,108244,10,EDSM-tol,0,52.27,55.42,ok,0.4
+syn,150,RandomDFA n=12,108244,10,PSM-BF-tol,0.1,54.55,54.56,ok,0.9
+syn,150,RandomDFA n=12,108244,20,EDSM-tol,0.2,54.36,53.8,ok,0.4
+syn,150,RandomDFA n=12,108244,20,PSM-BF-tol,0.05,58.71,54.73,ok,2.2
+syn,300,Tomita3,1061,0,EDSM-tol,0,100.0,100.0,ok,0.1
+syn,300,Tomita3,1061,0,PSM-BF-tol,0,100.0,99.73,ok,0.0
+syn,300,Tomita3,1061,10,EDSM-tol,0.2,88.44,97.14,ok,0.8
+syn,300,Tomita3,1061,10,PSM-BF-tol,0.05,69.73,76.92,ok,4.3
+syn,300,Tomita3,1061,20,EDSM-tol,0,56.03,54.19,ok,2.1
+syn,300,Tomita3,1061,20,PSM-BF-tol,0.2,70.39,83.91,ok,4.4
+syn,300,Tomita3,1065,0,EDSM-tol,0,100.0,83.5,ok,0.3
+syn,300,Tomita3,1065,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita3,1065,10,EDSM-tol,0.2,79.13,100.0,ok,1.0
+syn,300,Tomita3,1065,10,PSM-BF-tol,0.2,79.13,86.24,ok,2.7
+syn,300,Tomita3,1065,20,EDSM-tol,0.2,69.69,80.08,ok,1.4
+syn,300,Tomita3,1065,20,PSM-BF-tol,0.1,61.36,68.47,ok,6.4
+syn,300,Tomita3,1060,0,EDSM-tol,0,100.0,100.0,ok,0.1
+syn,300,Tomita3,1060,0,PSM-BF-tol,0,100.0,100.0,ok,0.3
+syn,300,Tomita3,1060,10,EDSM-tol,0.2,82.61,98.77,ok,1.3
+syn,300,Tomita3,1060,10,PSM-BF-tol,0.05,58.24,55.23,ok,5.4
+syn,300,Tomita3,1060,20,EDSM-tol,0,58.07,55.96,ok,1.8
+syn,300,Tomita3,1060,20,PSM-BF-tol,0.05,57.2,51.51,ok,5.9
+syn,300,Tomita3,1062,0,EDSM-tol,0.05,86.67,81.31,ok,0.6
+syn,300,Tomita3,1062,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita3,1062,10,EDSM-tol,0.2,58.21,71.4,ok,1.2
+syn,300,Tomita3,1062,10,PSM-BF-tol,0.1,73.55,85.39,ok,1.1
+syn,300,Tomita3,1062,20,EDSM-tol,0,53.86,53.16,ok,2.1
+syn,300,Tomita3,1062,20,PSM-BF-tol,0,60.48,56.64,ok,9.0
+syn,300,Tomita3,1064,0,EDSM-tol,0,100.0,100.0,ok,0.1
+syn,300,Tomita3,1064,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita3,1064,10,EDSM-tol,0.2,91.26,83.0,ok,1.0
+syn,300,Tomita3,1064,10,PSM-BF-tol,0.1,85.72,58.39,ok,3.9
+syn,300,Tomita3,1064,20,EDSM-tol,0.1,61.17,54.53,ok,1.8
+syn,300,Tomita3,1064,20,PSM-BF-tol,0.2,61.24,49.88,ok,8.0
+syn,300,Tomita3,1063,0,EDSM-tol,0,100.0,100.0,ok,0.1
+syn,300,Tomita3,1063,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita3,1063,10,EDSM-tol,0,54.44,55.0,ok,2.0
+syn,300,Tomita3,1063,10,PSM-BF-tol,0,60.0,54.96,ok,9.3
+syn,300,Tomita3,1063,20,EDSM-tol,0,50.97,51.95,ok,2.1
+syn,300,Tomita3,1063,20,PSM-BF-tol,0.2,72.61,61.68,ok,5.6
+syn,300,Tomita3,1067,0,EDSM-tol,0,100.0,100.0,ok,0.1
+syn,300,Tomita3,1067,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita3,1067,10,EDSM-tol,0.2,89.01,100.0,ok,0.9
+syn,300,Tomita3,1067,10,PSM-BF-tol,0.2,74.83,52.88,ok,3.4
+syn,300,Tomita3,1067,20,EDSM-tol,0.1,53.51,66.37,ok,1.8
+syn,300,Tomita3,1067,20,PSM-BF-tol,0.2,79.8,59.42,ok,4.0
+syn,300,Tomita3,1068,0,EDSM-tol,0.2,91.11,73.93,ok,0.9
+syn,300,Tomita3,1068,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita3,1068,10,EDSM-tol,0.1,59.86,61.65,ok,1.4
+syn,300,Tomita3,1068,10,PSM-BF-tol,0.1,79.42,81.43,ok,2.7
+syn,300,Tomita3,1068,20,EDSM-tol,0.1,56.4,66.95,ok,1.9
+syn,300,Tomita3,1068,20,PSM-BF-tol,0.2,68.9,81.82,ok,4.5
+syn,300,Tomita3,1066,0,EDSM-tol,0,100.0,100.0,ok,0.1
+syn,300,Tomita3,1066,0,PSM-BF-tol,0,100.0,79.52,ok,0.6
+syn,300,Tomita3,1066,10,EDSM-tol,0.2,72.82,63.14,ok,1.5
+syn,300,Tomita3,1066,10,PSM-BF-tol,0.2,68.28,66.14,ok,5.1
+syn,300,Tomita3,1066,20,EDSM-tol,0,55.56,56.98,ok,2.2
+syn,300,Tomita3,1066,20,PSM-BF-tol,0.2,63.3,66.81,ok,4.1
+syn,300,Tomita3,1069,0,EDSM-tol,0,100.0,100.0,ok,0.1
+syn,300,Tomita3,1069,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita3,1069,10,EDSM-tol,0.2,94.56,88.06,ok,0.9
+syn,300,Tomita3,1069,10,PSM-BF-tol,0.2,86.39,87.04,ok,1.9
+syn,300,Tomita3,1069,20,EDSM-tol,0.2,64.64,61.65,ok,1.3
+syn,300,Tomita3,1069,20,PSM-BF-tol,0,64.86,57.01,ok,7.4
+syn,300,Tomita4,1060,0,EDSM-tol,0,100.0,100.0,ok,0.1
+syn,300,Tomita4,1060,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita4,1060,10,EDSM-tol,0.2,93.41,100.0,ok,0.7
+syn,300,Tomita4,1060,10,PSM-BF-tol,0.2,67.0,63.61,ok,5.1
+syn,300,Tomita4,1060,20,EDSM-tol,0.2,68.91,66.99,ok,1.0
+syn,300,Tomita4,1060,20,PSM-BF-tol,0.2,78.29,75.75,ok,3.2
+syn,300,Tomita4,1062,0,EDSM-tol,0,100.0,100.0,ok,0.1
+syn,300,Tomita4,1062,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita4,1062,10,EDSM-tol,0.2,80.19,63.83,ok,1.2
+syn,300,Tomita4,1062,10,PSM-BF-tol,0.2,81.35,88.62,ok,1.0
+syn,300,Tomita4,1062,20,EDSM-tol,0.2,63.44,92.86,ok,1.3
+syn,300,Tomita4,1062,20,PSM-BF-tol,0.2,70.12,80.56,ok,3.2
+syn,300,Tomita4,1061,0,EDSM-tol,0,100.0,94.84,ok,0.1
+syn,300,Tomita4,1061,0,PSM-BF-tol,0,100.0,100.0,ok,0.1
+syn,300,Tomita4,1061,10,EDSM-tol,0,69.34,55.93,ok,1.9
+syn,300,Tomita4,1061,10,PSM-BF-tol,0.05,58.27,66.21,ok,5.5
+syn,300,Tomita4,1061,20,EDSM-tol,0,61.56,54.46,ok,2.1
+syn,300,Tomita4,1061,20,PSM-BF-tol,0.1,69.9,57.59,ok,4.3
+syn,300,Tomita4,1063,0,EDSM-tol,0,100.0,100.0,ok,0.1
+syn,300,Tomita4,1063,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita4,1063,10,EDSM-tol,0.2,90.12,100.0,ok,0.4
+syn,300,Tomita4,1063,10,PSM-BF-tol,0.2,82.29,57.86,ok,3.2
+syn,300,Tomita4,1063,20,EDSM-tol,0.2,53.77,55.32,ok,1.6
+syn,300,Tomita4,1063,20,PSM-BF-tol,0.2,58.14,53.65,ok,7.4
+syn,300,Tomita4,1064,0,EDSM-tol,0,100.0,100.0,ok,0.1
+syn,300,Tomita4,1064,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita4,1064,10,EDSM-tol,0.2,53.33,61.07,ok,1.4
+syn,300,Tomita4,1064,10,PSM-BF-tol,0,65.56,59.3,ok,5.7
+syn,300,Tomita4,1064,20,EDSM-tol,0.2,83.24,94.63,ok,1.0
+syn,300,Tomita4,1064,20,PSM-BF-tol,0,65.23,61.34,ok,6.3
+syn,300,Tomita4,1067,0,EDSM-tol,0,100.0,100.0,ok,0.1
+syn,300,Tomita4,1067,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita4,1067,10,EDSM-tol,0.2,82.4,71.29,ok,0.9
+syn,300,Tomita4,1067,10,PSM-BF-tol,0.1,66.92,82.32,ok,2.5
+syn,300,Tomita4,1067,20,EDSM-tol,0,61.82,58.67,ok,1.7
+syn,300,Tomita4,1067,20,PSM-BF-tol,0.2,72.46,58.46,ok,4.9
+syn,300,Tomita4,1065,0,EDSM-tol,0.2,93.33,80.25,ok,0.5
+syn,300,Tomita4,1065,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita4,1065,10,EDSM-tol,0.2,86.81,58.71,ok,0.7
+syn,300,Tomita4,1065,10,PSM-BF-tol,0.1,69.32,61.07,ok,5.3
+syn,300,Tomita4,1065,20,EDSM-tol,0.1,60.51,60.39,ok,1.7
+syn,300,Tomita4,1065,20,PSM-BF-tol,0,64.76,57.3,ok,7.5
+syn,300,Tomita4,1066,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita4,1066,0,PSM-BF-tol,0.05,91.11,89.39,ok,0.4
+syn,300,Tomita4,1066,10,EDSM-tol,0.2,87.7,98.69,ok,0.7
+syn,300,Tomita4,1066,10,PSM-BF-tol,0,70.56,60.65,ok,4.8
+syn,300,Tomita4,1066,20,EDSM-tol,0.1,53.46,52.13,ok,2.1
+syn,300,Tomita4,1066,20,PSM-BF-tol,0,53.95,56.54,ok,9.8
+syn,300,Tomita4,1069,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita4,1069,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita4,1069,10,EDSM-tol,0.2,90.38,100.0,ok,0.9
+syn,300,Tomita4,1069,10,PSM-BF-tol,0.05,82.49,63.43,ok,2.7
+syn,300,Tomita4,1069,20,EDSM-tol,0,64.69,61.92,ok,2.1
+syn,300,Tomita4,1069,20,PSM-BF-tol,0.05,63.72,64.5,ok,4.7
+syn,300,Tomita4,1068,0,EDSM-tol,0,100.0,65.9,ok,0.5
+syn,300,Tomita4,1068,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita4,1068,10,EDSM-tol,0.2,70.06,73.74,ok,1.0
+syn,300,Tomita4,1068,10,PSM-BF-tol,0.05,70.06,57.9,ok,6.3
+syn,300,Tomita4,1068,20,EDSM-tol,0.2,56.04,62.75,ok,1.3
+syn,300,Tomita4,1068,20,PSM-BF-tol,0.05,68.04,56.3,ok,7.4
+syn,300,Tomita5,1060,0,EDSM-tol,0,100.0,100.0,ok,0.1
+syn,300,Tomita5,1060,0,PSM-BF-tol,0.1,85.56,81.55,ok,4.8
+syn,300,Tomita5,1060,10,EDSM-tol,0.2,75.65,100.0,ok,1.2
+syn,300,Tomita5,1060,10,PSM-BF-tol,0.1,57.25,66.66,ok,6.7
+syn,300,Tomita5,1060,20,EDSM-tol,0.1,61.0,50.03,ok,2.2
+syn,300,Tomita5,1060,20,PSM-BF-tol,0.2,63.69,63.34,ok,8.2
+syn,300,Tomita5,1063,0,EDSM-tol,0.2,84.44,87.49,ok,0.5
+syn,300,Tomita5,1063,0,PSM-BF-tol,0.2,83.33,85.48,ok,2.9
+syn,300,Tomita5,1063,10,EDSM-tol,0.2,78.75,80.31,ok,1.3
+syn,300,Tomita5,1063,10,PSM-BF-tol,0.2,62.28,69.91,ok,6.8
+syn,300,Tomita5,1063,20,EDSM-tol,0,52.91,49.51,ok,2.1
+syn,300,Tomita5,1063,20,PSM-BF-tol,0.2,56.95,58.81,ok,8.4
+syn,300,Tomita5,1061,0,EDSM-tol,0.2,84.44,87.5,ok,1.3
+syn,300,Tomita5,1061,0,PSM-BF-tol,0.2,87.78,48.99,ok,5.5
+syn,300,Tomita5,1061,10,EDSM-tol,0.2,72.39,82.08,ok,1.1
+syn,300,Tomita5,1061,10,PSM-BF-tol,0.1,61.97,68.11,ok,8.6
+syn,300,Tomita5,1061,20,EDSM-tol,0,61.47,53.08,ok,1.9
+syn,300,Tomita5,1061,20,PSM-BF-tol,0.2,56.14,49.22,ok,7.9
+syn,300,Tomita5,1064,0,EDSM-tol,0,100.0,100.0,ok,0.1
+syn,300,Tomita5,1064,0,PSM-BF-tol,0.2,90.0,85.16,ok,2.8
+syn,300,Tomita5,1064,10,EDSM-tol,0.1,48.89,66.66,ok,1.9
+syn,300,Tomita5,1064,10,PSM-BF-tol,0.2,60.0,68.56,ok,7.2
+syn,300,Tomita5,1064,20,EDSM-tol,0,53.27,50.83,ok,2.2
+syn,300,Tomita5,1064,20,PSM-BF-tol,0.2,54.87,57.56,ok,7.7
+syn,300,Tomita5,1065,0,EDSM-tol,0,100.0,49.95,ok,1.0
+syn,300,Tomita5,1065,0,PSM-BF-tol,0.1,77.78,81.44,ok,3.8
+syn,300,Tomita5,1065,10,EDSM-tol,0.2,83.24,49.84,ok,1.0
+syn,300,Tomita5,1065,10,PSM-BF-tol,0.1,67.29,78.61,ok,4.5
+syn,300,Tomita5,1065,20,EDSM-tol,0.2,71.32,50.55,ok,1.6
+syn,300,Tomita5,1065,20,PSM-BF-tol,0.2,52.8,48.48,ok,8.8
+syn,300,Tomita5,1062,0,EDSM-tol,0.1,87.78,83.25,ok,0.7
+syn,300,Tomita5,1062,0,PSM-BF-tol,0.1,81.11,79.67,ok,5.7
+syn,300,Tomita5,1062,10,EDSM-tol,0,51.52,49.19,ok,2.6
+syn,300,Tomita5,1062,10,PSM-BF-tol,0.2,62.44,49.7,ok,8.1
+syn,300,Tomita5,1062,20,EDSM-tol,0.2,57.07,54.03,ok,1.4
+syn,300,Tomita5,1062,20,PSM-BF-tol,0.05,63.25,50.32,ok,10.4
+syn,300,Tomita5,1067,0,EDSM-tol,0.1,50.0,79.57,ok,1.6
+syn,300,Tomita5,1067,0,PSM-BF-tol,0.05,68.89,71.75,ok,6.5
+syn,300,Tomita5,1067,10,EDSM-tol,0.1,59.3,71.91,ok,1.4
+syn,300,Tomita5,1067,10,PSM-BF-tol,0.1,71.45,67.38,ok,5.5
+syn,300,Tomita5,1067,20,EDSM-tol,0.2,53.27,49.68,ok,1.8
+syn,300,Tomita5,1067,20,PSM-BF-tol,0.1,61.71,59.75,ok,8.2
+syn,300,Tomita5,1066,0,EDSM-tol,0.2,86.67,87.51,ok,0.3
+syn,300,Tomita5,1066,0,PSM-BF-tol,0.1,81.11,50.0,ok,7.6
+syn,300,Tomita5,1066,10,EDSM-tol,0.2,72.34,68.23,ok,0.8
+syn,300,Tomita5,1066,10,PSM-BF-tol,0,55.12,58.51,ok,10.5
+syn,300,Tomita5,1066,20,EDSM-tol,0.2,56.09,65.85,ok,1.4
+syn,300,Tomita5,1066,20,PSM-BF-tol,0.2,53.72,49.89,ok,7.8
+syn,300,Tomita5,1068,0,EDSM-tol,0.2,86.67,87.48,ok,0.5
+syn,300,Tomita5,1068,0,PSM-BF-tol,0.1,74.44,81.59,ok,3.4
+syn,300,Tomita5,1068,10,EDSM-tol,0.2,58.26,83.18,ok,1.6
+syn,300,Tomita5,1068,10,PSM-BF-tol,0,59.49,49.5,ok,11.0
+syn,300,Tomita5,1068,20,EDSM-tol,0.2,54.71,56.51,ok,1.5
+syn,300,Tomita5,1068,20,PSM-BF-tol,0,60.4,52.3,ok,9.7
+syn,300,Tomita5,1069,0,EDSM-tol,0.2,66.67,69.5,ok,1.4
+syn,300,Tomita5,1069,0,PSM-BF-tol,0.1,80.0,81.8,ok,3.3
+syn,300,Tomita5,1069,10,EDSM-tol,0,61.17,75.83,ok,1.9
+syn,300,Tomita5,1069,10,PSM-BF-tol,0.1,62.96,49.29,ok,8.3
+syn,300,Tomita5,1069,20,EDSM-tol,0.2,62.38,49.45,ok,1.3
+syn,300,Tomita5,1069,20,PSM-BF-tol,0.1,66.85,49.9,ok,9.1
+syn,300,Tomita6,1060,0,EDSM-tol,0.2,70.0,100.0,ok,1.5
+syn,300,Tomita6,1060,0,PSM-BF-tol,0,56.67,100.0,ok,6.5
+syn,300,Tomita6,1060,10,EDSM-tol,0.1,89.01,49.44,ok,1.2
+syn,300,Tomita6,1060,10,PSM-BF-tol,0.2,56.01,49.46,ok,7.1
+syn,300,Tomita6,1060,20,EDSM-tol,0.2,83.57,95.12,ok,1.2
+syn,300,Tomita6,1060,20,PSM-BF-tol,0.2,55.99,51.76,ok,8.2
+syn,300,Tomita6,1061,0,EDSM-tol,0,100.0,66.24,ok,0.4
+syn,300,Tomita6,1061,0,PSM-BF-tol,0,56.67,50.13,ok,12.5
+syn,300,Tomita6,1061,10,EDSM-tol,0.1,60.51,49.47,ok,2.1
+syn,300,Tomita6,1061,10,PSM-BF-tol,0.2,47.22,49.62,ok,9.1
+syn,300,Tomita6,1061,20,EDSM-tol,0.2,70.27,90.06,ok,1.5
+syn,300,Tomita6,1061,20,PSM-BF-tol,0.1,60.41,49.54,ok,30.1
+syn,300,Tomita6,1062,0,EDSM-tol,0.2,50.0,100.0,ok,1.7
+syn,300,Tomita6,1062,0,PSM-BF-tol,0.2,55.56,49.99,ok,14.1
+syn,300,Tomita6,1062,10,EDSM-tol,0,52.75,49.65,ok,7.4
+syn,300,Tomita6,1062,10,PSM-BF-tol,0.2,51.67,49.76,ok,22.2
+syn,300,Tomita6,1062,20,EDSM-tol,0.2,49.18,49.83,ok,2.0
+syn,300,Tomita6,1062,20,PSM-BF-tol,0.05,56.64,48.97,ok,9.7
+syn,300,Tomita6,1063,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita6,1063,0,PSM-BF-tol,0.2,55.56,49.52,ok,16.7
+syn,300,Tomita6,1063,10,EDSM-tol,0.2,91.2,100.0,ok,2.0
+syn,300,Tomita6,1063,10,PSM-BF-tol,0,63.88,50.82,ok,25.7
+syn,300,Tomita6,1063,20,EDSM-tol,0.2,77.08,92.45,ok,1.1
+syn,300,Tomita6,1063,20,PSM-BF-tol,0,55.08,50.01,ok,12.7
+syn,300,Tomita6,1065,0,EDSM-tol,0,44.44,100.0,ok,1.7
+syn,300,Tomita6,1065,0,PSM-BF-tol,0.2,54.44,49.23,ok,28.9
+syn,300,Tomita6,1065,10,EDSM-tol,0.1,89.01,94.11,ok,2.1
+syn,300,Tomita6,1065,10,PSM-BF-tol,0.05,52.78,49.57,ok,13.9
+syn,300,Tomita6,1065,20,EDSM-tol,0.1,55.0,74.43,ok,1.7
+syn,300,Tomita6,1065,20,PSM-BF-tol,0.05,54.81,49.62,ok,9.2
+syn,300,Tomita6,1066,0,EDSM-tol,0.2,56.67,49.91,ok,3.8
+syn,300,Tomita6,1066,0,PSM-BF-tol,0.2,53.33,50.54,ok,25.3
+syn,300,Tomita6,1066,10,EDSM-tol,0.2,59.01,100.0,ok,4.8
+syn,300,Tomita6,1066,10,PSM-BF-tol,0,63.44,49.87,ok,12.8
+syn,300,Tomita6,1066,20,EDSM-tol,0,56.36,49.63,ok,2.4
+syn,300,Tomita6,1066,20,PSM-BF-tol,0.2,66.01,49.61,ok,8.6
+syn,300,Tomita6,1064,0,EDSM-tol,0.1,67.78,100.0,ok,1.3
+syn,300,Tomita6,1064,0,PSM-BF-tol,0.1,61.11,49.6,ok,32.3
+syn,300,Tomita6,1064,10,EDSM-tol,0.2,97.83,100.0,ok,2.0
+syn,300,Tomita6,1064,10,PSM-BF-tol,0.05,54.93,49.58,ok,11.8
+syn,300,Tomita6,1064,20,EDSM-tol,0.2,51.02,49.76,ok,1.7
+syn,300,Tomita6,1064,20,PSM-BF-tol,0,54.14,50.1,ok,10.3
+syn,300,Tomita7,1060,0,EDSM-tol,0,100.0,99.41,ok,0.1
+syn,300,Tomita7,1060,0,PSM-BF-tol,0,100.0,97.1,ok,0.0
+syn,300,Tomita7,1060,10,EDSM-tol,0.2,92.34,70.5,ok,0.8
+syn,300,Tomita7,1060,10,PSM-BF-tol,0.05,82.42,88.61,ok,0.9
+syn,300,Tomita7,1060,20,EDSM-tol,0.2,64.27,63.69,ok,1.5
+syn,300,Tomita7,1060,20,PSM-BF-tol,0.2,73.02,82.2,ok,2.7
+syn,300,Tomita6,1067,0,EDSM-tol,0,100.0,100.0,ok,0.2
+syn,300,Tomita6,1067,0,PSM-BF-tol,0.1,55.56,49.55,ok,15.3
+syn,300,Tomita6,1067,10,EDSM-tol,0.05,88.06,89.15,ok,0.5
+syn,300,Tomita6,1067,10,PSM-BF-tol,0,51.99,49.59,ok,10.7
+syn,300,Tomita6,1067,20,EDSM-tol,0.2,77.93,100.0,ok,0.6
+syn,300,Tomita6,1067,20,PSM-BF-tol,0.2,63.81,49.63,ok,7.6
+syn,300,Tomita7,1061,0,EDSM-tol,0,100.0,99.4,ok,0.2
+syn,300,Tomita7,1061,0,PSM-BF-tol,0,100.0,99.4,ok,0.0
+syn,300,Tomita7,1061,10,EDSM-tol,0.2,87.86,90.25,ok,0.6
+syn,300,Tomita7,1061,10,PSM-BF-tol,0.2,90.06,86.64,ok,0.6
+syn,300,Tomita7,1061,20,EDSM-tol,0.1,59.3,64.07,ok,1.9
+syn,300,Tomita7,1061,20,PSM-BF-tol,0.1,63.7,69.2,ok,5.0
+syn,300,Tomita7,1062,0,EDSM-tol,0,100.0,99.41,ok,0.1
+syn,300,Tomita7,1062,0,PSM-BF-tol,0,100.0,99.41,ok,0.0
+syn,300,Tomita7,1062,10,EDSM-tol,0.2,86.81,99.41,ok,1.0
+syn,300,Tomita7,1062,10,PSM-BF-tol,0.2,81.16,82.31,ok,1.8
+syn,300,Tomita7,1062,20,EDSM-tol,0.1,51.62,54.59,ok,1.9
+syn,300,Tomita7,1062,20,PSM-BF-tol,0,62.16,57.82,ok,6.8
+syn,300,Tomita7,1063,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita7,1063,0,PSM-BF-tol,0,96.67,100.0,ok,0.0
+syn,300,Tomita7,1063,10,EDSM-tol,0.2,74.73,70.68,ok,1.1
+syn,300,Tomita7,1063,10,PSM-BF-tol,0.2,90.12,87.42,ok,1.8
+syn,300,Tomita7,1063,20,EDSM-tol,0.1,61.46,56.56,ok,2.0
+syn,300,Tomita7,1063,20,PSM-BF-tol,0.2,71.54,71.94,ok,4.6
+syn,300,Tomita7,1064,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita7,1064,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita7,1064,10,EDSM-tol,0.2,59.2,73.71,ok,1.2
+syn,300,Tomita7,1064,10,PSM-BF-tol,0.2,75.75,81.84,ok,2.1
+syn,300,Tomita7,1064,20,EDSM-tol,0.2,62.24,70.54,ok,1.2
+syn,300,Tomita7,1064,20,PSM-BF-tol,0.2,68.88,82.22,ok,2.6
+syn,300,Tomita7,1066,0,EDSM-tol,0,100.0,100.0,ok,0.1
+syn,300,Tomita7,1066,0,PSM-BF-tol,0,91.11,84.31,ok,0.5
+syn,300,Tomita7,1066,10,EDSM-tol,0.2,86.81,97.83,ok,0.7
+syn,300,Tomita7,1066,10,PSM-BF-tol,0.05,78.04,69.97,ok,2.0
+syn,300,Tomita7,1066,20,EDSM-tol,0.2,73.7,72.9,ok,1.1
+syn,300,Tomita7,1066,20,PSM-BF-tol,0.2,66.84,75.72,ok,1.7
+syn,300,Tomita7,1065,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita7,1065,0,PSM-BF-tol,0,98.89,100.0,ok,0.0
+syn,300,Tomita7,1065,10,EDSM-tol,0.2,69.74,66.69,ok,1.1
+syn,300,Tomita7,1065,10,PSM-BF-tol,0.1,84.45,84.95,ok,1.3
+syn,300,Tomita7,1065,20,EDSM-tol,0.2,54.51,64.64,ok,1.3
+syn,300,Tomita7,1065,20,PSM-BF-tol,0,63.57,63.8,ok,5.9
+syn,300,Tomita7,1068,0,EDSM-tol,0,100.0,100.0,ok,0.1
+syn,300,Tomita7,1068,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,Tomita7,1068,10,EDSM-tol,0.1,77.83,84.1,ok,0.5
+syn,300,Tomita7,1068,10,PSM-BF-tol,0.1,89.22,91.89,ok,0.9
+syn,300,Tomita7,1068,20,EDSM-tol,0.2,62.09,70.28,ok,1.2
+syn,300,Tomita7,1068,20,PSM-BF-tol,0.2,80.05,87.7,ok,2.2
+syn,300,Tomita6,1069,0,EDSM-tol,0.2,56.67,100.0,ok,1.1
+syn,300,Tomita6,1069,0,PSM-BF-tol,0.05,56.67,49.6,ok,7.9
+syn,300,Tomita6,1069,10,EDSM-tol,0.2,58.84,100.0,ok,1.4
+syn,300,Tomita6,1069,10,PSM-BF-tol,0.2,56.12,49.68,ok,8.1
+syn,300,Tomita6,1069,20,EDSM-tol,0.2,54.9,48.76,ok,1.6
+syn,300,Tomita6,1069,20,PSM-BF-tol,0.05,61.43,49.74,ok,8.8
+syn,300,Tomita7,1067,0,EDSM-tol,0,100.0,99.4,ok,0.1
+syn,300,Tomita7,1067,0,PSM-BF-tol,0,100.0,99.4,ok,0.0
+syn,300,Tomita7,1067,10,EDSM-tol,0.1,72.51,65.18,ok,1.0
+syn,300,Tomita7,1067,10,PSM-BF-tol,0.2,82.34,87.06,ok,0.9
+syn,300,Tomita7,1067,20,EDSM-tol,0.2,55.71,56.12,ok,1.6
+syn,300,Tomita7,1067,20,PSM-BF-tol,0.05,64.02,53.6,ok,6.9
+syn,300,Tomita6,1068,0,EDSM-tol,0,53.33,51.41,ok,2.2
+syn,300,Tomita6,1068,0,PSM-BF-tol,0.1,48.89,47.86,ok,8.8
+syn,300,Tomita6,1068,10,EDSM-tol,0.1,57.13,65.38,ok,1.9
+syn,300,Tomita6,1068,10,PSM-BF-tol,0.2,58.34,49.8,ok,8.1
+syn,300,Tomita6,1068,20,EDSM-tol,0.2,50.7,48.45,ok,1.5
+syn,300,Tomita6,1068,20,PSM-BF-tol,0.05,57.13,50.06,ok,8.6
+syn,300,Tomita7,1069,0,EDSM-tol,0.1,95.56,100.0,ok,0.4
+syn,300,Tomita7,1069,0,PSM-BF-tol,0,98.89,100.0,ok,0.0
+syn,300,Tomita7,1069,10,EDSM-tol,0.2,75.51,100.0,ok,1.2
+syn,300,Tomita7,1069,10,PSM-BF-tol,0.1,72.46,91.34,ok,1.5
+syn,300,Tomita7,1069,20,EDSM-tol,0,56.11,59.54,ok,2.1
+syn,300,Tomita7,1069,20,PSM-BF-tol,0.2,69.3,73.36,ok,4.0
+syn,300,RandomDFA n=4,36110,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,300,RandomDFA n=4,36110,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,RandomDFA n=4,36110,10,EDSM-tol,0,80.56,76.35,ok,0.9
+syn,300,RandomDFA n=4,36110,10,PSM-BF-tol,0.2,74.88,67.45,ok,1.8
+syn,300,RandomDFA n=4,36110,20,EDSM-tol,0,51.38,64.78,ok,1.6
+syn,300,RandomDFA n=4,36110,20,PSM-BF-tol,0.1,59.28,62.51,ok,4.7
+syn,300,RandomDFA n=4,36111,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,300,RandomDFA n=4,36111,0,PSM-BF-tol,0,97.78,99.99,ok,0.0
+syn,300,RandomDFA n=4,36111,10,EDSM-tol,0.2,82.33,94.04,ok,0.4
+syn,300,RandomDFA n=4,36111,10,PSM-BF-tol,0.1,74.52,77.11,ok,2.4
+syn,300,RandomDFA n=4,36111,20,EDSM-tol,0.2,60.86,73.56,ok,1.1
+syn,300,RandomDFA n=4,36111,20,PSM-BF-tol,0.1,64.73,67.43,ok,4.9
+syn,300,RandomDFA n=4,36119,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,300,RandomDFA n=4,36119,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,RandomDFA n=4,36119,10,EDSM-tol,0.2,87.78,94.71,ok,0.5
+syn,300,RandomDFA n=4,36119,10,PSM-BF-tol,0.1,84.44,88.21,ok,0.9
+syn,300,RandomDFA n=4,36119,20,EDSM-tol,0.2,64.88,66.48,ok,0.9
+syn,300,RandomDFA n=4,36119,20,PSM-BF-tol,0.2,72.51,72.96,ok,3.0
+syn,300,RandomDFA n=4,36116,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,300,RandomDFA n=4,36116,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,RandomDFA n=4,36116,10,EDSM-tol,0.2,75.56,77.07,ok,0.6
+syn,300,RandomDFA n=4,36116,10,PSM-BF-tol,0.1,75.56,73.37,ok,3.2
+syn,300,RandomDFA n=4,36116,20,EDSM-tol,0.2,70.54,63.84,ok,0.8
+syn,300,RandomDFA n=4,36116,20,PSM-BF-tol,0.2,70.3,61.22,ok,3.7
+syn,300,RandomDFA n=4,36123,0,EDSM-tol,0,98.89,100.0,ok,0.0
+syn,300,RandomDFA n=4,36123,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,RandomDFA n=4,36123,10,EDSM-tol,0.1,84.44,93.67,ok,0.3
+syn,300,RandomDFA n=4,36123,10,PSM-BF-tol,0.1,85.56,87.83,ok,0.6
+syn,300,RandomDFA n=4,36123,20,EDSM-tol,0,66.08,69.07,ok,1.3
+syn,300,RandomDFA n=4,36123,20,PSM-BF-tol,0.2,67.77,70.8,ok,4.5
+syn,300,RandomDFA n=4,36124,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,300,RandomDFA n=4,36124,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,RandomDFA n=4,36124,10,EDSM-tol,0.1,90.26,94.66,ok,0.3
+syn,300,RandomDFA n=4,36124,10,PSM-BF-tol,0,79.0,83.61,ok,1.7
+syn,300,RandomDFA n=4,36124,20,EDSM-tol,0.2,70.0,94.64,ok,0.6
+syn,300,RandomDFA n=4,36124,20,PSM-BF-tol,0.05,67.78,70.36,ok,3.6
+syn,300,RandomDFA n=4,36120,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,300,RandomDFA n=4,36120,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,RandomDFA n=4,36120,10,EDSM-tol,0.2,92.34,100.0,ok,0.4
+syn,300,RandomDFA n=4,36120,10,PSM-BF-tol,0.1,72.53,76.51,ok,2.6
+syn,300,RandomDFA n=4,36120,20,EDSM-tol,0,75.65,74.23,ok,1.2
+syn,300,RandomDFA n=4,36120,20,PSM-BF-tol,0.2,68.13,68.61,ok,3.3
+syn,300,RandomDFA n=4,36115,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,300,RandomDFA n=4,36115,0,PSM-BF-tol,0,98.89,99.8,ok,0.2
+syn,300,RandomDFA n=4,36115,10,EDSM-tol,0.2,84.45,94.77,ok,0.4
+syn,300,RandomDFA n=4,36115,10,PSM-BF-tol,0.05,70.18,77.61,ok,3.0
+syn,300,RandomDFA n=4,36115,20,EDSM-tol,0.2,61.72,70.52,ok,0.8
+syn,300,RandomDFA n=4,36115,20,PSM-BF-tol,0,59.08,64.76,ok,8.8
+syn,300,RandomDFA n=4,36125,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,300,RandomDFA n=4,36125,0,PSM-BF-tol,0,98.89,99.99,ok,0.7
+syn,300,RandomDFA n=4,36125,10,EDSM-tol,0.2,89.22,93.47,ok,0.4
+syn,300,RandomDFA n=4,36125,10,PSM-BF-tol,0.1,74.47,64.07,ok,2.8
+syn,300,RandomDFA n=4,36125,20,EDSM-tol,0.2,78.72,94.39,ok,0.7
+syn,300,RandomDFA n=4,36125,20,PSM-BF-tol,0,54.91,61.39,ok,6.1
+syn,300,RandomDFA n=4,36127,0,EDSM-tol,0,100.0,100.0,ok,0.0
+syn,300,RandomDFA n=4,36127,0,PSM-BF-tol,0,100.0,100.0,ok,0.1
+syn,300,RandomDFA n=4,36127,10,EDSM-tol,0.2,92.34,100.0,ok,0.4
+syn,300,RandomDFA n=4,36127,10,PSM-BF-tol,0.05,82.24,73.24,ok,2.9
+syn,300,RandomDFA n=4,36127,20,EDSM-tol,0.1,58.5,62.82,ok,1.6
+syn,300,RandomDFA n=4,36127,20,PSM-BF-tol,0,64.63,59.54,ok,6.5
+syn,300,RandomDFA n=8,72151,0,EDSM-tol,0,88.89,100.0,ok,0.2
+syn,300,RandomDFA n=8,72151,0,PSM-BF-tol,0,100.0,100.0,ok,1.0
+syn,300,RandomDFA n=8,72151,10,EDSM-tol,0.2,72.63,100.0,ok,0.9
+syn,300,RandomDFA n=8,72151,10,PSM-BF-tol,0.05,67.17,59.71,ok,4.8
+syn,300,RandomDFA n=8,72151,20,EDSM-tol,0.1,58.19,58.85,ok,1.8
+syn,300,RandomDFA n=8,72151,20,PSM-BF-tol,0.05,57.03,60.52,ok,6.9
+syn,300,RandomDFA n=8,72155,0,EDSM-tol,0.05,98.89,96.09,ok,0.1
+syn,300,RandomDFA n=8,72155,0,PSM-BF-tol,0.05,87.78,87.24,ok,0.8
+syn,300,RandomDFA n=8,72155,10,EDSM-tol,0.2,84.01,89.0,ok,0.7
+syn,300,RandomDFA n=8,72155,10,PSM-BF-tol,0.05,69.9,68.33,ok,5.1
+syn,300,RandomDFA n=8,72155,20,EDSM-tol,0.2,74.76,66.32,ok,1.5
+syn,300,RandomDFA n=8,72155,20,PSM-BF-tol,0.05,61.5,60.49,ok,7.0
+syn,300,RandomDFA n=8,72156,0,EDSM-tol,0,100.0,100.0,ok,0.1
+syn,300,RandomDFA n=8,72156,0,PSM-BF-tol,0,91.11,100.0,ok,1.0
+syn,300,RandomDFA n=8,72156,10,EDSM-tol,0.1,64.36,82.99,ok,1.0
+syn,300,RandomDFA n=8,72156,10,PSM-BF-tol,0,64.58,63.44,ok,4.1
+syn,300,RandomDFA n=8,72156,20,EDSM-tol,0,58.24,57.87,ok,1.5
+syn,300,RandomDFA n=8,72156,20,PSM-BF-tol,0.2,60.46,57.98,ok,4.4
+syn,300,RandomDFA n=8,72149,0,EDSM-tol,0.2,86.67,91.17,ok,0.5
+syn,300,RandomDFA n=8,72149,0,PSM-BF-tol,0,70.0,79.82,ok,3.5
+syn,300,RandomDFA n=8,72149,10,EDSM-tol,0.2,59.28,78.14,ok,1.0
+syn,300,RandomDFA n=8,72149,10,PSM-BF-tol,0,59.3,61.25,ok,7.6
+syn,300,RandomDFA n=8,72149,20,EDSM-tol,0.2,59.32,56.97,ok,1.0
+syn,300,RandomDFA n=8,72149,20,PSM-BF-tol,0.1,58.21,52.34,ok,6.0
+syn,300,RandomDFA n=8,72153,0,EDSM-tol,0,100.0,100.0,ok,0.1
+syn,300,RandomDFA n=8,72153,0,PSM-BF-tol,0,100.0,100.0,ok,3.7
+syn,300,RandomDFA n=8,72153,10,EDSM-tol,0.2,77.01,86.92,ok,1.0
+syn,300,RandomDFA n=8,72153,10,PSM-BF-tol,0,58.97,57.05,ok,6.6
+syn,300,RandomDFA n=8,72153,20,EDSM-tol,0,55.63,51.17,ok,2.1
+syn,300,RandomDFA n=8,72153,20,PSM-BF-tol,0.2,52.8,49.97,ok,6.9
+syn,300,RandomDFA n=8,72158,0,EDSM-tol,0,100.0,75.08,ok,0.5
+syn,300,RandomDFA n=8,72158,0,PSM-BF-tol,0,100.0,100.0,ok,0.6
+syn,300,RandomDFA n=8,72158,10,EDSM-tol,0.2,68.45,73.46,ok,0.8
+syn,300,RandomDFA n=8,72158,10,PSM-BF-tol,0.1,72.17,76.91,ok,4.4
+syn,300,RandomDFA n=8,72158,20,EDSM-tol,0.2,58.78,65.4,ok,1.2
+syn,300,RandomDFA n=8,72158,20,PSM-BF-tol,0.1,65.48,69.85,ok,8.2
+syn,300,RandomDFA n=8,72161,0,EDSM-tol,0.05,96.67,96.54,ok,0.1
+syn,300,RandomDFA n=8,72161,0,PSM-BF-tol,0.05,94.44,93.38,ok,0.2
+syn,300,RandomDFA n=8,72161,10,EDSM-tol,0.2,72.46,90.63,ok,0.7
+syn,300,RandomDFA n=8,72161,10,PSM-BF-tol,0.1,78.36,82.53,ok,3.2
+syn,300,RandomDFA n=8,72161,20,EDSM-tol,0.2,58.89,70.58,ok,1.2
+syn,300,RandomDFA n=8,72161,20,PSM-BF-tol,0.2,65.56,72.01,ok,4.8
+syn,300,RandomDFA n=8,72160,0,EDSM-tol,0,95.56,100.0,ok,0.1
+syn,300,RandomDFA n=8,72160,0,PSM-BF-tol,0,100.0,100.0,ok,0.4
+syn,300,RandomDFA n=8,72160,10,EDSM-tol,0.2,79.42,77.4,ok,0.6
+syn,300,RandomDFA n=8,72160,10,PSM-BF-tol,0.05,64.29,67.37,ok,4.8
+syn,300,RandomDFA n=8,72160,20,EDSM-tol,0,59.04,63.68,ok,1.7
+syn,300,RandomDFA n=8,72160,20,PSM-BF-tol,0,55.6,60.54,ok,6.5
+syn,300,RandomDFA n=8,72165,0,EDSM-tol,0,100.0,100.0,ok,0.1
+syn,300,RandomDFA n=8,72165,0,PSM-BF-tol,0,100.0,100.0,ok,0.0
+syn,300,RandomDFA n=8,72165,10,EDSM-tol,0.2,66.67,82.51,ok,0.9
+syn,300,RandomDFA n=8,72165,10,PSM-BF-tol,0,62.59,69.89,ok,3.2
+syn,300,RandomDFA n=8,72165,20,EDSM-tol,0,61.52,60.32,ok,1.7
+syn,300,RandomDFA n=8,72165,20,PSM-BF-tol,0.1,54.98,63.57,ok,5.6
+syn,300,RandomDFA n=8,72168,0,EDSM-tol,0,100.0,100.0,ok,0.1
+syn,300,RandomDFA n=8,72168,0,PSM-BF-tol,0,66.67,94.31,ok,3.2
+syn,300,RandomDFA n=8,72168,10,EDSM-tol,0.2,80.49,67.54,ok,1.1
+syn,300,RandomDFA n=8,72168,10,PSM-BF-tol,0,67.55,60.11,ok,7.3
+syn,300,RandomDFA n=8,72168,20,EDSM-tol,0.2,61.9,90.37,ok,1.1
+syn,300,RandomDFA n=8,72168,20,PSM-BF-tol,0.2,57.48,56.86,ok,4.3
+syn,300,RandomDFA n=12,108222,0,EDSM-tol,0,100.0,100.0,ok,0.3
+syn,300,RandomDFA n=12,108222,0,PSM-BF-tol,0,71.11,83.67,ok,2.3
+syn,300,RandomDFA n=12,108222,10,EDSM-tol,0.2,63.88,63.75,ok,1.3
+syn,300,RandomDFA n=12,108222,10,PSM-BF-tol,0.1,61.39,54.86,ok,5.0
+syn,300,RandomDFA n=12,108222,20,EDSM-tol,0.2,52.75,55.77,ok,2.0
+syn,300,RandomDFA n=12,108222,20,PSM-BF-tol,0,58.5,54.07,ok,9.0
+syn,300,RandomDFA n=12,108226,0,EDSM-tol,0.05,77.78,76.82,ok,0.8
+syn,300,RandomDFA n=12,108226,0,PSM-BF-tol,0.1,76.67,66.85,ok,2.2
+syn,300,RandomDFA n=12,108226,10,EDSM-tol,0.1,69.2,60.9,ok,1.5
+syn,300,RandomDFA n=12,108226,10,PSM-BF-tol,0.1,69.25,63.61,ok,5.7
+syn,300,RandomDFA n=12,108226,20,EDSM-tol,0,62.71,60.13,ok,2.2
+syn,300,RandomDFA n=12,108226,20,PSM-BF-tol,0,56.18,61.52,ok,7.2
+syn,300,RandomDFA n=12,108220,0,EDSM-tol,0,100.0,100.0,ok,0.5
+syn,300,RandomDFA n=12,108220,0,PSM-BF-tol,0.05,55.56,56.64,ok,9.1
+syn,300,RandomDFA n=12,108220,10,EDSM-tol,0.1,58.09,64.24,ok,1.6
+syn,300,RandomDFA n=12,108220,10,PSM-BF-tol,0.05,55.94,54.03,ok,8.3
+syn,300,RandomDFA n=12,108220,20,EDSM-tol,0.2,53.79,52.46,ok,1.7
+syn,300,RandomDFA n=12,108220,20,PSM-BF-tol,0.05,53.77,51.41,ok,9.4
+syn,300,RandomDFA n=12,108224,0,EDSM-tol,0,100.0,100.0,ok,0.2
+syn,300,RandomDFA n=12,108224,0,PSM-BF-tol,0.1,61.11,61.59,ok,5.1
+syn,300,RandomDFA n=12,108224,10,EDSM-tol,0.1,63.95,91.3,ok,1.2
+syn,300,RandomDFA n=12,108224,10,PSM-BF-tol,0.1,62.6,58.27,ok,6.7
+syn,300,RandomDFA n=12,108224,20,EDSM-tol,0.2,57.44,55.96,ok,1.6
+syn,300,RandomDFA n=12,108224,20,PSM-BF-tol,0.05,71.9,52.57,ok,8.5
+syn,300,RandomDFA n=12,108228,0,EDSM-tol,0,100.0,100.0,ok,0.4
+syn,300,RandomDFA n=12,108228,0,PSM-BF-tol,0,100.0,100.0,ok,2.4
+syn,300,RandomDFA n=12,108228,10,EDSM-tol,0.1,69.62,58.33,ok,2.0
+syn,300,RandomDFA n=12,108228,10,PSM-BF-tol,0,61.85,58.22,ok,5.6
+syn,300,RandomDFA n=12,108228,20,EDSM-tol,0,52.3,52.25,ok,2.0
+syn,300,RandomDFA n=12,108228,20,PSM-BF-tol,0,57.83,54.71,ok,9.5
+syn,300,RandomDFA n=12,108229,0,EDSM-tol,0.1,86.67,90.3,ok,0.6
+syn,300,RandomDFA n=12,108229,0,PSM-BF-tol,0,100.0,100.0,ok,1.6
+syn,300,RandomDFA n=12,108229,10,EDSM-tol,0.1,60.54,56.88,ok,1.9
+syn,300,RandomDFA n=12,108229,10,PSM-BF-tol,0.2,62.67,57.16,ok,4.8
+syn,300,RandomDFA n=12,108229,20,EDSM-tol,0.2,56.96,47.56,ok,1.8
+syn,300,RandomDFA n=12,108229,20,PSM-BF-tol,0.05,53.74,58.78,ok,7.3
+abb,192,Abb16,0,0,EDSM-tol,0,66.84,55.45,ok,0.4
+abb,192,Abb16,0,0,PSM-BF-tol,0,56.63,52.76,ok,1.5
+abb,192,Abb16,0,10,EDSM-tol,0,46.2,51.19,ok,0.6
+abb,192,Abb16,0,10,PSM-BF-tol,0.1,53.26,52.11,ok,1.7
+abb,192,Abb16,1,0,EDSM-tol,0,70.16,74.2,ok,0.4
+abb,192,Abb16,1,0,PSM-BF-tol,0.05,62.06,57.51,ok,1.1
+abb,192,Abb16,1,10,EDSM-tol,0.1,57.59,54.88,ok,0.5
+abb,192,Abb16,1,10,PSM-BF-tol,0.2,60.86,52.54,ok,1.1
+abb,192,Abb16,2,0,EDSM-tol,0.2,49.4,62.35,ok,0.3
+abb,192,Abb16,2,0,PSM-BF-tol,0.1,61.67,48.2,ok,1.8
+abb,192,Abb16,2,10,EDSM-tol,0.2,58.74,57.58,ok,0.5
+abb,192,Abb16,2,10,PSM-BF-tol,0.05,65.86,49.06,ok,1.7
+abb,192,Abb16,3,0,EDSM-tol,0,68.4,95.29,ok,0.3
+abb,192,Abb16,3,0,PSM-BF-tol,0.1,53.76,51.99,ok,1.4
+abb,192,Abb16,3,10,EDSM-tol,0,55.24,54.47,ok,0.6
+abb,192,Abb16,3,10,PSM-BF-tol,0,58.81,50.55,ok,2.1
+abb,192,Abb16,4,0,EDSM-tol,0,49.2,49.67,ok,0.7
+abb,192,Abb16,4,0,PSM-BF-tol,0,66.26,75.31,ok,1.5
+abb,192,Abb16,4,10,EDSM-tol,0.2,44.76,57.81,ok,0.5
+abb,192,Abb16,4,10,PSM-BF-tol,0.05,58.93,61.09,ok,1.9
+syn,300,RandomDFA n=12,108244,0,EDSM-tol,0.05,93.33,100.0,ok,0.6
+syn,300,RandomDFA n=12,108244,0,PSM-BF-tol,0,66.67,100.0,ok,3.5
+syn,300,RandomDFA n=12,108244,10,EDSM-tol,0,65.97,59.76,ok,1.9
+syn,300,RandomDFA n=12,108244,10,PSM-BF-tol,0.05,52.71,53.21,ok,7.4
+syn,300,RandomDFA n=12,108244,20,EDSM-tol,0.2,45.01,55.27,ok,2.2
+syn,300,RandomDFA n=12,108244,20,PSM-BF-tol,0.2,62.16,54.01,ok,6.4
+abb,192,Abb16,5,0,EDSM-tol,0,62.8,62.03,ok,0.5
+abb,192,Abb16,5,0,PSM-BF-tol,0,60.7,62.32,ok,1.7
+abb,192,Abb16,5,10,EDSM-tol,0.2,60.96,52.34,ok,0.4
+abb,192,Abb16,5,10,PSM-BF-tol,0,59.42,60.13,ok,5.0
+abb,192,Abb16,6,0,EDSM-tol,0.2,65.57,61.27,ok,0.9
+abb,192,Abb16,6,0,PSM-BF-tol,0,63.43,65.16,ok,4.0
+abb,192,Abb16,6,10,EDSM-tol,0.2,63.43,57.45,ok,1.3
+abb,192,Abb16,6,10,PSM-BF-tol,0.05,59.03,56.49,ok,4.5
+abb,192,Abb16,8,0,EDSM-tol,0,91.32,89.14,ok,0.6
+abb,192,Abb16,8,0,PSM-BF-tol,0,80.79,78.25,ok,1.7
+abb,192,Abb16,8,10,EDSM-tol,0,64.88,58.01,ok,2.3
+abb,192,Abb16,8,10,PSM-BF-tol,0,60.12,52.69,ok,6.0
+abb,192,Abb16,7,0,EDSM-tol,0,67.66,72.67,ok,1.4
+abb,192,Abb16,7,0,PSM-BF-tol,0,69.87,56.86,ok,4.9
+abb,192,Abb16,7,10,EDSM-tol,0.2,63.74,59.46,ok,1.2
+abb,192,Abb16,7,10,PSM-BF-tol,0.1,63.74,51.72,ok,5.2
+syn,300,RandomDFA n=12,108246,0,EDSM-tol,0.2,73.33,82.65,ok,0.7
+syn,300,RandomDFA n=12,108246,0,PSM-BF-tol,0,100.0,100.0,ok,1.7
+syn,300,RandomDFA n=12,108246,10,EDSM-tol,0,59.16,61.25,ok,2.1
+syn,300,RandomDFA n=12,108246,10,PSM-BF-tol,0.2,68.46,62.51,ok,4.1
+syn,300,RandomDFA n=12,108246,20,EDSM-tol,0.2,58.49,65.86,ok,1.4
+syn,300,RandomDFA n=12,108246,20,PSM-BF-tol,0,60.9,60.46,ok,19.1
+syn,300,RandomDFA n=12,108248,0,EDSM-tol,0,100.0,100.0,ok,0.2
+syn,300,RandomDFA n=12,108248,0,PSM-BF-tol,0,61.11,100.0,ok,3.3
+syn,300,RandomDFA n=12,108248,10,EDSM-tol,0.2,70.62,78.38,ok,1.1
+syn,300,RandomDFA n=12,108248,10,PSM-BF-tol,0.1,57.28,58.36,ok,5.4
+syn,300,RandomDFA n=12,108248,20,EDSM-tol,0.2,61.22,59.96,ok,1.7
+syn,300,RandomDFA n=12,108248,20,PSM-BF-tol,0,54.08,54.83,ok,19.1
+abb,192,Abb16,9,0,EDSM-tol,0.1,66.25,77.09,ok,0.8
+abb,192,Abb16,9,0,PSM-BF-tol,0,82.64,72.55,ok,1.7
+abb,192,Abb16,9,10,EDSM-tol,0,49.24,48.66,ok,2.1
+abb,192,Abb16,9,10,PSM-BF-tol,0.2,60.1,48.67,ok,3.2
+syn,300,RandomDFA n=12,108245,0,EDSM-tol,0.1,83.33,84.38,ok,0.6
+syn,300,RandomDFA n=12,108245,0,PSM-BF-tol,0,76.67,100.0,ok,3.4
+syn,300,RandomDFA n=12,108245,10,EDSM-tol,0.2,74.15,73.89,ok,1.1
+syn,300,RandomDFA n=12,108245,10,PSM-BF-tol,0,59.04,54.61,ok,7.8
+syn,300,RandomDFA n=12,108245,20,EDSM-tol,0,57.19,51.18,ok,2.5
+syn,300,RandomDFA n=12,108245,20,PSM-BF-tol,0,52.23,51.69,ok,24.3
+abb,320,Abb16,3,0,EDSM-tol,0,100.0,100.0,ok,0.8
+abb,320,Abb16,3,0,PSM-BF-tol,0.05,62.21,84.34,ok,9.9
+abb,320,Abb16,3,10,EDSM-tol,0.2,56.59,68.66,ok,3.5
+abb,320,Abb16,3,10,PSM-BF-tol,0.1,62.66,53.7,ok,23.4
+abb,320,Abb16,0,0,EDSM-tol,0.1,61.38,51.37,ok,3.2
+abb,320,Abb16,0,0,PSM-BF-tol,0.2,55.17,48.13,ok,12.6
+abb,320,Abb16,0,10,EDSM-tol,0.2,50.81,52.47,ok,3.5
+abb,320,Abb16,0,10,PSM-BF-tol,0,62.78,49.29,ok,23.6
+abb,320,Abb16,1,0,EDSM-tol,0.1,78.42,82.25,ok,2.6
+abb,320,Abb16,1,0,PSM-BF-tol,0.05,67.25,62.02,ok,12.7
+abb,320,Abb16,1,10,EDSM-tol,0,58.4,55.72,ok,6.6
+abb,320,Abb16,1,10,PSM-BF-tol,0.2,58.96,49.88,ok,21.4
+abb,320,Abb16,2,0,EDSM-tol,0.1,66.05,90.44,ok,3.6
+abb,320,Abb16,2,0,PSM-BF-tol,0.1,59.78,52.69,ok,17.9
+abb,320,Abb16,2,10,EDSM-tol,0.1,47.6,59.42,ok,7.3
+abb,320,Abb16,2,10,PSM-BF-tol,0.1,61.71,51.02,ok,23.0
+abb,320,Abb16,4,0,EDSM-tol,0.1,60.72,99.06,ok,3.2
+abb,320,Abb16,4,0,PSM-BF-tol,0.05,65.79,71.68,ok,17.3
+abb,320,Abb16,4,10,EDSM-tol,0,55.72,51.1,ok,6.2
+abb,320,Abb16,4,10,PSM-BF-tol,0.1,55.65,56.67,ok,24.7
+abb,320,Abb16,5,0,EDSM-tol,0.1,65.53,100.0,ok,2.9
+abb,320,Abb16,5,0,PSM-BF-tol,0.1,64.08,58.4,ok,16.5
+abb,320,Abb16,5,10,EDSM-tol,0,57.58,53.93,ok,6.5
+abb,320,Abb16,5,10,PSM-BF-tol,0.05,49.93,51.77,ok,21.1
+abb,320,Abb16,8,0,EDSM-tol,0,96.08,96.48,ok,1.1
+abb,320,Abb16,8,0,PSM-BF-tol,0,72.08,86.1,ok,6.1
+abb,320,Abb16,8,10,EDSM-tol,0.1,69.83,77.16,ok,4.9
+abb,320,Abb16,8,10,PSM-BF-tol,0.1,66.56,59.89,ok,15.3
+abb,320,Abb16,6,0,EDSM-tol,0,88.58,98.12,ok,1.7
+abb,320,Abb16,6,0,PSM-BF-tol,0,98.91,99.37,ok,6.6
+abb,320,Abb16,6,10,EDSM-tol,0,54.53,57.67,ok,6.8
+abb,320,Abb16,6,10,PSM-BF-tol,0.2,56.53,56.77,ok,18.5
+abb,320,Abb16,9,0,EDSM-tol,0,79.05,92.7,ok,2.4
+abb,320,Abb16,9,0,PSM-BF-tol,0.1,68.2,79.3,ok,5.0
+abb,320,Abb16,9,10,EDSM-tol,0,50.9,49.42,ok,7.0
+abb,320,Abb16,9,10,PSM-BF-tol,0.05,54.17,53.48,ok,18.0
+abb,320,Abb16,7,0,EDSM-tol,0,96.71,99.2,ok,2.0
+abb,320,Abb16,7,0,PSM-BF-tol,0,70.82,99.0,ok,10.9
+abb,320,Abb16,7,10,EDSM-tol,0.2,60.31,56.21,ok,5.1
+abb,320,Abb16,7,10,PSM-BF-tol,0,60.31,56.66,ok,25.5
+abb,384,Abb32,0,0,EDSM-tol,0.1,75.61,82.06,ok,4.8
+abb,384,Abb32,0,0,PSM-BF-tol,0,61.21,91.75,ok,21.7
+abb,384,Abb32,0,10,EDSM-tol,0.2,59.23,60.64,ok,11.5
+abb,384,Abb32,0,10,PSM-BF-tol,0.05,57.38,52.94,ok,50.0
+abb,384,Abb32,2,0,EDSM-tol,0,80.15,72.88,ok,6.7
+abb,384,Abb32,2,0,PSM-BF-tol,0,56.43,64.35,ok,33.7
+abb,384,Abb32,2,10,EDSM-tol,0.2,56.09,60.27,ok,8.8
+abb,384,Abb32,2,10,PSM-BF-tol,0.1,63.33,56.93,ok,26.5
+abb,384,Abb32,1,0,EDSM-tol,0.1,65.0,60.9,ok,9.5
+abb,384,Abb32,1,0,PSM-BF-tol,0.05,62.47,54.92,ok,39.7
+abb,384,Abb32,1,10,EDSM-tol,0.1,48.96,52.64,ok,12.5
+abb,384,Abb32,1,10,PSM-BF-tol,0.05,60.28,54.42,ok,35.3
+abb,384,Abb32,3,0,EDSM-tol,0.1,69.81,69.92,ok,7.6
+abb,384,Abb32,3,0,PSM-BF-tol,0.05,60.38,59.34,ok,31.1
+abb,384,Abb32,3,10,EDSM-tol,0,51.61,57.42,ok,13.1
+abb,384,Abb32,3,10,PSM-BF-tol,0.1,51.37,55.97,ok,40.1
+abb,384,Abb32,4,0,EDSM-tol,0.1,68.27,65.23,ok,7.0
+abb,384,Abb32,4,0,PSM-BF-tol,0.2,59.52,52.53,ok,37.2
+abb,384,Abb32,4,10,EDSM-tol,0.2,55.13,59.42,ok,8.1
+abb,384,Abb32,4,10,PSM-BF-tol,0.2,57.06,49.65,ok,34.4
+abb,384,Abb32,5,0,EDSM-tol,0,76.24,91.13,ok,5.2
+abb,384,Abb32,5,0,PSM-BF-tol,0,65.62,69.73,ok,36.0
+abb,384,Abb32,5,10,EDSM-tol,0.2,64.58,64.13,ok,7.7
+abb,384,Abb32,5,10,PSM-BF-tol,0,62.37,58.51,ok,37.3
+abb,384,Abb32,6,0,EDSM-tol,0.2,55.4,54.5,ok,8.1
+abb,384,Abb32,6,0,PSM-BF-tol,0.05,59.13,55.26,ok,27.8
+abb,384,Abb32,6,10,EDSM-tol,0.2,57.76,52.22,ok,2.8
+abb,384,Abb32,6,10,PSM-BF-tol,0.2,68.1,50.5,ok,12.0
+abb,384,Abb32,7,0,EDSM-tol,0.1,78.12,75.81,ok,5.8
+abb,384,Abb32,7,0,PSM-BF-tol,0,61.6,66.56,ok,22.1
+abb,384,Abb32,7,10,EDSM-tol,0.1,59.43,54.88,ok,3.5
+abb,384,Abb32,7,10,PSM-BF-tol,0,60.45,52.75,ok,16.8
+abb,384,Abb32,8,0,EDSM-tol,0,58.53,56.67,ok,10.0
+abb,384,Abb32,8,0,PSM-BF-tol,0,59.01,56.73,ok,17.9
+abb,384,Abb32,8,10,EDSM-tol,0.2,50.58,53.9,ok,2.8
+abb,384,Abb32,8,10,PSM-BF-tol,0.1,46.88,52.43,ok,15.6
+abb,384,Abb32,9,0,EDSM-tol,0.2,56.74,55.2,ok,4.4
+abb,384,Abb32,9,0,PSM-BF-tol,0.1,58.26,50.89,ok,16.0
+abb,384,Abb32,9,10,EDSM-tol,0.1,58.95,53.58,ok,3.3
+abb,384,Abb32,9,10,PSM-BF-tol,0.2,59.13,51.78,ok,13.5
+abb,640,Abb32,0,0,EDSM-tol,0,96.46,100.0,ok,1.7
+abb,640,Abb32,0,0,PSM-BF-tol,0,69.26,100.0,ok,21.2
+abb,640,Abb32,0,10,EDSM-tol,0.2,66.55,64.14,ok,8.8
+abb,640,Abb32,0,10,PSM-BF-tol,0.2,60.41,53.43,ok,51.4
+abb,640,Abb32,2,0,EDSM-tol,0.1,84.58,94.36,ok,2.6
+abb,640,Abb32,2,0,PSM-BF-tol,0,68.65,65.43,ok,33.9
+abb,640,Abb32,2,10,EDSM-tol,0.2,69.04,76.85,ok,8.0
+abb,640,Abb32,2,10,PSM-BF-tol,0.2,58.66,54.01,ok,40.4
+abb,640,Abb32,3,0,EDSM-tol,0.2,79.32,79.13,ok,4.3
+abb,640,Abb32,3,0,PSM-BF-tol,0,77.48,72.27,ok,32.4
+abb,640,Abb32,3,10,EDSM-tol,0.2,63.25,71.07,ok,9.3
+abb,640,Abb32,3,10,PSM-BF-tol,0.1,55.42,56.66,ok,59.1
+abb,640,Abb32,5,0,EDSM-tol,0,97.36,100.0,ok,2.2
+abb,640,Abb32,5,0,PSM-BF-tol,0.05,65.23,71.86,ok,24.1
+abb,640,Abb32,5,10,EDSM-tol,0.1,54.02,59.65,ok,10.2
+abb,640,Abb32,5,10,PSM-BF-tol,0,56.32,56.45,ok,62.5
+abb,640,Abb32,4,0,EDSM-tol,0,97.91,96.97,ok,3.1
+abb,640,Abb32,4,0,PSM-BF-tol,0,69.35,85.34,ok,29.3
+abb,640,Abb32,4,10,EDSM-tol,0.1,59.9,55.42,ok,11.5
+abb,640,Abb32,4,10,PSM-BF-tol,0.2,54.3,51.87,ok,64.5
+abb,640,Abb32,1,0,EDSM-tol,0.2,63.29,64.45,ok,6.7
+abb,640,Abb32,1,0,PSM-BF-tol,0.05,66.69,52.84,ok,53.0
+abb,640,Abb32,1,10,EDSM-tol,0.1,51.26,53.43,ok,14.4
+abb,640,Abb32,1,10,PSM-BF-tol,0.1,59.07,52.41,ok,66.0
+abb,640,Abb32,7,0,EDSM-tol,0,92.89,98.29,ok,2.7
+abb,640,Abb32,7,0,PSM-BF-tol,0,68.25,73.26,ok,33.4
+abb,640,Abb32,7,10,EDSM-tol,0.2,59.56,78.62,ok,8.2
+abb,640,Abb32,7,10,PSM-BF-tol,0,54.39,54.66,ok,54.9
+abb,640,Abb32,6,0,EDSM-tol,0.2,61.42,70.19,ok,8.2
+abb,640,Abb32,6,0,PSM-BF-tol,0.1,58.55,52.16,ok,58.7
+abb,640,Abb32,6,10,EDSM-tol,0.1,57.92,55.29,ok,10.2
+abb,640,Abb32,6,10,PSM-BF-tol,0.1,64.95,51.17,ok,48.3
+abb,640,Abb32,8,0,EDSM-tol,0.1,65.87,96.53,ok,7.8
+abb,640,Abb32,8,0,PSM-BF-tol,0.05,60.03,56.97,ok,44.7
+abb,640,Abb32,8,10,EDSM-tol,0.1,54.77,52.16,ok,10.4
+abb,640,Abb32,8,10,PSM-BF-tol,0.1,56.95,52.92,ok,52.8
+abb,640,Abb32,9,0,EDSM-tol,0,66.94,99.12,ok,6.2
+abb,640,Abb32,9,0,PSM-BF-tol,0.2,60.88,58.15,ok,50.6
+abb,640,Abb32,9,10,EDSM-tol,0,58.45,61.51,ok,10.0
+abb,640,Abb32,9,10,PSM-BF-tol,0.05,58.73,52.73,ok,47.8
