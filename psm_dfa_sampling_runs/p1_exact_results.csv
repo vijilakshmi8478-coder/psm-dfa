@@ -1,0 +1,1201 @@
+Benchmark,Seed,NoisePct,Learner,BalancedAcc
+Tomita1,1060,0,rpni,100.0
+Tomita1,1060,0,edsm_h,79.86
+Tomita1,1060,0,psm_h,100.0
+Tomita1,1060,10,rpni,67.26
+Tomita1,1060,10,edsm_h,50.02
+Tomita1,1060,10,psm_h,87.55
+Tomita1,1061,0,rpni,100.0
+Tomita1,1061,0,edsm_h,96.36
+Tomita1,1061,0,psm_h,100.0
+Tomita1,1061,10,rpni,55.65
+Tomita1,1061,10,edsm_h,39.54
+Tomita1,1061,10,psm_h,60.06
+Tomita1,1062,0,rpni,100.0
+Tomita1,1062,0,edsm_h,96.35
+Tomita1,1062,0,psm_h,100.0
+Tomita1,1062,10,rpni,53.92
+Tomita1,1062,10,edsm_h,37.18
+Tomita1,1062,10,psm_h,57.21
+Tomita1,1063,0,rpni,100.0
+Tomita1,1063,0,edsm_h,91.33
+Tomita1,1063,0,psm_h,100.0
+Tomita1,1063,10,rpni,58.33
+Tomita1,1063,10,edsm_h,37.41
+Tomita1,1063,10,psm_h,58.33
+Tomita1,1064,0,rpni,100.0
+Tomita1,1064,0,edsm_h,87.66
+Tomita1,1064,0,psm_h,100.0
+Tomita1,1064,10,rpni,100.0
+Tomita1,1064,10,edsm_h,87.66
+Tomita1,1064,10,psm_h,100.0
+Tomita1,1065,0,rpni,100.0
+Tomita1,1065,0,edsm_h,100.0
+Tomita1,1065,0,psm_h,100.0
+Tomita1,1065,10,rpni,80.28
+Tomita1,1065,10,edsm_h,82.44
+Tomita1,1065,10,psm_h,89.8
+Tomita1,1066,0,rpni,100.0
+Tomita1,1066,0,edsm_h,79.94
+Tomita1,1066,0,psm_h,100.0
+Tomita1,1066,10,rpni,83.33
+Tomita1,1066,10,edsm_h,53.01
+Tomita1,1066,10,psm_h,100.0
+Tomita1,1067,0,rpni,100.0
+Tomita1,1067,0,edsm_h,91.33
+Tomita1,1067,0,psm_h,100.0
+Tomita1,1067,10,rpni,100.0
+Tomita1,1067,10,edsm_h,91.33
+Tomita1,1067,10,psm_h,100.0
+Tomita1,1068,0,rpni,100.0
+Tomita1,1068,0,edsm_h,100.0
+Tomita1,1068,0,psm_h,100.0
+Tomita1,1068,10,rpni,71.43
+Tomita1,1068,10,edsm_h,40.07
+Tomita1,1068,10,psm_h,71.43
+Tomita1,1069,0,rpni,100.0
+Tomita1,1069,0,edsm_h,78.58
+Tomita1,1069,0,psm_h,100.0
+Tomita1,1069,10,rpni,66.42
+Tomita1,1069,10,edsm_h,51.51
+Tomita1,1069,10,psm_h,66.42
+Tomita1,1070,0,rpni,100.0
+Tomita1,1070,0,edsm_h,96.35
+Tomita1,1070,0,psm_h,100.0
+Tomita1,1070,10,rpni,75.0
+Tomita1,1070,10,edsm_h,36.62
+Tomita1,1070,10,psm_h,66.67
+Tomita1,1071,0,rpni,100.0
+Tomita1,1071,0,edsm_h,80.57
+Tomita1,1071,0,psm_h,100.0
+Tomita1,1071,10,rpni,79.33
+Tomita1,1071,10,edsm_h,68.64
+Tomita1,1071,10,psm_h,86.46
+Tomita1,1072,0,rpni,100.0
+Tomita1,1072,0,edsm_h,83.34
+Tomita1,1072,0,psm_h,100.0
+Tomita1,1072,10,rpni,38.41
+Tomita1,1072,10,edsm_h,46.88
+Tomita1,1072,10,psm_h,46.94
+Tomita1,1073,0,rpni,100.0
+Tomita1,1073,0,edsm_h,82.91
+Tomita1,1073,0,psm_h,100.0
+Tomita1,1073,10,rpni,100.0
+Tomita1,1073,10,edsm_h,82.91
+Tomita1,1073,10,psm_h,100.0
+Tomita1,1074,0,rpni,100.0
+Tomita1,1074,0,edsm_h,80.44
+Tomita1,1074,0,psm_h,100.0
+Tomita1,1074,10,rpni,78.84
+Tomita1,1074,10,edsm_h,92.06
+Tomita1,1074,10,psm_h,98.92
+Tomita1,1075,0,rpni,100.0
+Tomita1,1075,0,edsm_h,96.36
+Tomita1,1075,0,psm_h,100.0
+Tomita1,1075,10,rpni,94.47
+Tomita1,1075,10,edsm_h,75.03
+Tomita1,1075,10,psm_h,94.47
+Tomita1,1076,0,rpni,100.0
+Tomita1,1076,0,edsm_h,85.19
+Tomita1,1076,0,psm_h,100.0
+Tomita1,1076,10,rpni,92.06
+Tomita1,1076,10,edsm_h,82.04
+Tomita1,1076,10,psm_h,85.05
+Tomita1,1077,0,rpni,100.0
+Tomita1,1077,0,edsm_h,76.6
+Tomita1,1077,0,psm_h,100.0
+Tomita1,1077,10,rpni,50.18
+Tomita1,1077,10,edsm_h,54.72
+Tomita1,1077,10,psm_h,57.28
+Tomita1,1078,0,rpni,100.0
+Tomita1,1078,0,edsm_h,76.95
+Tomita1,1078,0,psm_h,100.0
+Tomita1,1078,10,rpni,100.0
+Tomita1,1078,10,edsm_h,76.95
+Tomita1,1078,10,psm_h,100.0
+Tomita1,1079,0,rpni,100.0
+Tomita1,1079,0,edsm_h,83.35
+Tomita1,1079,0,psm_h,100.0
+Tomita1,1079,10,rpni,73.2
+Tomita1,1079,10,edsm_h,57.49
+Tomita1,1079,10,psm_h,85.7
+Tomita2,1060,0,rpni,99.78
+Tomita2,1060,0,edsm_h,85.46
+Tomita2,1060,0,psm_h,99.78
+Tomita2,1060,10,rpni,55.11
+Tomita2,1060,10,edsm_h,86.44
+Tomita2,1060,10,psm_h,55.11
+Tomita2,1061,0,rpni,97.74
+Tomita2,1061,0,edsm_h,97.74
+Tomita2,1061,0,psm_h,97.74
+Tomita2,1061,10,rpni,47.87
+Tomita2,1061,10,edsm_h,83.36
+Tomita2,1061,10,psm_h,87.64
+Tomita2,1062,0,rpni,97.74
+Tomita2,1062,0,edsm_h,87.52
+Tomita2,1062,0,psm_h,97.74
+Tomita2,1062,10,rpni,97.74
+Tomita2,1062,10,edsm_h,87.52
+Tomita2,1062,10,psm_h,97.74
+Tomita2,1063,0,rpni,97.74
+Tomita2,1063,0,edsm_h,83.36
+Tomita2,1063,0,psm_h,97.74
+Tomita2,1063,10,rpni,48.15
+Tomita2,1063,10,edsm_h,46.44
+Tomita2,1063,10,psm_h,48.15
+Tomita2,1064,0,rpni,97.74
+Tomita2,1064,0,edsm_h,87.52
+Tomita2,1064,0,psm_h,97.74
+Tomita2,1064,10,rpni,97.74
+Tomita2,1064,10,edsm_h,87.52
+Tomita2,1064,10,psm_h,97.74
+Tomita2,1065,0,rpni,97.74
+Tomita2,1065,0,edsm_h,89.41
+Tomita2,1065,0,psm_h,97.74
+Tomita2,1065,10,rpni,97.74
+Tomita2,1065,10,edsm_h,89.41
+Tomita2,1065,10,psm_h,97.74
+Tomita2,1066,0,rpni,97.74
+Tomita2,1066,0,edsm_h,85.74
+Tomita2,1066,0,psm_h,97.74
+Tomita2,1066,10,rpni,80.89
+Tomita2,1066,10,edsm_h,72.51
+Tomita2,1066,10,psm_h,80.89
+Tomita2,1067,0,rpni,97.74
+Tomita2,1067,0,edsm_h,87.33
+Tomita2,1067,0,psm_h,97.74
+Tomita2,1067,10,rpni,97.74
+Tomita2,1067,10,edsm_h,87.33
+Tomita2,1067,10,psm_h,97.74
+Tomita2,1068,0,rpni,97.74
+Tomita2,1068,0,edsm_h,86.66
+Tomita2,1068,0,psm_h,97.74
+Tomita2,1068,10,rpni,97.74
+Tomita2,1068,10,edsm_h,86.66
+Tomita2,1068,10,psm_h,97.74
+Tomita2,1069,0,rpni,97.74
+Tomita2,1069,0,edsm_h,85.74
+Tomita2,1069,0,psm_h,97.74
+Tomita2,1069,10,rpni,97.74
+Tomita2,1069,10,edsm_h,85.74
+Tomita2,1069,10,psm_h,97.74
+Tomita2,1070,0,rpni,97.74
+Tomita2,1070,0,edsm_h,90.51
+Tomita2,1070,0,psm_h,97.74
+Tomita2,1070,10,rpni,97.74
+Tomita2,1070,10,edsm_h,90.51
+Tomita2,1070,10,psm_h,97.74
+Tomita2,1071,0,rpni,97.74
+Tomita2,1071,0,edsm_h,87.52
+Tomita2,1071,0,psm_h,97.74
+Tomita2,1071,10,rpni,62.93
+Tomita2,1071,10,edsm_h,63.35
+Tomita2,1071,10,psm_h,96.39
+Tomita2,1072,0,rpni,97.74
+Tomita2,1072,0,edsm_h,85.74
+Tomita2,1072,0,psm_h,97.74
+Tomita2,1072,10,rpni,97.74
+Tomita2,1072,10,edsm_h,85.74
+Tomita2,1072,10,psm_h,97.74
+Tomita2,1073,0,rpni,97.74
+Tomita2,1073,0,edsm_h,85.74
+Tomita2,1073,0,psm_h,97.74
+Tomita2,1073,10,rpni,97.74
+Tomita2,1073,10,edsm_h,85.74
+Tomita2,1073,10,psm_h,97.74
+Tomita2,1074,0,rpni,97.74
+Tomita2,1074,0,edsm_h,83.36
+Tomita2,1074,0,psm_h,97.74
+Tomita2,1074,10,rpni,97.74
+Tomita2,1074,10,edsm_h,83.36
+Tomita2,1074,10,psm_h,97.74
+Tomita2,1075,0,rpni,97.74
+Tomita2,1075,0,edsm_h,83.36
+Tomita2,1075,0,psm_h,97.74
+Tomita2,1075,10,rpni,48.86
+Tomita2,1075,10,edsm_h,39.62
+Tomita2,1075,10,psm_h,48.86
+Tomita2,1076,0,rpni,97.74
+Tomita2,1076,0,edsm_h,85.74
+Tomita2,1076,0,psm_h,97.74
+Tomita2,1076,10,rpni,97.74
+Tomita2,1076,10,edsm_h,85.74
+Tomita2,1076,10,psm_h,97.74
+Tomita2,1077,0,rpni,97.74
+Tomita2,1077,0,edsm_h,88.73
+Tomita2,1077,0,psm_h,97.74
+Tomita2,1077,10,rpni,97.74
+Tomita2,1077,10,edsm_h,88.73
+Tomita2,1077,10,psm_h,97.74
+Tomita2,1078,0,rpni,97.74
+Tomita2,1078,0,edsm_h,83.36
+Tomita2,1078,0,psm_h,97.74
+Tomita2,1078,10,rpni,95.52
+Tomita2,1078,10,edsm_h,81.16
+Tomita2,1078,10,psm_h,95.52
+Tomita2,1079,0,rpni,97.74
+Tomita2,1079,0,edsm_h,90.22
+Tomita2,1079,0,psm_h,97.74
+Tomita2,1079,10,rpni,97.74
+Tomita2,1079,10,edsm_h,90.22
+Tomita2,1079,10,psm_h,97.74
+Tomita3,1060,0,rpni,53.94
+Tomita3,1060,0,edsm_h,100.0
+Tomita3,1060,0,psm_h,100.0
+Tomita3,1060,10,rpni,48.95
+Tomita3,1060,10,edsm_h,61.05
+Tomita3,1060,10,psm_h,70.23
+Tomita3,1061,0,rpni,52.64
+Tomita3,1061,0,edsm_h,100.0
+Tomita3,1061,0,psm_h,100.0
+Tomita3,1061,10,rpni,55.31
+Tomita3,1061,10,edsm_h,50.4
+Tomita3,1061,10,psm_h,82.05
+Tomita3,1062,0,rpni,55.83
+Tomita3,1062,0,edsm_h,100.0
+Tomita3,1062,0,psm_h,100.0
+Tomita3,1062,10,rpni,59.44
+Tomita3,1062,10,edsm_h,98.31
+Tomita3,1062,10,psm_h,83.91
+Tomita3,1063,0,rpni,58.36
+Tomita3,1063,0,edsm_h,100.0
+Tomita3,1063,0,psm_h,87.11
+Tomita3,1063,10,rpni,58.96
+Tomita3,1063,10,edsm_h,92.5
+Tomita3,1063,10,psm_h,72.22
+Tomita3,1064,0,rpni,100.0
+Tomita3,1064,0,edsm_h,100.0
+Tomita3,1064,0,psm_h,100.0
+Tomita3,1064,10,rpni,51.13
+Tomita3,1064,10,edsm_h,51.53
+Tomita3,1064,10,psm_h,89.6
+Tomita3,1065,0,rpni,56.81
+Tomita3,1065,0,edsm_h,100.0
+Tomita3,1065,0,psm_h,83.46
+Tomita3,1065,10,rpni,58.06
+Tomita3,1065,10,edsm_h,80.84
+Tomita3,1065,10,psm_h,89.28
+Tomita3,1066,0,rpni,58.21
+Tomita3,1066,0,edsm_h,92.51
+Tomita3,1066,0,psm_h,65.5
+Tomita3,1066,10,rpni,55.25
+Tomita3,1066,10,edsm_h,71.56
+Tomita3,1066,10,psm_h,70.37
+Tomita3,1067,0,rpni,64.85
+Tomita3,1067,0,edsm_h,93.96
+Tomita3,1067,0,psm_h,100.0
+Tomita3,1067,10,rpni,53.57
+Tomita3,1067,10,edsm_h,90.9
+Tomita3,1067,10,psm_h,75.83
+Tomita3,1068,0,rpni,53.66
+Tomita3,1068,0,edsm_h,100.0
+Tomita3,1068,0,psm_h,90.41
+Tomita3,1068,10,rpni,49.96
+Tomita3,1068,10,edsm_h,96.38
+Tomita3,1068,10,psm_h,61.87
+Tomita3,1069,0,rpni,52.16
+Tomita3,1069,0,edsm_h,85.47
+Tomita3,1069,0,psm_h,100.0
+Tomita3,1069,10,rpni,56.1
+Tomita3,1069,10,edsm_h,77.09
+Tomita3,1069,10,psm_h,70.94
+Tomita3,1070,0,rpni,59.62
+Tomita3,1070,0,edsm_h,92.5
+Tomita3,1070,0,psm_h,92.5
+Tomita3,1070,10,rpni,53.58
+Tomita3,1070,10,edsm_h,61.41
+Tomita3,1070,10,psm_h,64.0
+Tomita3,1071,0,rpni,100.0
+Tomita3,1071,0,edsm_h,100.0
+Tomita3,1071,0,psm_h,100.0
+Tomita3,1071,10,rpni,51.67
+Tomita3,1071,10,edsm_h,87.47
+Tomita3,1071,10,psm_h,75.27
+Tomita3,1072,0,rpni,100.0
+Tomita3,1072,0,edsm_h,100.0
+Tomita3,1072,0,psm_h,100.0
+Tomita3,1072,10,rpni,54.46
+Tomita3,1072,10,edsm_h,53.55
+Tomita3,1072,10,psm_h,72.37
+Tomita3,1074,0,rpni,56.01
+Tomita3,1074,0,edsm_h,100.0
+Tomita3,1074,0,psm_h,100.0
+Tomita3,1074,10,rpni,55.69
+Tomita3,1074,10,edsm_h,56.63
+Tomita3,1074,10,psm_h,60.76
+Tomita3,1073,0,rpni,59.15
+Tomita3,1073,0,edsm_h,100.0
+Tomita3,1073,0,psm_h,100.0
+Tomita3,1073,10,rpni,51.47
+Tomita3,1073,10,edsm_h,63.85
+Tomita3,1073,10,psm_h,54.81
+Tomita3,1075,0,rpni,54.19
+Tomita3,1075,0,edsm_h,92.5
+Tomita3,1075,0,psm_h,88.6
+Tomita3,1075,10,rpni,51.68
+Tomita3,1075,10,edsm_h,51.44
+Tomita3,1075,10,psm_h,63.49
+Tomita3,1077,0,rpni,100.0
+Tomita3,1077,0,edsm_h,92.5
+Tomita3,1077,0,psm_h,100.0
+Tomita3,1077,10,rpni,50.35
+Tomita3,1077,10,edsm_h,92.5
+Tomita3,1077,10,psm_h,91.58
+Tomita3,1076,0,rpni,56.32
+Tomita3,1076,0,edsm_h,100.0
+Tomita3,1076,0,psm_h,65.78
+Tomita3,1076,10,rpni,54.25
+Tomita3,1076,10,edsm_h,58.06
+Tomita3,1076,10,psm_h,61.26
+Tomita3,1078,0,rpni,53.13
+Tomita3,1078,0,edsm_h,100.0
+Tomita3,1078,0,psm_h,67.9
+Tomita3,1078,10,rpni,51.45
+Tomita3,1078,10,edsm_h,56.66
+Tomita3,1078,10,psm_h,77.27
+Tomita4,1060,0,rpni,71.0
+Tomita4,1060,0,edsm_h,53.04
+Tomita4,1060,0,psm_h,100.0
+Tomita4,1060,10,rpni,56.99
+Tomita4,1060,10,edsm_h,56.5
+Tomita4,1060,10,psm_h,81.85
+Tomita3,1079,0,rpni,62.31
+Tomita3,1079,0,edsm_h,100.0
+Tomita3,1079,0,psm_h,66.82
+Tomita3,1079,10,rpni,51.27
+Tomita3,1079,10,edsm_h,91.62
+Tomita3,1079,10,psm_h,62.6
+Tomita4,1061,0,rpni,59.4
+Tomita4,1061,0,edsm_h,58.7
+Tomita4,1061,0,psm_h,100.0
+Tomita4,1061,10,rpni,55.6
+Tomita4,1061,10,edsm_h,63.73
+Tomita4,1061,10,psm_h,54.84
+Tomita4,1062,0,rpni,54.42
+Tomita4,1062,0,edsm_h,74.14
+Tomita4,1062,0,psm_h,85.51
+Tomita4,1062,10,rpni,48.33
+Tomita4,1062,10,edsm_h,65.35
+Tomita4,1062,10,psm_h,47.12
+Tomita4,1063,0,rpni,57.4
+Tomita4,1063,0,edsm_h,66.96
+Tomita4,1063,0,psm_h,100.0
+Tomita4,1063,10,rpni,51.61
+Tomita4,1063,10,edsm_h,61.57
+Tomita4,1063,10,psm_h,96.92
+Tomita4,1064,0,rpni,54.11
+Tomita4,1064,0,edsm_h,100.0
+Tomita4,1064,0,psm_h,90.37
+Tomita4,1064,10,rpni,51.99
+Tomita4,1064,10,edsm_h,100.0
+Tomita4,1064,10,psm_h,69.87
+Tomita4,1065,0,rpni,58.65
+Tomita4,1065,0,edsm_h,56.08
+Tomita4,1065,0,psm_h,100.0
+Tomita4,1065,10,rpni,53.87
+Tomita4,1065,10,edsm_h,50.87
+Tomita4,1065,10,psm_h,96.12
+Tomita4,1067,0,rpni,61.06
+Tomita4,1067,0,edsm_h,54.62
+Tomita4,1067,0,psm_h,93.5
+Tomita4,1067,10,rpni,57.62
+Tomita4,1067,10,edsm_h,59.46
+Tomita4,1067,10,psm_h,68.49
+Tomita4,1066,0,rpni,64.56
+Tomita4,1066,0,edsm_h,67.85
+Tomita4,1066,0,psm_h,100.0
+Tomita4,1066,10,rpni,53.89
+Tomita4,1066,10,edsm_h,54.74
+Tomita4,1066,10,psm_h,50.78
+Tomita4,1068,0,rpni,57.09
+Tomita4,1068,0,edsm_h,51.46
+Tomita4,1068,0,psm_h,100.0
+Tomita4,1068,10,rpni,48.02
+Tomita4,1068,10,edsm_h,61.74
+Tomita4,1068,10,psm_h,86.29
+Tomita4,1069,0,rpni,63.01
+Tomita4,1069,0,edsm_h,62.79
+Tomita4,1069,0,psm_h,90.62
+Tomita4,1069,10,rpni,54.76
+Tomita4,1069,10,edsm_h,58.5
+Tomita4,1069,10,psm_h,69.05
+Tomita4,1070,0,rpni,58.97
+Tomita4,1070,0,edsm_h,67.84
+Tomita4,1070,0,psm_h,100.0
+Tomita4,1070,10,rpni,50.74
+Tomita4,1070,10,edsm_h,56.5
+Tomita4,1070,10,psm_h,66.44
+Tomita4,1071,0,rpni,59.58
+Tomita4,1071,0,edsm_h,56.52
+Tomita4,1071,0,psm_h,100.0
+Tomita4,1071,10,rpni,57.2
+Tomita4,1071,10,edsm_h,52.96
+Tomita4,1071,10,psm_h,76.02
+Tomita4,1072,0,rpni,67.67
+Tomita4,1072,0,edsm_h,59.08
+Tomita4,1072,0,psm_h,89.95
+Tomita4,1072,10,rpni,54.73
+Tomita4,1072,10,edsm_h,55.26
+Tomita4,1072,10,psm_h,67.93
+Tomita4,1073,0,rpni,56.31
+Tomita4,1073,0,edsm_h,100.0
+Tomita4,1073,0,psm_h,92.41
+Tomita4,1073,10,rpni,55.83
+Tomita4,1073,10,edsm_h,51.93
+Tomita4,1073,10,psm_h,64.86
+Tomita4,1074,0,rpni,56.67
+Tomita4,1074,0,edsm_h,51.3
+Tomita4,1074,0,psm_h,74.7
+Tomita4,1074,10,rpni,54.96
+Tomita4,1074,10,edsm_h,61.37
+Tomita4,1074,10,psm_h,71.94
+Tomita4,1075,0,rpni,49.37
+Tomita4,1075,0,edsm_h,60.62
+Tomita4,1075,0,psm_h,100.0
+Tomita4,1075,10,rpni,59.61
+Tomita4,1075,10,edsm_h,58.94
+Tomita4,1075,10,psm_h,100.0
+Tomita4,1076,0,rpni,64.35
+Tomita4,1076,0,edsm_h,73.27
+Tomita4,1076,0,psm_h,100.0
+Tomita4,1076,10,rpni,55.76
+Tomita4,1076,10,edsm_h,58.78
+Tomita4,1076,10,psm_h,75.99
+Tomita4,1077,0,rpni,60.66
+Tomita4,1077,0,edsm_h,58.18
+Tomita4,1077,0,psm_h,100.0
+Tomita4,1077,10,rpni,49.28
+Tomita4,1077,10,edsm_h,47.86
+Tomita4,1077,10,psm_h,80.44
+Tomita4,1078,0,rpni,54.79
+Tomita4,1078,0,edsm_h,100.0
+Tomita4,1078,0,psm_h,96.01
+Tomita4,1078,10,rpni,65.16
+Tomita4,1078,10,edsm_h,71.15
+Tomita4,1078,10,psm_h,55.31
+Tomita4,1079,0,rpni,66.39
+Tomita4,1079,0,edsm_h,58.81
+Tomita4,1079,0,psm_h,100.0
+Tomita4,1079,10,rpni,55.94
+Tomita4,1079,10,edsm_h,52.37
+Tomita4,1079,10,psm_h,58.84
+Tomita5,1060,0,rpni,76.52
+Tomita5,1060,0,edsm_h,87.49
+Tomita5,1060,0,psm_h,48.92
+Tomita5,1060,10,rpni,75.35
+Tomita5,1060,10,edsm_h,87.49
+Tomita5,1060,10,psm_h,51.08
+Tomita5,1061,0,rpni,71.89
+Tomita5,1061,0,edsm_h,80.95
+Tomita5,1061,0,psm_h,74.5
+Tomita5,1061,10,rpni,50.14
+Tomita5,1061,10,edsm_h,54.99
+Tomita5,1061,10,psm_h,54.15
+Tomita5,1062,0,rpni,48.5
+Tomita5,1062,0,edsm_h,50.09
+Tomita5,1062,0,psm_h,51.34
+Tomita5,1062,10,rpni,49.13
+Tomita5,1062,10,edsm_h,50.18
+Tomita5,1062,10,psm_h,49.07
+Tomita5,1063,0,rpni,54.55
+Tomita5,1063,0,edsm_h,79.68
+Tomita5,1063,0,psm_h,49.5
+Tomita5,1063,10,rpni,50.17
+Tomita5,1063,10,edsm_h,87.5
+Tomita5,1063,10,psm_h,50.45
+Tomita5,1064,0,rpni,51.45
+Tomita5,1064,0,edsm_h,50.12
+Tomita5,1064,0,psm_h,49.68
+Tomita5,1064,10,rpni,51.63
+Tomita5,1064,10,edsm_h,50.43
+Tomita5,1064,10,psm_h,49.78
+Tomita5,1065,0,rpni,49.59
+Tomita5,1065,0,edsm_h,87.49
+Tomita5,1065,0,psm_h,82.69
+Tomita5,1065,10,rpni,69.7
+Tomita5,1065,10,edsm_h,87.49
+Tomita5,1065,10,psm_h,55.34
+Tomita5,1066,0,rpni,60.51
+Tomita5,1066,0,edsm_h,78.31
+Tomita5,1066,0,psm_h,83.34
+Tomita5,1066,10,rpni,56.3
+Tomita5,1066,10,edsm_h,87.51
+Tomita5,1066,10,psm_h,49.4
+Tomita5,1067,0,rpni,78.38
+Tomita5,1067,0,edsm_h,49.66
+Tomita5,1067,0,psm_h,83.68
+Tomita5,1067,10,rpni,65.04
+Tomita5,1067,10,edsm_h,49.48
+Tomita5,1067,10,psm_h,56.02
+Tomita5,1068,0,rpni,51.11
+Tomita5,1068,0,edsm_h,87.5
+Tomita5,1068,0,psm_h,70.36
+Tomita5,1068,10,rpni,50.02
+Tomita5,1068,10,edsm_h,87.5
+Tomita5,1068,10,psm_h,65.28
+Tomita5,1069,0,rpni,49.59
+Tomita5,1069,0,edsm_h,87.49
+Tomita5,1069,0,psm_h,68.17
+Tomita5,1069,10,rpni,51.17
+Tomita5,1069,10,edsm_h,79.18
+Tomita5,1069,10,psm_h,59.49
+Tomita5,1070,0,rpni,61.32
+Tomita5,1070,0,edsm_h,66.22
+Tomita5,1070,0,psm_h,49.52
+Tomita5,1070,10,rpni,49.79
+Tomita5,1070,10,edsm_h,49.44
+Tomita5,1070,10,psm_h,50.62
+Tomita5,1072,0,rpni,50.95
+Tomita5,1072,0,edsm_h,78.08
+Tomita5,1072,0,psm_h,49.62
+Tomita5,1072,10,rpni,48.91
+Tomita5,1072,10,edsm_h,49.99
+Tomita5,1072,10,psm_h,55.19
+Tomita5,1071,0,rpni,49.92
+Tomita5,1071,0,edsm_h,49.67
+Tomita5,1071,0,psm_h,71.29
+Tomita5,1071,10,rpni,50.49
+Tomita5,1071,10,edsm_h,51.58
+Tomita5,1071,10,psm_h,53.55
+Tomita5,1073,0,rpni,48.67
+Tomita5,1073,0,edsm_h,87.5
+Tomita5,1073,0,psm_h,56.32
+Tomita5,1073,10,rpni,50.57
+Tomita5,1073,10,edsm_h,82.06
+Tomita5,1073,10,psm_h,49.06
+Tomita5,1074,0,rpni,77.19
+Tomita5,1074,0,edsm_h,79.54
+Tomita5,1074,0,psm_h,81.95
+Tomita5,1074,10,rpni,71.15
+Tomita5,1074,10,edsm_h,87.49
+Tomita5,1074,10,psm_h,49.4
+Tomita5,1075,0,rpni,49.6
+Tomita5,1075,0,edsm_h,87.49
+Tomita5,1075,0,psm_h,49.09
+Tomita5,1075,10,rpni,49.36
+Tomita5,1075,10,edsm_h,49.87
+Tomita5,1075,10,psm_h,49.52
+Tomita5,1076,0,rpni,49.45
+Tomita5,1076,0,edsm_h,87.48
+Tomita5,1076,0,psm_h,57.94
+Tomita5,1076,10,rpni,49.62
+Tomita5,1076,10,edsm_h,49.59
+Tomita5,1076,10,psm_h,69.78
+Tomita5,1077,0,rpni,54.82
+Tomita5,1077,0,edsm_h,87.5
+Tomita5,1077,0,psm_h,49.39
+Tomita5,1077,10,rpni,51.39
+Tomita5,1077,10,edsm_h,59.58
+Tomita5,1077,10,psm_h,49.72
+Tomita5,1078,0,rpni,50.61
+Tomita5,1078,0,edsm_h,87.51
+Tomita5,1078,0,psm_h,62.1
+Tomita5,1078,10,rpni,63.8
+Tomita5,1078,10,edsm_h,87.51
+Tomita5,1078,10,psm_h,72.44
+Tomita5,1079,0,rpni,65.88
+Tomita5,1079,0,edsm_h,87.5
+Tomita5,1079,0,psm_h,68.57
+Tomita5,1079,10,rpni,53.13
+Tomita5,1079,10,edsm_h,51.56
+Tomita5,1079,10,psm_h,67.81
+Tomita6,1060,0,rpni,50.14
+Tomita6,1060,0,edsm_h,49.8
+Tomita6,1060,0,psm_h,49.68
+Tomita6,1060,10,rpni,49.94
+Tomita6,1060,10,edsm_h,49.26
+Tomita6,1060,10,psm_h,50.82
+Tomita6,1061,0,rpni,50.21
+Tomita6,1061,0,edsm_h,49.91
+Tomita6,1061,0,psm_h,50.09
+Tomita6,1061,10,rpni,49.85
+Tomita6,1061,10,edsm_h,48.42
+Tomita6,1061,10,psm_h,49.76
+Tomita6,1062,0,rpni,49.84
+Tomita6,1062,0,edsm_h,49.29
+Tomita6,1062,0,psm_h,50.7
+Tomita6,1062,10,rpni,50.24
+Tomita6,1062,10,edsm_h,49.44
+Tomita6,1062,10,psm_h,50.47
+Tomita6,1063,0,rpni,46.15
+Tomita6,1063,0,edsm_h,46.3
+Tomita6,1063,0,psm_h,50.0
+Tomita6,1063,10,rpni,49.98
+Tomita6,1063,10,edsm_h,46.31
+Tomita6,1063,10,psm_h,48.84
+Tomita6,1064,0,rpni,48.58
+Tomita6,1064,0,edsm_h,50.12
+Tomita6,1064,0,psm_h,48.92
+Tomita6,1064,10,rpni,48.51
+Tomita6,1064,10,edsm_h,49.94
+Tomita6,1064,10,psm_h,49.11
+Tomita6,1065,0,rpni,47.4
+Tomita6,1065,0,edsm_h,49.65
+Tomita6,1065,0,psm_h,50.22
+Tomita6,1065,10,rpni,48.07
+Tomita6,1065,10,edsm_h,46.22
+Tomita6,1065,10,psm_h,51.01
+Tomita6,1066,0,rpni,49.71
+Tomita6,1066,0,edsm_h,49.59
+Tomita6,1066,0,psm_h,50.27
+Tomita6,1066,10,rpni,49.61
+Tomita6,1066,10,edsm_h,49.43
+Tomita6,1066,10,psm_h,49.77
+Tomita6,1067,0,rpni,49.91
+Tomita6,1067,0,edsm_h,49.34
+Tomita6,1067,0,psm_h,49.79
+Tomita6,1067,10,rpni,49.9
+Tomita6,1067,10,edsm_h,50.43
+Tomita6,1067,10,psm_h,50.11
+Tomita6,1068,0,rpni,49.57
+Tomita6,1068,0,edsm_h,46.75
+Tomita6,1068,0,psm_h,50.22
+Tomita6,1068,10,rpni,48.28
+Tomita6,1068,10,edsm_h,46.41
+Tomita6,1068,10,psm_h,49.77
+Tomita6,1070,0,rpni,49.95
+Tomita6,1070,0,edsm_h,50.55
+Tomita6,1070,0,psm_h,50.22
+Tomita6,1070,10,rpni,49.95
+Tomita6,1070,10,edsm_h,49.85
+Tomita6,1070,10,psm_h,49.92
+Tomita6,1069,0,rpni,49.48
+Tomita6,1069,0,edsm_h,50.28
+Tomita6,1069,0,psm_h,49.54
+Tomita6,1069,10,rpni,49.91
+Tomita6,1069,10,edsm_h,49.43
+Tomita6,1069,10,psm_h,49.87
+Tomita6,1071,0,rpni,49.5
+Tomita6,1071,0,edsm_h,50.53
+Tomita6,1071,0,psm_h,49.65
+Tomita6,1071,10,rpni,49.88
+Tomita6,1071,10,edsm_h,49.42
+Tomita6,1071,10,psm_h,49.79
+Tomita6,1072,0,rpni,50.0
+Tomita6,1072,0,edsm_h,49.14
+Tomita6,1072,0,psm_h,50.54
+Tomita6,1072,10,rpni,49.78
+Tomita6,1072,10,edsm_h,49.81
+Tomita6,1072,10,psm_h,49.56
+Tomita6,1073,0,rpni,49.62
+Tomita6,1073,0,edsm_h,51.24
+Tomita6,1073,0,psm_h,50.17
+Tomita6,1073,10,rpni,50.0
+Tomita6,1073,10,edsm_h,49.73
+Tomita6,1073,10,psm_h,51.76
+Tomita6,1074,0,rpni,49.77
+Tomita6,1074,0,edsm_h,47.89
+Tomita6,1074,0,psm_h,49.81
+Tomita6,1074,10,rpni,50.12
+Tomita6,1074,10,edsm_h,49.71
+Tomita6,1074,10,psm_h,50.09
+Tomita6,1075,0,rpni,48.62
+Tomita6,1075,0,edsm_h,49.91
+Tomita6,1075,0,psm_h,49.84
+Tomita6,1075,10,rpni,51.45
+Tomita6,1075,10,edsm_h,50.09
+Tomita6,1075,10,psm_h,51.64
+Tomita6,1076,0,rpni,49.4
+Tomita6,1076,0,edsm_h,50.35
+Tomita6,1076,0,psm_h,50.4
+Tomita6,1076,10,rpni,48.12
+Tomita6,1076,10,edsm_h,50.3
+Tomita6,1076,10,psm_h,49.67
+Tomita6,1077,0,rpni,49.9
+Tomita6,1077,0,edsm_h,49.97
+Tomita6,1077,0,psm_h,50.34
+Tomita6,1077,10,rpni,49.89
+Tomita6,1077,10,edsm_h,49.57
+Tomita6,1077,10,psm_h,49.64
+Tomita6,1078,0,rpni,49.53
+Tomita6,1078,0,edsm_h,49.47
+Tomita6,1078,0,psm_h,49.93
+Tomita6,1078,10,rpni,49.7
+Tomita6,1078,10,edsm_h,49.9
+Tomita6,1078,10,psm_h,50.03
+Tomita7,1060,0,rpni,83.02
+Tomita7,1060,0,edsm_h,99.44
+Tomita7,1060,0,psm_h,99.44
+Tomita7,1060,10,rpni,53.46
+Tomita7,1060,10,edsm_h,66.04
+Tomita7,1060,10,psm_h,66.46
+Tomita6,1079,0,rpni,51.16
+Tomita6,1079,0,edsm_h,51.4
+Tomita6,1079,0,psm_h,50.05
+Tomita6,1079,10,rpni,50.26
+Tomita6,1079,10,edsm_h,49.87
+Tomita6,1079,10,psm_h,50.22
+Tomita7,1062,0,rpni,65.12
+Tomita7,1062,0,edsm_h,99.44
+Tomita7,1062,0,psm_h,79.73
+Tomita7,1062,10,rpni,63.18
+Tomita7,1062,10,edsm_h,78.23
+Tomita7,1062,10,psm_h,91.42
+Tomita7,1061,0,rpni,99.44
+Tomita7,1061,0,edsm_h,69.37
+Tomita7,1061,0,psm_h,99.44
+Tomita7,1061,10,rpni,61.61
+Tomita7,1061,10,edsm_h,58.97
+Tomita7,1061,10,psm_h,78.4
+Tomita7,1063,0,rpni,95.84
+Tomita7,1063,0,edsm_h,95.84
+Tomita7,1063,0,psm_h,95.84
+Tomita7,1063,10,rpni,62.61
+Tomita7,1063,10,edsm_h,66.21
+Tomita7,1063,10,psm_h,72.68
+Tomita7,1064,0,rpni,100.0
+Tomita7,1064,0,edsm_h,61.84
+Tomita7,1064,0,psm_h,100.0
+Tomita7,1064,10,rpni,58.82
+Tomita7,1064,10,edsm_h,59.26
+Tomita7,1064,10,psm_h,62.56
+Tomita7,1065,0,rpni,64.49
+Tomita7,1065,0,edsm_h,70.59
+Tomita7,1065,0,psm_h,90.25
+Tomita7,1065,10,rpni,59.52
+Tomita7,1065,10,edsm_h,64.56
+Tomita7,1065,10,psm_h,79.02
+Tomita7,1066,0,rpni,99.44
+Tomita7,1066,0,edsm_h,61.08
+Tomita7,1066,0,psm_h,99.44
+Tomita7,1066,10,rpni,53.41
+Tomita7,1066,10,edsm_h,72.48
+Tomita7,1066,10,psm_h,92.19
+Tomita7,1067,0,rpni,99.44
+Tomita7,1067,0,edsm_h,99.44
+Tomita7,1067,0,psm_h,99.44
+Tomita7,1067,10,rpni,58.9
+Tomita7,1067,10,edsm_h,56.15
+Tomita7,1067,10,psm_h,76.22
+Tomita7,1068,0,rpni,99.44
+Tomita7,1068,0,edsm_h,99.44
+Tomita7,1068,0,psm_h,99.44
+Tomita7,1068,10,rpni,71.66
+Tomita7,1068,10,edsm_h,54.83
+Tomita7,1068,10,psm_h,71.02
+Tomita7,1070,0,rpni,81.47
+Tomita7,1070,0,edsm_h,69.01
+Tomita7,1070,0,psm_h,96.36
+Tomita7,1070,10,rpni,81.47
+Tomita7,1070,10,edsm_h,99.44
+Tomita7,1070,10,psm_h,96.36
+Tomita7,1069,0,rpni,74.41
+Tomita7,1069,0,edsm_h,99.44
+Tomita7,1069,0,psm_h,74.06
+Tomita7,1069,10,rpni,57.93
+Tomita7,1069,10,edsm_h,95.84
+Tomita7,1069,10,psm_h,69.42
+Tomita7,1071,0,rpni,99.44
+Tomita7,1071,0,edsm_h,99.44
+Tomita7,1071,0,psm_h,82.06
+Tomita7,1071,10,rpni,57.15
+Tomita7,1071,10,edsm_h,76.58
+Tomita7,1071,10,psm_h,77.05
+Tomita7,1072,0,rpni,73.4
+Tomita7,1072,0,edsm_h,99.44
+Tomita7,1072,0,psm_h,94.07
+Tomita7,1072,10,rpni,71.13
+Tomita7,1072,10,edsm_h,86.41
+Tomita7,1072,10,psm_h,80.83
+Tomita7,1074,0,rpni,89.41
+Tomita7,1074,0,edsm_h,66.59
+Tomita7,1074,0,psm_h,94.07
+Tomita7,1074,10,rpni,86.84
+Tomita7,1074,10,edsm_h,66.55
+Tomita7,1074,10,psm_h,91.33
+Tomita7,1073,0,rpni,96.37
+Tomita7,1073,0,edsm_h,96.37
+Tomita7,1073,0,psm_h,96.37
+Tomita7,1073,10,rpni,54.32
+Tomita7,1073,10,edsm_h,60.91
+Tomita7,1073,10,psm_h,74.77
+Tomita7,1075,0,rpni,62.45
+Tomita7,1075,0,edsm_h,90.25
+Tomita7,1075,0,psm_h,89.17
+Tomita7,1075,10,rpni,68.89
+Tomita7,1075,10,edsm_h,68.51
+Tomita7,1075,10,psm_h,62.74
+Tomita7,1076,0,rpni,72.45
+Tomita7,1076,0,edsm_h,67.72
+Tomita7,1076,0,psm_h,96.37
+Tomita7,1076,10,rpni,60.14
+Tomita7,1076,10,edsm_h,73.41
+Tomita7,1076,10,psm_h,67.31
+Tomita7,1078,0,rpni,72.05
+Tomita7,1078,0,edsm_h,99.44
+Tomita7,1078,0,psm_h,90.93
+Tomita7,1078,10,rpni,64.98
+Tomita7,1078,10,edsm_h,63.03
+Tomita7,1078,10,psm_h,77.41
+Tomita7,1077,0,rpni,65.1
+Tomita7,1077,0,edsm_h,69.87
+Tomita7,1077,0,psm_h,95.81
+Tomita7,1077,10,rpni,63.62
+Tomita7,1077,10,edsm_h,68.08
+Tomita7,1077,10,psm_h,76.49
+Tomita7,1079,0,rpni,67.5
+Tomita7,1079,0,edsm_h,99.44
+Tomita7,1079,0,psm_h,96.38
+Tomita7,1079,10,rpni,68.12
+Tomita7,1079,10,edsm_h,63.64
+Tomita7,1079,10,psm_h,88.13
+RandomDFA n=4,36110,0,rpni,100.0
+RandomDFA n=4,36110,0,edsm_h,100.0
+RandomDFA n=4,36110,0,psm_h,100.0
+RandomDFA n=4,36110,10,rpni,64.3
+RandomDFA n=4,36110,10,edsm_h,55.04
+RandomDFA n=4,36110,10,psm_h,54.74
+RandomDFA n=4,36111,0,rpni,99.96
+RandomDFA n=4,36111,0,edsm_h,99.96
+RandomDFA n=4,36111,0,psm_h,99.65
+RandomDFA n=4,36111,10,rpni,81.54
+RandomDFA n=4,36111,10,edsm_h,99.84
+RandomDFA n=4,36111,10,psm_h,87.33
+RandomDFA n=4,36115,0,rpni,93.41
+RandomDFA n=4,36115,0,edsm_h,100.0
+RandomDFA n=4,36115,0,psm_h,82.44
+RandomDFA n=4,36115,10,rpni,73.08
+RandomDFA n=4,36115,10,edsm_h,68.28
+RandomDFA n=4,36115,10,psm_h,66.66
+RandomDFA n=4,36116,0,rpni,100.0
+RandomDFA n=4,36116,0,edsm_h,100.0
+RandomDFA n=4,36116,0,psm_h,100.0
+RandomDFA n=4,36116,10,rpni,68.5
+RandomDFA n=4,36116,10,edsm_h,85.97
+RandomDFA n=4,36116,10,psm_h,78.87
+RandomDFA n=4,36119,0,rpni,100.0
+RandomDFA n=4,36119,0,edsm_h,100.0
+RandomDFA n=4,36119,0,psm_h,100.0
+RandomDFA n=4,36119,10,rpni,77.01
+RandomDFA n=4,36119,10,edsm_h,91.98
+RandomDFA n=4,36119,10,psm_h,66.83
+RandomDFA n=4,36120,0,rpni,100.0
+RandomDFA n=4,36120,0,edsm_h,100.0
+RandomDFA n=4,36120,0,psm_h,93.8
+RandomDFA n=4,36120,10,rpni,58.97
+RandomDFA n=4,36120,10,edsm_h,82.53
+RandomDFA n=4,36120,10,psm_h,83.03
+RandomDFA n=4,36123,0,rpni,100.0
+RandomDFA n=4,36123,0,edsm_h,100.0
+RandomDFA n=4,36123,0,psm_h,100.0
+RandomDFA n=4,36123,10,rpni,72.17
+RandomDFA n=4,36123,10,edsm_h,72.68
+RandomDFA n=4,36123,10,psm_h,83.29
+RandomDFA n=4,36124,0,rpni,99.94
+RandomDFA n=4,36124,0,edsm_h,99.94
+RandomDFA n=4,36124,0,psm_h,99.89
+RandomDFA n=4,36124,10,rpni,67.71
+RandomDFA n=4,36124,10,edsm_h,77.97
+RandomDFA n=4,36124,10,psm_h,83.02
+RandomDFA n=4,36125,0,rpni,100.0
+RandomDFA n=4,36125,0,edsm_h,100.0
+RandomDFA n=4,36125,0,psm_h,80.29
+RandomDFA n=4,36125,10,rpni,85.54
+RandomDFA n=4,36125,10,edsm_h,93.96
+RandomDFA n=4,36125,10,psm_h,60.14
+RandomDFA n=4,36127,0,rpni,100.0
+RandomDFA n=4,36127,0,edsm_h,63.31
+RandomDFA n=4,36127,0,psm_h,100.0
+RandomDFA n=4,36127,10,rpni,62.09
+RandomDFA n=4,36127,10,edsm_h,90.27
+RandomDFA n=4,36127,10,psm_h,60.71
+RandomDFA n=4,36130,0,rpni,100.0
+RandomDFA n=4,36130,0,edsm_h,100.0
+RandomDFA n=4,36130,0,psm_h,63.85
+RandomDFA n=4,36130,10,rpni,67.42
+RandomDFA n=4,36130,10,edsm_h,82.11
+RandomDFA n=4,36130,10,psm_h,52.18
+RandomDFA n=4,36131,0,rpni,100.0
+RandomDFA n=4,36131,0,edsm_h,100.0
+RandomDFA n=4,36131,0,psm_h,100.0
+RandomDFA n=4,36131,10,rpni,70.92
+RandomDFA n=4,36131,10,edsm_h,83.15
+RandomDFA n=4,36131,10,psm_h,100.0
+RandomDFA n=4,36132,0,rpni,100.0
+RandomDFA n=4,36132,0,edsm_h,100.0
+RandomDFA n=4,36132,0,psm_h,100.0
+RandomDFA n=4,36132,10,rpni,92.98
+RandomDFA n=4,36132,10,edsm_h,100.0
+RandomDFA n=4,36132,10,psm_h,92.07
+RandomDFA n=4,36133,0,rpni,100.0
+RandomDFA n=4,36133,0,edsm_h,100.0
+RandomDFA n=4,36133,0,psm_h,100.0
+RandomDFA n=4,36133,10,rpni,60.55
+RandomDFA n=4,36133,10,edsm_h,67.08
+RandomDFA n=4,36133,10,psm_h,55.65
+RandomDFA n=4,36137,0,rpni,100.0
+RandomDFA n=4,36137,0,edsm_h,100.0
+RandomDFA n=4,36137,0,psm_h,100.0
+RandomDFA n=4,36137,10,rpni,68.21
+RandomDFA n=4,36137,10,edsm_h,86.49
+RandomDFA n=4,36137,10,psm_h,66.08
+RandomDFA n=4,36141,0,rpni,100.0
+RandomDFA n=4,36141,0,edsm_h,100.0
+RandomDFA n=4,36141,0,psm_h,100.0
+RandomDFA n=4,36141,10,rpni,61.34
+RandomDFA n=4,36141,10,edsm_h,100.0
+RandomDFA n=4,36141,10,psm_h,63.6
+RandomDFA n=4,36139,0,rpni,64.71
+RandomDFA n=4,36139,0,edsm_h,100.0
+RandomDFA n=4,36139,0,psm_h,70.65
+RandomDFA n=4,36139,10,rpni,60.26
+RandomDFA n=4,36139,10,edsm_h,64.38
+RandomDFA n=4,36139,10,psm_h,56.54
+RandomDFA n=4,36142,0,rpni,100.0
+RandomDFA n=4,36142,0,edsm_h,93.98
+RandomDFA n=4,36142,0,psm_h,100.0
+RandomDFA n=4,36142,10,rpni,71.36
+RandomDFA n=4,36142,10,edsm_h,94.43
+RandomDFA n=4,36142,10,psm_h,75.73
+RandomDFA n=4,36143,0,rpni,100.0
+RandomDFA n=4,36143,0,edsm_h,94.61
+RandomDFA n=4,36143,0,psm_h,100.0
+RandomDFA n=4,36143,10,rpni,58.93
+RandomDFA n=4,36143,10,edsm_h,87.49
+RandomDFA n=4,36143,10,psm_h,64.29
+RandomDFA n=4,36144,0,rpni,94.85
+RandomDFA n=4,36144,0,edsm_h,100.0
+RandomDFA n=4,36144,0,psm_h,99.81
+RandomDFA n=4,36144,10,rpni,66.99
+RandomDFA n=4,36144,10,edsm_h,92.06
+RandomDFA n=4,36144,10,psm_h,79.19
+RandomDFA n=8,72149,0,rpni,64.12
+RandomDFA n=8,72149,0,edsm_h,61.42
+RandomDFA n=8,72149,0,psm_h,52.82
+RandomDFA n=8,72149,10,rpni,51.3
+RandomDFA n=8,72149,10,edsm_h,53.29
+RandomDFA n=8,72149,10,psm_h,57.52
+RandomDFA n=8,72151,0,rpni,83.98
+RandomDFA n=8,72151,0,edsm_h,100.0
+RandomDFA n=8,72151,0,psm_h,85.97
+RandomDFA n=8,72151,10,rpni,58.2
+RandomDFA n=8,72151,10,edsm_h,65.52
+RandomDFA n=8,72151,10,psm_h,66.77
+RandomDFA n=8,72155,0,rpni,93.09
+RandomDFA n=8,72155,0,edsm_h,92.34
+RandomDFA n=8,72155,0,psm_h,68.89
+RandomDFA n=8,72155,10,rpni,66.67
+RandomDFA n=8,72155,10,edsm_h,68.62
+RandomDFA n=8,72155,10,psm_h,73.77
+RandomDFA n=8,72153,0,rpni,67.66
+RandomDFA n=8,72153,0,edsm_h,60.69
+RandomDFA n=8,72153,0,psm_h,51.3
+RandomDFA n=8,72153,10,rpni,49.85
+RandomDFA n=8,72153,10,edsm_h,49.76
+RandomDFA n=8,72153,10,psm_h,52.88
+RandomDFA n=8,72158,0,rpni,81.55
+RandomDFA n=8,72158,0,edsm_h,84.28
+RandomDFA n=8,72158,0,psm_h,78.22
+RandomDFA n=8,72158,10,rpni,64.24
+RandomDFA n=8,72158,10,edsm_h,68.71
+RandomDFA n=8,72158,10,psm_h,63.91
+RandomDFA n=8,72156,0,rpni,60.37
+RandomDFA n=8,72156,0,edsm_h,61.54
+RandomDFA n=8,72156,0,psm_h,58.35
+RandomDFA n=8,72156,10,rpni,56.22
+RandomDFA n=8,72156,10,edsm_h,54.63
+RandomDFA n=8,72156,10,psm_h,52.99
+RandomDFA n=8,72160,0,rpni,78.23
+RandomDFA n=8,72160,0,edsm_h,65.65
+RandomDFA n=8,72160,0,psm_h,74.8
+RandomDFA n=8,72160,10,rpni,69.99
+RandomDFA n=8,72160,10,edsm_h,85.0
+RandomDFA n=8,72160,10,psm_h,56.69
+RandomDFA n=8,72161,0,rpni,73.97
+RandomDFA n=8,72161,0,edsm_h,86.7
+RandomDFA n=8,72161,0,psm_h,78.66
+RandomDFA n=8,72161,10,rpni,75.84
+RandomDFA n=8,72161,10,edsm_h,76.54
+RandomDFA n=8,72161,10,psm_h,70.69
+RandomDFA n=8,72165,0,rpni,95.06
+RandomDFA n=8,72165,0,edsm_h,95.06
+RandomDFA n=8,72165,0,psm_h,71.57
+RandomDFA n=8,72165,10,rpni,72.43
+RandomDFA n=8,72165,10,edsm_h,65.27
+RandomDFA n=8,72165,10,psm_h,61.96
+RandomDFA n=8,72169,0,rpni,67.46
+RandomDFA n=8,72169,0,edsm_h,60.78
+RandomDFA n=8,72169,0,psm_h,72.02
+RandomDFA n=8,72169,10,rpni,63.86
+RandomDFA n=8,72169,10,edsm_h,60.6
+RandomDFA n=8,72169,10,psm_h,56.75
+RandomDFA n=8,72168,0,rpni,55.36
+RandomDFA n=8,72168,0,edsm_h,66.22
+RandomDFA n=8,72168,0,psm_h,54.71
+RandomDFA n=8,72168,10,rpni,55.12
+RandomDFA n=8,72168,10,edsm_h,66.22
+RandomDFA n=8,72168,10,psm_h,55.24
+RandomDFA n=8,72171,0,rpni,98.95
+RandomDFA n=8,72171,0,edsm_h,98.95
+RandomDFA n=8,72171,0,psm_h,98.95
+RandomDFA n=8,72171,10,rpni,49.27
+RandomDFA n=8,72171,10,edsm_h,47.34
+RandomDFA n=8,72171,10,psm_h,60.62
+RandomDFA n=8,72172,0,rpni,62.86
+RandomDFA n=8,72172,0,edsm_h,63.35
+RandomDFA n=8,72172,0,psm_h,67.97
+RandomDFA n=8,72172,10,rpni,64.5
+RandomDFA n=8,72172,10,edsm_h,68.39
+RandomDFA n=8,72172,10,psm_h,61.8
+RandomDFA n=8,72176,0,rpni,74.36
+RandomDFA n=8,72176,0,edsm_h,89.4
+RandomDFA n=8,72176,0,psm_h,74.12
+RandomDFA n=8,72176,10,rpni,60.58
+RandomDFA n=8,72176,10,edsm_h,79.57
+RandomDFA n=8,72176,10,psm_h,71.66
+RandomDFA n=8,72174,0,rpni,57.05
+RandomDFA n=8,72174,0,edsm_h,63.05
+RandomDFA n=8,72174,0,psm_h,58.25
+RandomDFA n=8,72174,10,rpni,56.48
+RandomDFA n=8,72174,10,edsm_h,55.35
+RandomDFA n=8,72174,10,psm_h,53.61
+RandomDFA n=8,72179,0,rpni,100.0
+RandomDFA n=8,72179,0,edsm_h,100.0
+RandomDFA n=8,72179,0,psm_h,100.0
+RandomDFA n=8,72179,10,rpni,58.01
+RandomDFA n=8,72179,10,edsm_h,50.44
+RandomDFA n=8,72179,10,psm_h,76.22
+RandomDFA n=8,72178,0,rpni,69.29
+RandomDFA n=8,72178,0,edsm_h,87.43
+RandomDFA n=8,72178,0,psm_h,66.25
+RandomDFA n=8,72178,10,rpni,59.64
+RandomDFA n=8,72178,10,edsm_h,63.09
+RandomDFA n=8,72178,10,psm_h,59.37
+RandomDFA n=8,72180,0,rpni,69.38
+RandomDFA n=8,72180,0,edsm_h,91.44
+RandomDFA n=8,72180,0,psm_h,84.84
+RandomDFA n=8,72180,10,rpni,63.07
+RandomDFA n=8,72180,10,edsm_h,62.96
+RandomDFA n=8,72180,10,psm_h,63.07
+RandomDFA n=8,72183,0,rpni,74.16
+RandomDFA n=8,72183,0,edsm_h,76.37
+RandomDFA n=8,72183,0,psm_h,72.0
+RandomDFA n=8,72183,10,rpni,56.29
+RandomDFA n=8,72183,10,edsm_h,82.38
+RandomDFA n=8,72183,10,psm_h,60.62
+RandomDFA n=8,72184,0,rpni,56.95
+RandomDFA n=8,72184,0,edsm_h,88.05
+RandomDFA n=8,72184,0,psm_h,60.36
+RandomDFA n=8,72184,10,rpni,57.91
+RandomDFA n=8,72184,10,edsm_h,75.88
+RandomDFA n=8,72184,10,psm_h,57.23
+RandomDFA n=12,108220,0,rpni,53.47
+RandomDFA n=12,108220,0,edsm_h,58.76
+RandomDFA n=12,108220,0,psm_h,53.76
+RandomDFA n=12,108220,10,rpni,51.68
+RandomDFA n=12,108220,10,edsm_h,52.19
+RandomDFA n=12,108220,10,psm_h,55.04
+RandomDFA n=12,108222,0,rpni,53.73
+RandomDFA n=12,108222,0,edsm_h,54.07
+RandomDFA n=12,108222,0,psm_h,55.95
+RandomDFA n=12,108222,10,rpni,52.58
+RandomDFA n=12,108222,10,edsm_h,52.74
+RandomDFA n=12,108222,10,psm_h,54.08
+RandomDFA n=12,108224,0,rpni,55.41
+RandomDFA n=12,108224,0,edsm_h,54.11
+RandomDFA n=12,108224,0,psm_h,56.62
+RandomDFA n=12,108224,10,rpni,46.37
+RandomDFA n=12,108224,10,edsm_h,45.86
+RandomDFA n=12,108224,10,psm_h,56.17
+RandomDFA n=12,108226,0,rpni,64.54
+RandomDFA n=12,108226,0,edsm_h,56.59
+RandomDFA n=12,108226,0,psm_h,65.09
+RandomDFA n=12,108226,10,rpni,62.79
+RandomDFA n=12,108226,10,edsm_h,53.68
+RandomDFA n=12,108226,10,psm_h,72.7
+RandomDFA n=12,108228,0,rpni,62.63
+RandomDFA n=12,108228,0,edsm_h,60.74
+RandomDFA n=12,108228,0,psm_h,53.67
+RandomDFA n=12,108228,10,rpni,53.42
+RandomDFA n=12,108228,10,edsm_h,49.31
+RandomDFA n=12,108228,10,psm_h,53.79
+RandomDFA n=12,108244,0,rpni,55.78
+RandomDFA n=12,108244,0,edsm_h,55.62
+RandomDFA n=12,108244,0,psm_h,59.92
+RandomDFA n=12,108244,10,rpni,51.91
+RandomDFA n=12,108244,10,edsm_h,52.06
+RandomDFA n=12,108244,10,psm_h,53.67
+RandomDFA n=12,108229,0,rpni,57.46
+RandomDFA n=12,108229,0,edsm_h,54.81
+RandomDFA n=12,108229,0,psm_h,53.04
+RandomDFA n=12,108229,10,rpni,54.0
+RandomDFA n=12,108229,10,edsm_h,55.9
+RandomDFA n=12,108229,10,psm_h,52.0
+RandomDFA n=12,108245,0,rpni,52.87
+RandomDFA n=12,108245,0,edsm_h,54.37
+RandomDFA n=12,108245,0,psm_h,52.72
+RandomDFA n=12,108245,10,rpni,53.47
+RandomDFA n=12,108245,10,edsm_h,50.61
+RandomDFA n=12,108245,10,psm_h,51.13
+RandomDFA n=12,108246,0,rpni,66.44
+RandomDFA n=12,108246,0,edsm_h,61.14
+RandomDFA n=12,108246,0,psm_h,57.14
+RandomDFA n=12,108246,10,rpni,56.43
+RandomDFA n=12,108246,10,edsm_h,58.38
+RandomDFA n=12,108246,10,psm_h,60.06
+RandomDFA n=12,108248,0,rpni,62.29
+RandomDFA n=12,108248,0,edsm_h,69.81
+RandomDFA n=12,108248,0,psm_h,56.9
+RandomDFA n=12,108248,10,rpni,57.36
+RandomDFA n=12,108248,10,edsm_h,58.32
+RandomDFA n=12,108248,10,psm_h,62.95
+RandomDFA n=12,108256,0,rpni,56.06
+RandomDFA n=12,108256,0,edsm_h,49.98
+RandomDFA n=12,108256,0,psm_h,58.33
+RandomDFA n=12,108256,10,rpni,52.58
+RandomDFA n=12,108256,10,edsm_h,46.44
+RandomDFA n=12,108256,10,psm_h,50.01
+RandomDFA n=12,108259,0,rpni,69.88
+RandomDFA n=12,108259,0,edsm_h,69.0
+RandomDFA n=12,108259,0,psm_h,74.41
+RandomDFA n=12,108259,10,rpni,70.13
+RandomDFA n=12,108259,10,edsm_h,68.76
+RandomDFA n=12,108259,10,psm_h,68.33
+RandomDFA n=12,108263,0,rpni,51.66
+RandomDFA n=12,108263,0,edsm_h,49.78
+RandomDFA n=12,108263,0,psm_h,51.42
+RandomDFA n=12,108263,10,rpni,51.72
+RandomDFA n=12,108263,10,edsm_h,49.47
+RandomDFA n=12,108263,10,psm_h,48.24
+RandomDFA n=12,108266,0,rpni,85.76
+RandomDFA n=12,108266,0,edsm_h,89.97
+RandomDFA n=12,108266,0,psm_h,85.76
+RandomDFA n=12,108266,10,rpni,61.55
+RandomDFA n=12,108266,10,edsm_h,58.14
+RandomDFA n=12,108266,10,psm_h,56.58
+RandomDFA n=12,108267,0,rpni,76.12
+RandomDFA n=12,108267,0,edsm_h,85.76
+RandomDFA n=12,108267,0,psm_h,70.55
+RandomDFA n=12,108267,10,rpni,72.52
+RandomDFA n=12,108267,10,edsm_h,67.94
+RandomDFA n=12,108267,10,psm_h,69.85
+RandomDFA n=12,108272,0,rpni,52.26
+RandomDFA n=12,108272,0,edsm_h,54.91
+RandomDFA n=12,108272,0,psm_h,53.1
+RandomDFA n=12,108272,10,rpni,56.59
+RandomDFA n=12,108272,10,edsm_h,54.62
+RandomDFA n=12,108272,10,psm_h,56.6
+RandomDFA n=12,108278,0,rpni,57.09
+RandomDFA n=12,108278,0,edsm_h,59.11
+RandomDFA n=12,108278,0,psm_h,57.37
+RandomDFA n=12,108278,10,rpni,49.79
+RandomDFA n=12,108278,10,edsm_h,60.22
+RandomDFA n=12,108278,10,psm_h,57.03
+RandomDFA n=12,108284,0,rpni,69.28
+RandomDFA n=12,108284,0,edsm_h,69.37
+RandomDFA n=12,108284,0,psm_h,64.26
+RandomDFA n=12,108284,10,rpni,63.87
+RandomDFA n=12,108284,10,edsm_h,68.3
+RandomDFA n=12,108284,10,psm_h,65.98
+RandomDFA n=12,108287,0,rpni,51.37
+RandomDFA n=12,108287,0,edsm_h,53.56
+RandomDFA n=12,108287,0,psm_h,54.46
+RandomDFA n=12,108287,10,rpni,49.33
+RandomDFA n=12,108287,10,edsm_h,53.76
+RandomDFA n=12,108287,10,psm_h,53.27
+RandomDFA n=12,108292,0,rpni,61.79
+RandomDFA n=12,108292,0,edsm_h,61.16
+RandomDFA n=12,108292,0,psm_h,57.44
+RandomDFA n=12,108292,10,rpni,65.63
+RandomDFA n=12,108292,10,edsm_h,62.85
+RandomDFA n=12,108292,10,psm_h,54.83
