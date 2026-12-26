@@ -101,6 +101,6 @@ All benchmark samples are generated with fixed seeds (`tasks.py`). Re-running
 `run_sens.py` and `run_extra.py` on a second machine gave identical results row by row.
 
 ## Citation and licence
-Released under the MIT licence (see `LICENSE`). Archived on Zenodo: https://doi.org/10.5281/zenodo.24619944
+Released under the MIT licence (see `LICENSE`). Archived on Zenodo: https://doi.org/10.5281/zenodo.25651370
 
 Cite the paper once it is published.
